@@ -4,6 +4,12 @@ A Java-based route-planning and benchmarking system for weighted, simulated camp
 
 ![270-node campus network](assets/campus_270.png)
 
+## Desktop preview
+
+![Cedar Campus desktop interface — Find Your Own Way](assets/cedar-desktop-preview.webp)
+
+The desktop interface combines a **Campus Navigator** and **Search Lab** with the existing Java pathfinding engine. See [desktop setup instructions](desktop/README.md) to run the application locally.
+
 ## Highlights
 
 - **Three search strategies:** UCS prioritizes accumulated cost `g(n)`, Greedy prioritizes heuristic estimate `h(n)`, and A* prioritizes `g(n) + h(n)`.

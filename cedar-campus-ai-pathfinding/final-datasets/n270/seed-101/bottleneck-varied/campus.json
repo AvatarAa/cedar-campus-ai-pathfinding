@@ -1,0 +1,9204 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "1.1.0",
+  "campus_name": "Cedar Campus",
+  "fictional": true,
+  "layout": "open",
+  "layout_name": "Open campus",
+  "description": "Four crossings of the central plaza",
+  "seed": 101,
+  "directed": false,
+  "units": {
+    "coordinates": "metres",
+    "cost": "milliseconds",
+    "display_cost": "seconds"
+  },
+  "parameters": {
+    "walking_speed_mps": 1.4,
+    "heuristic_speed_cap_mps": 2.0,
+    "stairs_seconds_per_floor": 20,
+    "elevator_ride_seconds_per_floor": 8,
+    "elevator_wait_seconds_range": [
+      5,
+      40
+    ],
+    "floor_height_m": 3.5,
+    "cost_rounding": "ceil to 100 milliseconds",
+    "randomness": "Seed changes grid spacing, building positions, outdoor delays and elevator waits"
+  },
+  "rules": {
+    "all_edges_bidirectional": true,
+    "static_during_search": true,
+    "avoid_stairs_excludes": [
+      "stairs"
+    ],
+    "floor_numbering": "0 outdoors and 1 ground floor both have z=0; floor 2 has z=3.5 m",
+    "heuristic_ms": "1000 * hypot(node.x_m-goal.x_m, node.y_m-goal.y_m) / 2.0",
+    "schematic_coordinates": "Display only. Never use for distance or the heuristic.",
+    "intersection_rule": "Same-elevation pedestrian intersections require a shared node. Upper-floor bridges may cross ground paths without a junction.",
+    "accessibility_scope": "Avoid-Stairs only. No verified wheelchair-accessibility claim."
+  },
+  "extent_m": [
+    0,
+    0,
+    602.0,
+    362.0
+  ],
+  "grid_x_m": [
+    0.0,
+    128.0,
+    240.0,
+    359.0,
+    490.0,
+    602.0
+  ],
+  "grid_y_m": [
+    0.0,
+    112.0,
+    243.0,
+    362.0
+  ],
+  "nodes": [
+    {
+      "id": "ART_D2",
+      "name": "Arts: Upper-floor destination",
+      "building": "ART",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 68.0,
+      "y_m": 158.5,
+      "z_m": 3.5,
+      "schematic_x": 180,
+      "schematic_y": 656
+    },
+    {
+      "id": "ART_EE",
+      "name": "Arts: East entrance",
+      "building": "ART",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 96.0,
+      "y_m": 176.5,
+      "z_m": 0.0,
+      "schematic_x": 284,
+      "schematic_y": 422
+    },
+    {
+      "id": "ART_EW",
+      "name": "Arts: West entrance",
+      "building": "ART",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 40.0,
+      "y_m": 176.5,
+      "z_m": 0.0,
+      "schematic_x": 76,
+      "schematic_y": 422
+    },
+    {
+      "id": "ART_J1",
+      "name": "Arts: Ground-floor junction",
+      "building": "ART",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 68.0,
+      "y_m": 176.5,
+      "z_m": 0.0,
+      "schematic_x": 180,
+      "schematic_y": 422
+    },
+    {
+      "id": "ART_J2",
+      "name": "Arts: Upper-floor junction",
+      "building": "ART",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 68.0,
+      "y_m": 182.5,
+      "z_m": 3.5,
+      "schematic_x": 180,
+      "schematic_y": 607
+    },
+    {
+      "id": "ART_L1",
+      "name": "Arts: Elevator stop",
+      "building": "ART",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 84.0,
+      "y_m": 194.5,
+      "z_m": 0.0,
+      "schematic_x": 237,
+      "schematic_y": 482
+    },
+    {
+      "id": "ART_L2",
+      "name": "Arts: Elevator stop",
+      "building": "ART",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 84.0,
+      "y_m": 194.5,
+      "z_m": 3.5,
+      "schematic_x": 237,
+      "schematic_y": 554
+    },
+    {
+      "id": "ART_S1",
+      "name": "Arts: Stair landing",
+      "building": "ART",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 52.0,
+      "y_m": 194.5,
+      "z_m": 0.0,
+      "schematic_x": 123,
+      "schematic_y": 482
+    },
+    {
+      "id": "ART_S2",
+      "name": "Arts: Stair landing",
+      "building": "ART",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 52.0,
+      "y_m": 194.5,
+      "z_m": 3.5,
+      "schematic_x": 123,
+      "schematic_y": 554
+    },
+    {
+      "id": "BUS_D2",
+      "name": "Business: Upper-floor destination",
+      "building": "BUS",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 426.5,
+      "y_m": 279.5,
+      "z_m": 3.5,
+      "schematic_x": 1260,
+      "schematic_y": 1016
+    },
+    {
+      "id": "BUS_EE",
+      "name": "Business: East entrance",
+      "building": "BUS",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 454.5,
+      "y_m": 297.5,
+      "z_m": 0.0,
+      "schematic_x": 1364,
+      "schematic_y": 782
+    },
+    {
+      "id": "BUS_EW",
+      "name": "Business: West entrance",
+      "building": "BUS",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 398.5,
+      "y_m": 297.5,
+      "z_m": 0.0,
+      "schematic_x": 1156,
+      "schematic_y": 782
+    },
+    {
+      "id": "BUS_J1",
+      "name": "Business: Ground-floor junction",
+      "building": "BUS",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 426.5,
+      "y_m": 297.5,
+      "z_m": 0.0,
+      "schematic_x": 1260,
+      "schematic_y": 782
+    },
+    {
+      "id": "BUS_J2",
+      "name": "Business: Upper-floor junction",
+      "building": "BUS",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 426.5,
+      "y_m": 303.5,
+      "z_m": 3.5,
+      "schematic_x": 1260,
+      "schematic_y": 967
+    },
+    {
+      "id": "BUS_L1",
+      "name": "Business: Elevator stop",
+      "building": "BUS",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 442.5,
+      "y_m": 315.5,
+      "z_m": 0.0,
+      "schematic_x": 1317,
+      "schematic_y": 842
+    },
+    {
+      "id": "BUS_L2",
+      "name": "Business: Elevator stop",
+      "building": "BUS",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 442.5,
+      "y_m": 315.5,
+      "z_m": 3.5,
+      "schematic_x": 1317,
+      "schematic_y": 914
+    },
+    {
+      "id": "BUS_S1",
+      "name": "Business: Stair landing",
+      "building": "BUS",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 410.5,
+      "y_m": 315.5,
+      "z_m": 0.0,
+      "schematic_x": 1203,
+      "schematic_y": 842
+    },
+    {
+      "id": "BUS_S2",
+      "name": "Business: Stair landing",
+      "building": "BUS",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 410.5,
+      "y_m": 315.5,
+      "z_m": 3.5,
+      "schematic_x": 1203,
+      "schematic_y": 914
+    },
+    {
+      "id": "CMP_D2",
+      "name": "Computing: Upper-floor destination",
+      "building": "CMP",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 428.5,
+      "y_m": 158.5,
+      "z_m": 3.5,
+      "schematic_x": 1260,
+      "schematic_y": 656
+    },
+    {
+      "id": "CMP_EE",
+      "name": "Computing: East entrance",
+      "building": "CMP",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 456.5,
+      "y_m": 176.5,
+      "z_m": 0.0,
+      "schematic_x": 1364,
+      "schematic_y": 422
+    },
+    {
+      "id": "CMP_EW",
+      "name": "Computing: West entrance",
+      "building": "CMP",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 400.5,
+      "y_m": 176.5,
+      "z_m": 0.0,
+      "schematic_x": 1156,
+      "schematic_y": 422
+    },
+    {
+      "id": "CMP_J1",
+      "name": "Computing: Ground-floor junction",
+      "building": "CMP",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 428.5,
+      "y_m": 176.5,
+      "z_m": 0.0,
+      "schematic_x": 1260,
+      "schematic_y": 422
+    },
+    {
+      "id": "CMP_J2",
+      "name": "Computing: Upper-floor junction",
+      "building": "CMP",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 428.5,
+      "y_m": 182.5,
+      "z_m": 3.5,
+      "schematic_x": 1260,
+      "schematic_y": 607
+    },
+    {
+      "id": "CMP_L1",
+      "name": "Computing: Elevator stop",
+      "building": "CMP",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 444.5,
+      "y_m": 194.5,
+      "z_m": 0.0,
+      "schematic_x": 1317,
+      "schematic_y": 482
+    },
+    {
+      "id": "CMP_L2",
+      "name": "Computing: Elevator stop",
+      "building": "CMP",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 444.5,
+      "y_m": 194.5,
+      "z_m": 3.5,
+      "schematic_x": 1317,
+      "schematic_y": 554
+    },
+    {
+      "id": "CMP_S1",
+      "name": "Computing: Stair landing",
+      "building": "CMP",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 412.5,
+      "y_m": 194.5,
+      "z_m": 0.0,
+      "schematic_x": 1203,
+      "schematic_y": 482
+    },
+    {
+      "id": "CMP_S2",
+      "name": "Computing: Stair landing",
+      "building": "CMP",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 412.5,
+      "y_m": 194.5,
+      "z_m": 3.5,
+      "schematic_x": 1203,
+      "schematic_y": 554
+    },
+    {
+      "id": "DIN_D2",
+      "name": "Dining Hall: Upper-floor destination",
+      "building": "DIN",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 183.0,
+      "y_m": 35.0,
+      "z_m": 3.5,
+      "schematic_x": 540,
+      "schematic_y": 296
+    },
+    {
+      "id": "DIN_EE",
+      "name": "Dining Hall: East entrance",
+      "building": "DIN",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 211.0,
+      "y_m": 53.0,
+      "z_m": 0.0,
+      "schematic_x": 644,
+      "schematic_y": 62
+    },
+    {
+      "id": "DIN_EW",
+      "name": "Dining Hall: West entrance",
+      "building": "DIN",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 155.0,
+      "y_m": 53.0,
+      "z_m": 0.0,
+      "schematic_x": 436,
+      "schematic_y": 62
+    },
+    {
+      "id": "DIN_J1",
+      "name": "Dining Hall: Ground-floor junction",
+      "building": "DIN",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 183.0,
+      "y_m": 53.0,
+      "z_m": 0.0,
+      "schematic_x": 540,
+      "schematic_y": 62
+    },
+    {
+      "id": "DIN_J2",
+      "name": "Dining Hall: Upper-floor junction",
+      "building": "DIN",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 183.0,
+      "y_m": 59.0,
+      "z_m": 3.5,
+      "schematic_x": 540,
+      "schematic_y": 247
+    },
+    {
+      "id": "DIN_L1",
+      "name": "Dining Hall: Elevator stop",
+      "building": "DIN",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 199.0,
+      "y_m": 71.0,
+      "z_m": 0.0,
+      "schematic_x": 597,
+      "schematic_y": 122
+    },
+    {
+      "id": "DIN_L2",
+      "name": "Dining Hall: Elevator stop",
+      "building": "DIN",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 199.0,
+      "y_m": 71.0,
+      "z_m": 3.5,
+      "schematic_x": 597,
+      "schematic_y": 194
+    },
+    {
+      "id": "DIN_S1",
+      "name": "Dining Hall: Stair landing",
+      "building": "DIN",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 167.0,
+      "y_m": 71.0,
+      "z_m": 0.0,
+      "schematic_x": 483,
+      "schematic_y": 122
+    },
+    {
+      "id": "DIN_S2",
+      "name": "Dining Hall: Stair landing",
+      "building": "DIN",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 167.0,
+      "y_m": 71.0,
+      "z_m": 3.5,
+      "schematic_x": 483,
+      "schematic_y": 194
+    },
+    {
+      "id": "ENG_D2",
+      "name": "Engineering: Upper-floor destination",
+      "building": "ENG",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 551.0,
+      "y_m": 163.5,
+      "z_m": 3.5,
+      "schematic_x": 1620,
+      "schematic_y": 656
+    },
+    {
+      "id": "ENG_EE",
+      "name": "Engineering: East entrance",
+      "building": "ENG",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 579.0,
+      "y_m": 181.5,
+      "z_m": 0.0,
+      "schematic_x": 1724,
+      "schematic_y": 422
+    },
+    {
+      "id": "ENG_EW",
+      "name": "Engineering: West entrance",
+      "building": "ENG",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 523.0,
+      "y_m": 181.5,
+      "z_m": 0.0,
+      "schematic_x": 1516,
+      "schematic_y": 422
+    },
+    {
+      "id": "ENG_J1",
+      "name": "Engineering: Ground-floor junction",
+      "building": "ENG",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 551.0,
+      "y_m": 181.5,
+      "z_m": 0.0,
+      "schematic_x": 1620,
+      "schematic_y": 422
+    },
+    {
+      "id": "ENG_J2",
+      "name": "Engineering: Upper-floor junction",
+      "building": "ENG",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 551.0,
+      "y_m": 187.5,
+      "z_m": 3.5,
+      "schematic_x": 1620,
+      "schematic_y": 607
+    },
+    {
+      "id": "ENG_L1",
+      "name": "Engineering: Elevator stop",
+      "building": "ENG",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 567.0,
+      "y_m": 199.5,
+      "z_m": 0.0,
+      "schematic_x": 1677,
+      "schematic_y": 482
+    },
+    {
+      "id": "ENG_L2",
+      "name": "Engineering: Elevator stop",
+      "building": "ENG",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 567.0,
+      "y_m": 199.5,
+      "z_m": 3.5,
+      "schematic_x": 1677,
+      "schematic_y": 554
+    },
+    {
+      "id": "ENG_S1",
+      "name": "Engineering: Stair landing",
+      "building": "ENG",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 535.0,
+      "y_m": 199.5,
+      "z_m": 0.0,
+      "schematic_x": 1563,
+      "schematic_y": 482
+    },
+    {
+      "id": "ENG_S2",
+      "name": "Engineering: Stair landing",
+      "building": "ENG",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 535.0,
+      "y_m": 199.5,
+      "z_m": 3.5,
+      "schematic_x": 1563,
+      "schematic_y": 554
+    },
+    {
+      "id": "HLT_D2",
+      "name": "Health Centre: Upper-floor destination",
+      "building": "HLT",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 180.0,
+      "y_m": 289.5,
+      "z_m": 3.5,
+      "schematic_x": 540,
+      "schematic_y": 1016
+    },
+    {
+      "id": "HLT_EE",
+      "name": "Health Centre: East entrance",
+      "building": "HLT",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 208.0,
+      "y_m": 307.5,
+      "z_m": 0.0,
+      "schematic_x": 644,
+      "schematic_y": 782
+    },
+    {
+      "id": "HLT_EW",
+      "name": "Health Centre: West entrance",
+      "building": "HLT",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 152.0,
+      "y_m": 307.5,
+      "z_m": 0.0,
+      "schematic_x": 436,
+      "schematic_y": 782
+    },
+    {
+      "id": "HLT_J1",
+      "name": "Health Centre: Ground-floor junction",
+      "building": "HLT",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 180.0,
+      "y_m": 307.5,
+      "z_m": 0.0,
+      "schematic_x": 540,
+      "schematic_y": 782
+    },
+    {
+      "id": "HLT_J2",
+      "name": "Health Centre: Upper-floor junction",
+      "building": "HLT",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 180.0,
+      "y_m": 313.5,
+      "z_m": 3.5,
+      "schematic_x": 540,
+      "schematic_y": 967
+    },
+    {
+      "id": "HLT_L1",
+      "name": "Health Centre: Elevator stop",
+      "building": "HLT",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 196.0,
+      "y_m": 325.5,
+      "z_m": 0.0,
+      "schematic_x": 597,
+      "schematic_y": 842
+    },
+    {
+      "id": "HLT_L2",
+      "name": "Health Centre: Elevator stop",
+      "building": "HLT",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 196.0,
+      "y_m": 325.5,
+      "z_m": 3.5,
+      "schematic_x": 597,
+      "schematic_y": 914
+    },
+    {
+      "id": "HLT_S1",
+      "name": "Health Centre: Stair landing",
+      "building": "HLT",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 164.0,
+      "y_m": 325.5,
+      "z_m": 0.0,
+      "schematic_x": 483,
+      "schematic_y": 842
+    },
+    {
+      "id": "HLT_S2",
+      "name": "Health Centre: Stair landing",
+      "building": "HLT",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 164.0,
+      "y_m": 325.5,
+      "z_m": 3.5,
+      "schematic_x": 483,
+      "schematic_y": 914
+    },
+    {
+      "id": "LIB_D2",
+      "name": "Library: Upper-floor destination",
+      "building": "LIB",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 180.0,
+      "y_m": 163.5,
+      "z_m": 3.5,
+      "schematic_x": 540,
+      "schematic_y": 656
+    },
+    {
+      "id": "LIB_EE",
+      "name": "Library: East entrance",
+      "building": "LIB",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 208.0,
+      "y_m": 181.5,
+      "z_m": 0.0,
+      "schematic_x": 644,
+      "schematic_y": 422
+    },
+    {
+      "id": "LIB_EW",
+      "name": "Library: West entrance",
+      "building": "LIB",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 152.0,
+      "y_m": 181.5,
+      "z_m": 0.0,
+      "schematic_x": 436,
+      "schematic_y": 422
+    },
+    {
+      "id": "LIB_J1",
+      "name": "Library: Ground-floor junction",
+      "building": "LIB",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 180.0,
+      "y_m": 181.5,
+      "z_m": 0.0,
+      "schematic_x": 540,
+      "schematic_y": 422
+    },
+    {
+      "id": "LIB_J2",
+      "name": "Library: Upper-floor junction",
+      "building": "LIB",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 180.0,
+      "y_m": 187.5,
+      "z_m": 3.5,
+      "schematic_x": 540,
+      "schematic_y": 607
+    },
+    {
+      "id": "LIB_L1",
+      "name": "Library: Elevator stop",
+      "building": "LIB",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 196.0,
+      "y_m": 199.5,
+      "z_m": 0.0,
+      "schematic_x": 597,
+      "schematic_y": 482
+    },
+    {
+      "id": "LIB_L2",
+      "name": "Library: Elevator stop",
+      "building": "LIB",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 196.0,
+      "y_m": 199.5,
+      "z_m": 3.5,
+      "schematic_x": 597,
+      "schematic_y": 554
+    },
+    {
+      "id": "LIB_S1",
+      "name": "Library: Stair landing",
+      "building": "LIB",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 164.0,
+      "y_m": 199.5,
+      "z_m": 0.0,
+      "schematic_x": 483,
+      "schematic_y": 482
+    },
+    {
+      "id": "LIB_S2",
+      "name": "Library: Stair landing",
+      "building": "LIB",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 164.0,
+      "y_m": 199.5,
+      "z_m": 3.5,
+      "schematic_x": 483,
+      "schematic_y": 554
+    },
+    {
+      "id": "O01",
+      "name": "Outdoor junction 1",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "z_m": 0,
+      "schematic_x": 0,
+      "schematic_y": 0
+    },
+    {
+      "id": "O02",
+      "name": "Outdoor junction 2",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 128.0,
+      "y_m": 0.0,
+      "z_m": 0,
+      "schematic_x": 360,
+      "schematic_y": 0
+    },
+    {
+      "id": "O03",
+      "name": "Outdoor junction 3",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 240.0,
+      "y_m": 0.0,
+      "z_m": 0,
+      "schematic_x": 720,
+      "schematic_y": 0
+    },
+    {
+      "id": "O04",
+      "name": "Outdoor junction 4",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 359.0,
+      "y_m": 0.0,
+      "z_m": 0,
+      "schematic_x": 1080,
+      "schematic_y": 0
+    },
+    {
+      "id": "O05",
+      "name": "Outdoor junction 5",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 490.0,
+      "y_m": 0.0,
+      "z_m": 0,
+      "schematic_x": 1440,
+      "schematic_y": 0
+    },
+    {
+      "id": "O06",
+      "name": "Outdoor junction 6",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 602.0,
+      "y_m": 0.0,
+      "z_m": 0,
+      "schematic_x": 1800,
+      "schematic_y": 0
+    },
+    {
+      "id": "O07",
+      "name": "Outdoor junction 7",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 0.0,
+      "y_m": 112.0,
+      "z_m": 0,
+      "schematic_x": 0,
+      "schematic_y": 360
+    },
+    {
+      "id": "O08",
+      "name": "Outdoor junction 8",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 128.0,
+      "y_m": 112.0,
+      "z_m": 0,
+      "schematic_x": 360,
+      "schematic_y": 360
+    },
+    {
+      "id": "O09",
+      "name": "Outdoor junction 9",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 240.0,
+      "y_m": 112.0,
+      "z_m": 0,
+      "schematic_x": 720,
+      "schematic_y": 360
+    },
+    {
+      "id": "O10",
+      "name": "Outdoor junction 10",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 359.0,
+      "y_m": 112.0,
+      "z_m": 0,
+      "schematic_x": 1080,
+      "schematic_y": 360
+    },
+    {
+      "id": "O11",
+      "name": "Outdoor junction 11",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 490.0,
+      "y_m": 112.0,
+      "z_m": 0,
+      "schematic_x": 1440,
+      "schematic_y": 360
+    },
+    {
+      "id": "O12",
+      "name": "Outdoor junction 12",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 602.0,
+      "y_m": 112.0,
+      "z_m": 0,
+      "schematic_x": 1800,
+      "schematic_y": 360
+    },
+    {
+      "id": "O13",
+      "name": "Outdoor junction 13",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 0.0,
+      "y_m": 243.0,
+      "z_m": 0,
+      "schematic_x": 0,
+      "schematic_y": 720
+    },
+    {
+      "id": "O14",
+      "name": "Outdoor junction 14",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 128.0,
+      "y_m": 243.0,
+      "z_m": 0,
+      "schematic_x": 360,
+      "schematic_y": 720
+    },
+    {
+      "id": "O15",
+      "name": "Outdoor junction 15",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 240.0,
+      "y_m": 243.0,
+      "z_m": 0,
+      "schematic_x": 720,
+      "schematic_y": 720
+    },
+    {
+      "id": "O16",
+      "name": "Outdoor junction 16",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 359.0,
+      "y_m": 243.0,
+      "z_m": 0,
+      "schematic_x": 1080,
+      "schematic_y": 720
+    },
+    {
+      "id": "O17",
+      "name": "Outdoor junction 17",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 490.0,
+      "y_m": 243.0,
+      "z_m": 0,
+      "schematic_x": 1440,
+      "schematic_y": 720
+    },
+    {
+      "id": "O18",
+      "name": "Outdoor junction 18",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 602.0,
+      "y_m": 243.0,
+      "z_m": 0,
+      "schematic_x": 1800,
+      "schematic_y": 720
+    },
+    {
+      "id": "O19",
+      "name": "Outdoor junction 19",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 0.0,
+      "y_m": 362.0,
+      "z_m": 0,
+      "schematic_x": 0,
+      "schematic_y": 1080
+    },
+    {
+      "id": "O20",
+      "name": "Outdoor junction 20",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 128.0,
+      "y_m": 362.0,
+      "z_m": 0,
+      "schematic_x": 360,
+      "schematic_y": 1080
+    },
+    {
+      "id": "O21",
+      "name": "Outdoor junction 21",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 240.0,
+      "y_m": 362.0,
+      "z_m": 0,
+      "schematic_x": 720,
+      "schematic_y": 1080
+    },
+    {
+      "id": "O22",
+      "name": "Outdoor junction 22",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 359.0,
+      "y_m": 362.0,
+      "z_m": 0,
+      "schematic_x": 1080,
+      "schematic_y": 1080
+    },
+    {
+      "id": "O23",
+      "name": "Outdoor junction 23",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 490.0,
+      "y_m": 362.0,
+      "z_m": 0,
+      "schematic_x": 1440,
+      "schematic_y": 1080
+    },
+    {
+      "id": "O24",
+      "name": "Outdoor junction 24",
+      "building": null,
+      "floor": 0,
+      "kind": "outdoor_junction",
+      "x_m": 602.0,
+      "y_m": 362.0,
+      "z_m": 0,
+      "schematic_x": 1800,
+      "schematic_y": 1080
+    },
+    {
+      "id": "RN_D2",
+      "name": "North Residence: Upper-floor destination",
+      "building": "RN",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 61.0,
+      "y_m": 285.5,
+      "z_m": 3.5,
+      "schematic_x": 180,
+      "schematic_y": 1016
+    },
+    {
+      "id": "RN_EE",
+      "name": "North Residence: East entrance",
+      "building": "RN",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 89.0,
+      "y_m": 303.5,
+      "z_m": 0.0,
+      "schematic_x": 284,
+      "schematic_y": 782
+    },
+    {
+      "id": "RN_EW",
+      "name": "North Residence: West entrance",
+      "building": "RN",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 33.0,
+      "y_m": 303.5,
+      "z_m": 0.0,
+      "schematic_x": 76,
+      "schematic_y": 782
+    },
+    {
+      "id": "RN_J1",
+      "name": "North Residence: Ground-floor junction",
+      "building": "RN",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 61.0,
+      "y_m": 303.5,
+      "z_m": 0.0,
+      "schematic_x": 180,
+      "schematic_y": 782
+    },
+    {
+      "id": "RN_J2",
+      "name": "North Residence: Upper-floor junction",
+      "building": "RN",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 61.0,
+      "y_m": 309.5,
+      "z_m": 3.5,
+      "schematic_x": 180,
+      "schematic_y": 967
+    },
+    {
+      "id": "RN_L1",
+      "name": "North Residence: Elevator stop",
+      "building": "RN",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 77.0,
+      "y_m": 321.5,
+      "z_m": 0.0,
+      "schematic_x": 237,
+      "schematic_y": 842
+    },
+    {
+      "id": "RN_L2",
+      "name": "North Residence: Elevator stop",
+      "building": "RN",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 77.0,
+      "y_m": 321.5,
+      "z_m": 3.5,
+      "schematic_x": 237,
+      "schematic_y": 914
+    },
+    {
+      "id": "RN_S1",
+      "name": "North Residence: Stair landing",
+      "building": "RN",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 45.0,
+      "y_m": 321.5,
+      "z_m": 0.0,
+      "schematic_x": 123,
+      "schematic_y": 842
+    },
+    {
+      "id": "RN_S2",
+      "name": "North Residence: Stair landing",
+      "building": "RN",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 45.0,
+      "y_m": 321.5,
+      "z_m": 3.5,
+      "schematic_x": 123,
+      "schematic_y": 914
+    },
+    {
+      "id": "RS_D2",
+      "name": "South Residence: Upper-floor destination",
+      "building": "RS",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 62.0,
+      "y_m": 35.0,
+      "z_m": 3.5,
+      "schematic_x": 180,
+      "schematic_y": 296
+    },
+    {
+      "id": "RS_EE",
+      "name": "South Residence: East entrance",
+      "building": "RS",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 90.0,
+      "y_m": 53.0,
+      "z_m": 0.0,
+      "schematic_x": 284,
+      "schematic_y": 62
+    },
+    {
+      "id": "RS_EW",
+      "name": "South Residence: West entrance",
+      "building": "RS",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 34.0,
+      "y_m": 53.0,
+      "z_m": 0.0,
+      "schematic_x": 76,
+      "schematic_y": 62
+    },
+    {
+      "id": "RS_J1",
+      "name": "South Residence: Ground-floor junction",
+      "building": "RS",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 62.0,
+      "y_m": 53.0,
+      "z_m": 0.0,
+      "schematic_x": 180,
+      "schematic_y": 62
+    },
+    {
+      "id": "RS_J2",
+      "name": "South Residence: Upper-floor junction",
+      "building": "RS",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 62.0,
+      "y_m": 59.0,
+      "z_m": 3.5,
+      "schematic_x": 180,
+      "schematic_y": 247
+    },
+    {
+      "id": "RS_L1",
+      "name": "South Residence: Elevator stop",
+      "building": "RS",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 78.0,
+      "y_m": 71.0,
+      "z_m": 0.0,
+      "schematic_x": 237,
+      "schematic_y": 122
+    },
+    {
+      "id": "RS_L2",
+      "name": "South Residence: Elevator stop",
+      "building": "RS",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 78.0,
+      "y_m": 71.0,
+      "z_m": 3.5,
+      "schematic_x": 237,
+      "schematic_y": 194
+    },
+    {
+      "id": "RS_S1",
+      "name": "South Residence: Stair landing",
+      "building": "RS",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 46.0,
+      "y_m": 71.0,
+      "z_m": 0.0,
+      "schematic_x": 123,
+      "schematic_y": 122
+    },
+    {
+      "id": "RS_S2",
+      "name": "South Residence: Stair landing",
+      "building": "RS",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 46.0,
+      "y_m": 71.0,
+      "z_m": 3.5,
+      "schematic_x": 123,
+      "schematic_y": 194
+    },
+    {
+      "id": "SCI_D2",
+      "name": "Science: Upper-floor destination",
+      "building": "SCI",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 548.0,
+      "y_m": 287.5,
+      "z_m": 3.5,
+      "schematic_x": 1620,
+      "schematic_y": 1016
+    },
+    {
+      "id": "SCI_EE",
+      "name": "Science: East entrance",
+      "building": "SCI",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 576.0,
+      "y_m": 305.5,
+      "z_m": 0.0,
+      "schematic_x": 1724,
+      "schematic_y": 782
+    },
+    {
+      "id": "SCI_EW",
+      "name": "Science: West entrance",
+      "building": "SCI",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 520.0,
+      "y_m": 305.5,
+      "z_m": 0.0,
+      "schematic_x": 1516,
+      "schematic_y": 782
+    },
+    {
+      "id": "SCI_J1",
+      "name": "Science: Ground-floor junction",
+      "building": "SCI",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 548.0,
+      "y_m": 305.5,
+      "z_m": 0.0,
+      "schematic_x": 1620,
+      "schematic_y": 782
+    },
+    {
+      "id": "SCI_J2",
+      "name": "Science: Upper-floor junction",
+      "building": "SCI",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 548.0,
+      "y_m": 311.5,
+      "z_m": 3.5,
+      "schematic_x": 1620,
+      "schematic_y": 967
+    },
+    {
+      "id": "SCI_L1",
+      "name": "Science: Elevator stop",
+      "building": "SCI",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 564.0,
+      "y_m": 323.5,
+      "z_m": 0.0,
+      "schematic_x": 1677,
+      "schematic_y": 842
+    },
+    {
+      "id": "SCI_L2",
+      "name": "Science: Elevator stop",
+      "building": "SCI",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 564.0,
+      "y_m": 323.5,
+      "z_m": 3.5,
+      "schematic_x": 1677,
+      "schematic_y": 914
+    },
+    {
+      "id": "SCI_S1",
+      "name": "Science: Stair landing",
+      "building": "SCI",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 532.0,
+      "y_m": 323.5,
+      "z_m": 0.0,
+      "schematic_x": 1563,
+      "schematic_y": 842
+    },
+    {
+      "id": "SCI_S2",
+      "name": "Science: Stair landing",
+      "building": "SCI",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 532.0,
+      "y_m": 323.5,
+      "z_m": 3.5,
+      "schematic_x": 1563,
+      "schematic_y": 914
+    },
+    {
+      "id": "SPT_D2",
+      "name": "Sports Centre: Upper-floor destination",
+      "building": "SPT",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 544.0,
+      "y_m": 37.0,
+      "z_m": 3.5,
+      "schematic_x": 1620,
+      "schematic_y": 296
+    },
+    {
+      "id": "SPT_EE",
+      "name": "Sports Centre: East entrance",
+      "building": "SPT",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 572.0,
+      "y_m": 55.0,
+      "z_m": 0.0,
+      "schematic_x": 1724,
+      "schematic_y": 62
+    },
+    {
+      "id": "SPT_EW",
+      "name": "Sports Centre: West entrance",
+      "building": "SPT",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 516.0,
+      "y_m": 55.0,
+      "z_m": 0.0,
+      "schematic_x": 1516,
+      "schematic_y": 62
+    },
+    {
+      "id": "SPT_J1",
+      "name": "Sports Centre: Ground-floor junction",
+      "building": "SPT",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 544.0,
+      "y_m": 55.0,
+      "z_m": 0.0,
+      "schematic_x": 1620,
+      "schematic_y": 62
+    },
+    {
+      "id": "SPT_J2",
+      "name": "Sports Centre: Upper-floor junction",
+      "building": "SPT",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 544.0,
+      "y_m": 61.0,
+      "z_m": 3.5,
+      "schematic_x": 1620,
+      "schematic_y": 247
+    },
+    {
+      "id": "SPT_L1",
+      "name": "Sports Centre: Elevator stop",
+      "building": "SPT",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 560.0,
+      "y_m": 73.0,
+      "z_m": 0.0,
+      "schematic_x": 1677,
+      "schematic_y": 122
+    },
+    {
+      "id": "SPT_L2",
+      "name": "Sports Centre: Elevator stop",
+      "building": "SPT",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 560.0,
+      "y_m": 73.0,
+      "z_m": 3.5,
+      "schematic_x": 1677,
+      "schematic_y": 194
+    },
+    {
+      "id": "SPT_S1",
+      "name": "Sports Centre: Stair landing",
+      "building": "SPT",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 528.0,
+      "y_m": 73.0,
+      "z_m": 0.0,
+      "schematic_x": 1563,
+      "schematic_y": 122
+    },
+    {
+      "id": "SPT_S2",
+      "name": "Sports Centre: Stair landing",
+      "building": "SPT",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 528.0,
+      "y_m": 73.0,
+      "z_m": 3.5,
+      "schematic_x": 1563,
+      "schematic_y": 194
+    },
+    {
+      "id": "STU_D2",
+      "name": "Student Centre: Upper-floor destination",
+      "building": "STU",
+      "floor": 2,
+      "kind": "D2",
+      "x_m": 425.5,
+      "y_m": 41.0,
+      "z_m": 3.5,
+      "schematic_x": 1260,
+      "schematic_y": 296
+    },
+    {
+      "id": "STU_EE",
+      "name": "Student Centre: East entrance",
+      "building": "STU",
+      "floor": 1,
+      "kind": "EE",
+      "x_m": 453.5,
+      "y_m": 59.0,
+      "z_m": 0.0,
+      "schematic_x": 1364,
+      "schematic_y": 62
+    },
+    {
+      "id": "STU_EW",
+      "name": "Student Centre: West entrance",
+      "building": "STU",
+      "floor": 1,
+      "kind": "EW",
+      "x_m": 397.5,
+      "y_m": 59.0,
+      "z_m": 0.0,
+      "schematic_x": 1156,
+      "schematic_y": 62
+    },
+    {
+      "id": "STU_J1",
+      "name": "Student Centre: Ground-floor junction",
+      "building": "STU",
+      "floor": 1,
+      "kind": "J1",
+      "x_m": 425.5,
+      "y_m": 59.0,
+      "z_m": 0.0,
+      "schematic_x": 1260,
+      "schematic_y": 62
+    },
+    {
+      "id": "STU_J2",
+      "name": "Student Centre: Upper-floor junction",
+      "building": "STU",
+      "floor": 2,
+      "kind": "J2",
+      "x_m": 425.5,
+      "y_m": 65.0,
+      "z_m": 3.5,
+      "schematic_x": 1260,
+      "schematic_y": 247
+    },
+    {
+      "id": "STU_L1",
+      "name": "Student Centre: Elevator stop",
+      "building": "STU",
+      "floor": 1,
+      "kind": "L1",
+      "x_m": 441.5,
+      "y_m": 77.0,
+      "z_m": 0.0,
+      "schematic_x": 1317,
+      "schematic_y": 122
+    },
+    {
+      "id": "STU_L2",
+      "name": "Student Centre: Elevator stop",
+      "building": "STU",
+      "floor": 2,
+      "kind": "L2",
+      "x_m": 441.5,
+      "y_m": 77.0,
+      "z_m": 3.5,
+      "schematic_x": 1317,
+      "schematic_y": 194
+    },
+    {
+      "id": "STU_S1",
+      "name": "Student Centre: Stair landing",
+      "building": "STU",
+      "floor": 1,
+      "kind": "S1",
+      "x_m": 409.5,
+      "y_m": 77.0,
+      "z_m": 0.0,
+      "schematic_x": 1203,
+      "schematic_y": 122
+    },
+    {
+      "id": "STU_S2",
+      "name": "Student Centre: Stair landing",
+      "building": "STU",
+      "floor": 2,
+      "kind": "S2",
+      "x_m": 409.5,
+      "y_m": 77.0,
+      "z_m": 3.5,
+      "schematic_x": 1203,
+      "schematic_y": 194
+    },
+    {
+      "id": "X001",
+      "name": "Extension district 1 junction 1",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 725.71,
+      "y_m": 129.89,
+      "z_m": 0,
+      "schematic_x": 725.71,
+      "schematic_y": 129.89
+    },
+    {
+      "id": "X002",
+      "name": "Extension district 2 junction 2",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 952.52,
+      "y_m": 203.79,
+      "z_m": 0,
+      "schematic_x": 952.52,
+      "schematic_y": 203.79
+    },
+    {
+      "id": "X003",
+      "name": "Extension district 3 junction 3",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1205.42,
+      "y_m": 89.19,
+      "z_m": 0,
+      "schematic_x": 1205.42,
+      "schematic_y": 89.19
+    },
+    {
+      "id": "X004",
+      "name": "Extension district 4 junction 4",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1509.09,
+      "y_m": 453.41,
+      "z_m": 0,
+      "schematic_x": 1509.09,
+      "schematic_y": 453.41
+    },
+    {
+      "id": "X005",
+      "name": "Extension district 1 junction 5",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 822.67,
+      "y_m": 108.63,
+      "z_m": 0,
+      "schematic_x": 822.67,
+      "schematic_y": 108.63
+    },
+    {
+      "id": "X006",
+      "name": "Extension district 2 junction 6",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1020.83,
+      "y_m": 294.36,
+      "z_m": 0,
+      "schematic_x": 1020.83,
+      "schematic_y": 294.36
+    },
+    {
+      "id": "X007",
+      "name": "Extension district 3 junction 7",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1316.86,
+      "y_m": 120.04,
+      "z_m": 0,
+      "schematic_x": 1316.86,
+      "schematic_y": 120.04
+    },
+    {
+      "id": "X008",
+      "name": "Extension district 4 junction 8",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1412.42,
+      "y_m": 389.26,
+      "z_m": 0,
+      "schematic_x": 1412.42,
+      "schematic_y": 389.26
+    },
+    {
+      "id": "X009",
+      "name": "Extension district 1 junction 9",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 645.16,
+      "y_m": 234.31,
+      "z_m": 0,
+      "schematic_x": 645.16,
+      "schematic_y": 234.31
+    },
+    {
+      "id": "X010",
+      "name": "Extension district 2 junction 10",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 946.03,
+      "y_m": 313.36,
+      "z_m": 0,
+      "schematic_x": 946.03,
+      "schematic_y": 313.36
+    },
+    {
+      "id": "X011",
+      "name": "Extension district 3 junction 11",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1264.33,
+      "y_m": 78.69,
+      "z_m": 0,
+      "schematic_x": 1264.33,
+      "schematic_y": 78.69
+    },
+    {
+      "id": "X012",
+      "name": "Extension district 4 junction 12",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1478.52,
+      "y_m": 415.88,
+      "z_m": 0,
+      "schematic_x": 1478.52,
+      "schematic_y": 415.88
+    },
+    {
+      "id": "X013",
+      "name": "Extension district 1 junction 13",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 734.06,
+      "y_m": 32.77,
+      "z_m": 0,
+      "schematic_x": 734.06,
+      "schematic_y": 32.77
+    },
+    {
+      "id": "X014",
+      "name": "Extension district 2 junction 14",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 942.91,
+      "y_m": 364.26,
+      "z_m": 0,
+      "schematic_x": 942.91,
+      "schematic_y": 364.26
+    },
+    {
+      "id": "X015",
+      "name": "Extension district 3 junction 15",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1248.91,
+      "y_m": 94.23,
+      "z_m": 0,
+      "schematic_x": 1248.91,
+      "schematic_y": 94.23
+    },
+    {
+      "id": "X016",
+      "name": "Extension district 4 junction 16",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1394.36,
+      "y_m": 397.41,
+      "z_m": 0,
+      "schematic_x": 1394.36,
+      "schematic_y": 397.41
+    },
+    {
+      "id": "X017",
+      "name": "Extension district 1 junction 17",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 627.13,
+      "y_m": 24.09,
+      "z_m": 0,
+      "schematic_x": 627.13,
+      "schematic_y": 24.09
+    },
+    {
+      "id": "X018",
+      "name": "Extension district 2 junction 18",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 896.57,
+      "y_m": 331.66,
+      "z_m": 0,
+      "schematic_x": 896.57,
+      "schematic_y": 331.66
+    },
+    {
+      "id": "X019",
+      "name": "Extension district 3 junction 19",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1216.08,
+      "y_m": 184.67,
+      "z_m": 0,
+      "schematic_x": 1216.08,
+      "schematic_y": 184.67
+    },
+    {
+      "id": "X020",
+      "name": "Extension district 4 junction 20",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1322.53,
+      "y_m": 450.51,
+      "z_m": 0,
+      "schematic_x": 1322.53,
+      "schematic_y": 450.51
+    },
+    {
+      "id": "X021",
+      "name": "Extension district 1 junction 21",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 809.66,
+      "y_m": 29.97,
+      "z_m": 0,
+      "schematic_x": 809.66,
+      "schematic_y": 29.97
+    },
+    {
+      "id": "X022",
+      "name": "Extension district 2 junction 22",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 830.36,
+      "y_m": 309.62,
+      "z_m": 0,
+      "schematic_x": 830.36,
+      "schematic_y": 309.62
+    },
+    {
+      "id": "X023",
+      "name": "Extension district 3 junction 23",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1205.53,
+      "y_m": 107.41,
+      "z_m": 0,
+      "schematic_x": 1205.53,
+      "schematic_y": 107.41
+    },
+    {
+      "id": "X024",
+      "name": "Extension district 4 junction 24",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1403.96,
+      "y_m": 379.16,
+      "z_m": 0,
+      "schematic_x": 1403.96,
+      "schematic_y": 379.16
+    },
+    {
+      "id": "X025",
+      "name": "Extension district 1 junction 25",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 811.06,
+      "y_m": 81.37,
+      "z_m": 0,
+      "schematic_x": 811.06,
+      "schematic_y": 81.37
+    },
+    {
+      "id": "X026",
+      "name": "Extension district 2 junction 26",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 987.92,
+      "y_m": 368.51,
+      "z_m": 0,
+      "schematic_x": 987.92,
+      "schematic_y": 368.51
+    },
+    {
+      "id": "X027",
+      "name": "Extension district 3 junction 27",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1217.99,
+      "y_m": 104.62,
+      "z_m": 0,
+      "schematic_x": 1217.99,
+      "schematic_y": 104.62
+    },
+    {
+      "id": "X028",
+      "name": "Extension district 4 junction 28",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1440.55,
+      "y_m": 386.5,
+      "z_m": 0,
+      "schematic_x": 1440.55,
+      "schematic_y": 386.5
+    },
+    {
+      "id": "X029",
+      "name": "Extension district 1 junction 29",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 802.07,
+      "y_m": -8.12,
+      "z_m": 0,
+      "schematic_x": 802.07,
+      "schematic_y": -8.12
+    },
+    {
+      "id": "X030",
+      "name": "Extension district 2 junction 30",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1062.47,
+      "y_m": 281.88,
+      "z_m": 0,
+      "schematic_x": 1062.47,
+      "schematic_y": 281.88
+    },
+    {
+      "id": "X031",
+      "name": "Extension district 3 junction 31",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1178.15,
+      "y_m": 93.48,
+      "z_m": 0,
+      "schematic_x": 1178.15,
+      "schematic_y": 93.48
+    },
+    {
+      "id": "X032",
+      "name": "Extension district 4 junction 32",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1458.31,
+      "y_m": 434.7,
+      "z_m": 0,
+      "schematic_x": 1458.31,
+      "schematic_y": 434.7
+    },
+    {
+      "id": "X033",
+      "name": "Extension district 1 junction 33",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 790.35,
+      "y_m": 51.93,
+      "z_m": 0,
+      "schematic_x": 790.35,
+      "schematic_y": 51.93
+    },
+    {
+      "id": "X034",
+      "name": "Extension district 2 junction 34",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 813.08,
+      "y_m": 304.18,
+      "z_m": 0,
+      "schematic_x": 813.08,
+      "schematic_y": 304.18
+    },
+    {
+      "id": "X035",
+      "name": "Extension district 3 junction 35",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1145.43,
+      "y_m": 126.23,
+      "z_m": 0,
+      "schematic_x": 1145.43,
+      "schematic_y": 126.23
+    },
+    {
+      "id": "X036",
+      "name": "Extension district 4 junction 36",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1347.21,
+      "y_m": 446.27,
+      "z_m": 0,
+      "schematic_x": 1347.21,
+      "schematic_y": 446.27
+    },
+    {
+      "id": "X037",
+      "name": "Extension district 1 junction 37",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 740.63,
+      "y_m": 55.81,
+      "z_m": 0,
+      "schematic_x": 740.63,
+      "schematic_y": 55.81
+    },
+    {
+      "id": "X038",
+      "name": "Extension district 2 junction 38",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 900.2,
+      "y_m": 232.47,
+      "z_m": 0,
+      "schematic_x": 900.2,
+      "schematic_y": 232.47
+    },
+    {
+      "id": "X039",
+      "name": "Extension district 3 junction 39",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1181.77,
+      "y_m": 138.3,
+      "z_m": 0,
+      "schematic_x": 1181.77,
+      "schematic_y": 138.3
+    },
+    {
+      "id": "X040",
+      "name": "Extension district 4 junction 40",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1422.12,
+      "y_m": 519.01,
+      "z_m": 0,
+      "schematic_x": 1422.12,
+      "schematic_y": 519.01
+    },
+    {
+      "id": "X041",
+      "name": "Extension district 1 junction 41",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 613.4,
+      "y_m": 39.75,
+      "z_m": 0,
+      "schematic_x": 613.4,
+      "schematic_y": 39.75
+    },
+    {
+      "id": "X042",
+      "name": "Extension district 2 junction 42",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 886.62,
+      "y_m": 332.36,
+      "z_m": 0,
+      "schematic_x": 886.62,
+      "schematic_y": 332.36
+    },
+    {
+      "id": "X043",
+      "name": "Extension district 3 junction 43",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1267.51,
+      "y_m": 119.51,
+      "z_m": 0,
+      "schematic_x": 1267.51,
+      "schematic_y": 119.51
+    },
+    {
+      "id": "X044",
+      "name": "Extension district 4 junction 44",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1303.93,
+      "y_m": 496.7,
+      "z_m": 0,
+      "schematic_x": 1303.93,
+      "schematic_y": 496.7
+    },
+    {
+      "id": "X045",
+      "name": "Extension district 1 junction 45",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 763.79,
+      "y_m": 166.21,
+      "z_m": 0,
+      "schematic_x": 763.79,
+      "schematic_y": 166.21
+    },
+    {
+      "id": "X046",
+      "name": "Extension district 2 junction 46",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 933.27,
+      "y_m": 337.72,
+      "z_m": 0,
+      "schematic_x": 933.27,
+      "schematic_y": 337.72
+    },
+    {
+      "id": "X047",
+      "name": "Extension district 3 junction 47",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1224.65,
+      "y_m": 130.96,
+      "z_m": 0,
+      "schematic_x": 1224.65,
+      "schematic_y": 130.96
+    },
+    {
+      "id": "X048",
+      "name": "Extension district 4 junction 48",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1339.73,
+      "y_m": 429.2,
+      "z_m": 0,
+      "schematic_x": 1339.73,
+      "schematic_y": 429.2
+    },
+    {
+      "id": "X049",
+      "name": "Extension district 1 junction 49",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 732.15,
+      "y_m": 151.75,
+      "z_m": 0,
+      "schematic_x": 732.15,
+      "schematic_y": 151.75
+    },
+    {
+      "id": "X050",
+      "name": "Extension district 2 junction 50",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 973.57,
+      "y_m": 306.02,
+      "z_m": 0,
+      "schematic_x": 973.57,
+      "schematic_y": 306.02
+    },
+    {
+      "id": "X051",
+      "name": "Extension district 3 junction 51",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1238.31,
+      "y_m": 90.98,
+      "z_m": 0,
+      "schematic_x": 1238.31,
+      "schematic_y": 90.98
+    },
+    {
+      "id": "X052",
+      "name": "Extension district 4 junction 52",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1433.05,
+      "y_m": 502.18,
+      "z_m": 0,
+      "schematic_x": 1433.05,
+      "schematic_y": 502.18
+    },
+    {
+      "id": "X053",
+      "name": "Extension district 1 junction 53",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 662.5,
+      "y_m": 144.07,
+      "z_m": 0,
+      "schematic_x": 662.5,
+      "schematic_y": 144.07
+    },
+    {
+      "id": "X054",
+      "name": "Extension district 2 junction 54",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 921.83,
+      "y_m": 285.31,
+      "z_m": 0,
+      "schematic_x": 921.83,
+      "schematic_y": 285.31
+    },
+    {
+      "id": "X055",
+      "name": "Extension district 3 junction 55",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1277.97,
+      "y_m": 135.02,
+      "z_m": 0,
+      "schematic_x": 1277.97,
+      "schematic_y": 135.02
+    },
+    {
+      "id": "X056",
+      "name": "Extension district 4 junction 56",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1530.36,
+      "y_m": 346.14,
+      "z_m": 0,
+      "schematic_x": 1530.36,
+      "schematic_y": 346.14
+    },
+    {
+      "id": "X057",
+      "name": "Extension district 1 junction 57",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 517.31,
+      "y_m": 69.56,
+      "z_m": 0,
+      "schematic_x": 517.31,
+      "schematic_y": 69.56
+    },
+    {
+      "id": "X058",
+      "name": "Extension district 2 junction 58",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 954.56,
+      "y_m": 346.78,
+      "z_m": 0,
+      "schematic_x": 954.56,
+      "schematic_y": 346.78
+    },
+    {
+      "id": "X059",
+      "name": "Extension district 3 junction 59",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1247.75,
+      "y_m": 11.35,
+      "z_m": 0,
+      "schematic_x": 1247.75,
+      "schematic_y": 11.35
+    },
+    {
+      "id": "X060",
+      "name": "Extension district 4 junction 60",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1441.45,
+      "y_m": 498.25,
+      "z_m": 0,
+      "schematic_x": 1441.45,
+      "schematic_y": 498.25
+    },
+    {
+      "id": "X061",
+      "name": "Extension district 1 junction 61",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 778.95,
+      "y_m": 78.95,
+      "z_m": 0,
+      "schematic_x": 778.95,
+      "schematic_y": 78.95
+    },
+    {
+      "id": "X062",
+      "name": "Extension district 2 junction 62",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 912.73,
+      "y_m": 321.36,
+      "z_m": 0,
+      "schematic_x": 912.73,
+      "schematic_y": 321.36
+    },
+    {
+      "id": "X063",
+      "name": "Extension district 3 junction 63",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1073.09,
+      "y_m": 67.7,
+      "z_m": 0,
+      "schematic_x": 1073.09,
+      "schematic_y": 67.7
+    },
+    {
+      "id": "X064",
+      "name": "Extension district 4 junction 64",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1457.13,
+      "y_m": 457.34,
+      "z_m": 0,
+      "schematic_x": 1457.13,
+      "schematic_y": 457.34
+    },
+    {
+      "id": "X065",
+      "name": "Extension district 1 junction 65",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 705.2,
+      "y_m": 65.25,
+      "z_m": 0,
+      "schematic_x": 705.2,
+      "schematic_y": 65.25
+    },
+    {
+      "id": "X066",
+      "name": "Extension district 2 junction 66",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 865.83,
+      "y_m": 375.27,
+      "z_m": 0,
+      "schematic_x": 865.83,
+      "schematic_y": 375.27
+    },
+    {
+      "id": "X067",
+      "name": "Extension district 3 junction 67",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1256.79,
+      "y_m": 100.39,
+      "z_m": 0,
+      "schematic_x": 1256.79,
+      "schematic_y": 100.39
+    },
+    {
+      "id": "X068",
+      "name": "Extension district 4 junction 68",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1293.72,
+      "y_m": 418.97,
+      "z_m": 0,
+      "schematic_x": 1293.72,
+      "schematic_y": 418.97
+    },
+    {
+      "id": "X069",
+      "name": "Extension district 1 junction 69",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 817.76,
+      "y_m": 120.75,
+      "z_m": 0,
+      "schematic_x": 817.76,
+      "schematic_y": 120.75
+    },
+    {
+      "id": "X070",
+      "name": "Extension district 2 junction 70",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 878.78,
+      "y_m": 369.77,
+      "z_m": 0,
+      "schematic_x": 878.78,
+      "schematic_y": 369.77
+    },
+    {
+      "id": "X071",
+      "name": "Extension district 3 junction 71",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1283.2,
+      "y_m": 106.62,
+      "z_m": 0,
+      "schematic_x": 1283.2,
+      "schematic_y": 106.62
+    },
+    {
+      "id": "X072",
+      "name": "Extension district 4 junction 72",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1342.48,
+      "y_m": 524.85,
+      "z_m": 0,
+      "schematic_x": 1342.48,
+      "schematic_y": 524.85
+    },
+    {
+      "id": "X073",
+      "name": "Extension district 1 junction 73",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 644.85,
+      "y_m": -45.45,
+      "z_m": 0,
+      "schematic_x": 644.85,
+      "schematic_y": -45.45
+    },
+    {
+      "id": "X074",
+      "name": "Extension district 2 junction 74",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 854.39,
+      "y_m": 406.57,
+      "z_m": 0,
+      "schematic_x": 854.39,
+      "schematic_y": 406.57
+    },
+    {
+      "id": "X075",
+      "name": "Extension district 3 junction 75",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1242.87,
+      "y_m": 234.89,
+      "z_m": 0,
+      "schematic_x": 1242.87,
+      "schematic_y": 234.89
+    },
+    {
+      "id": "X076",
+      "name": "Extension district 4 junction 76",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1336.83,
+      "y_m": 603.16,
+      "z_m": 0,
+      "schematic_x": 1336.83,
+      "schematic_y": 603.16
+    },
+    {
+      "id": "X077",
+      "name": "Extension district 1 junction 77",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 644.22,
+      "y_m": 3.78,
+      "z_m": 0,
+      "schematic_x": 644.22,
+      "schematic_y": 3.78
+    },
+    {
+      "id": "X078",
+      "name": "Extension district 2 junction 78",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1010.74,
+      "y_m": 276.61,
+      "z_m": 0,
+      "schematic_x": 1010.74,
+      "schematic_y": 276.61
+    },
+    {
+      "id": "X079",
+      "name": "Extension district 3 junction 79",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1156.89,
+      "y_m": 74.38,
+      "z_m": 0,
+      "schematic_x": 1156.89,
+      "schematic_y": 74.38
+    },
+    {
+      "id": "X080",
+      "name": "Extension district 4 junction 80",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1423.02,
+      "y_m": 422.88,
+      "z_m": 0,
+      "schematic_x": 1423.02,
+      "schematic_y": 422.88
+    },
+    {
+      "id": "X081",
+      "name": "Extension district 1 junction 81",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 857.2,
+      "y_m": 123.73,
+      "z_m": 0,
+      "schematic_x": 857.2,
+      "schematic_y": 123.73
+    },
+    {
+      "id": "X082",
+      "name": "Extension district 2 junction 82",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 974.66,
+      "y_m": 243.12,
+      "z_m": 0,
+      "schematic_x": 974.66,
+      "schematic_y": 243.12
+    },
+    {
+      "id": "X083",
+      "name": "Extension district 3 junction 83",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1199.74,
+      "y_m": 84.67,
+      "z_m": 0,
+      "schematic_x": 1199.74,
+      "schematic_y": 84.67
+    },
+    {
+      "id": "X084",
+      "name": "Extension district 4 junction 84",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1362.86,
+      "y_m": 479.07,
+      "z_m": 0,
+      "schematic_x": 1362.86,
+      "schematic_y": 479.07
+    },
+    {
+      "id": "X085",
+      "name": "Extension district 1 junction 85",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 724.21,
+      "y_m": 176.07,
+      "z_m": 0,
+      "schematic_x": 724.21,
+      "schematic_y": 176.07
+    },
+    {
+      "id": "X086",
+      "name": "Extension district 2 junction 86",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 952.54,
+      "y_m": 320.25,
+      "z_m": 0,
+      "schematic_x": 952.54,
+      "schematic_y": 320.25
+    },
+    {
+      "id": "X087",
+      "name": "Extension district 3 junction 87",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1216.04,
+      "y_m": 168.88,
+      "z_m": 0,
+      "schematic_x": 1216.04,
+      "schematic_y": 168.88
+    },
+    {
+      "id": "X088",
+      "name": "Extension district 4 junction 88",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1392.43,
+      "y_m": 435.61,
+      "z_m": 0,
+      "schematic_x": 1392.43,
+      "schematic_y": 435.61
+    },
+    {
+      "id": "X089",
+      "name": "Extension district 1 junction 89",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 733.75,
+      "y_m": 76.85,
+      "z_m": 0,
+      "schematic_x": 733.75,
+      "schematic_y": 76.85
+    },
+    {
+      "id": "X090",
+      "name": "Extension district 2 junction 90",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 893.71,
+      "y_m": 311.73,
+      "z_m": 0,
+      "schematic_x": 893.71,
+      "schematic_y": 311.73
+    },
+    {
+      "id": "X091",
+      "name": "Extension district 3 junction 91",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1158.35,
+      "y_m": 85.09,
+      "z_m": 0,
+      "schematic_x": 1158.35,
+      "schematic_y": 85.09
+    },
+    {
+      "id": "X092",
+      "name": "Extension district 4 junction 92",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1475.51,
+      "y_m": 490.08,
+      "z_m": 0,
+      "schematic_x": 1475.51,
+      "schematic_y": 490.08
+    },
+    {
+      "id": "X093",
+      "name": "Extension district 1 junction 93",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 762.03,
+      "y_m": 119.63,
+      "z_m": 0,
+      "schematic_x": 762.03,
+      "schematic_y": 119.63
+    },
+    {
+      "id": "X094",
+      "name": "Extension district 2 junction 94",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1008.67,
+      "y_m": 378.73,
+      "z_m": 0,
+      "schematic_x": 1008.67,
+      "schematic_y": 378.73
+    },
+    {
+      "id": "X095",
+      "name": "Extension district 3 junction 95",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1249.42,
+      "y_m": 24.13,
+      "z_m": 0,
+      "schematic_x": 1249.42,
+      "schematic_y": 24.13
+    },
+    {
+      "id": "X096",
+      "name": "Extension district 4 junction 96",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1292.08,
+      "y_m": 323.85,
+      "z_m": 0,
+      "schematic_x": 1292.08,
+      "schematic_y": 323.85
+    },
+    {
+      "id": "X097",
+      "name": "Extension district 1 junction 97",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 635.11,
+      "y_m": 174.79,
+      "z_m": 0,
+      "schematic_x": 635.11,
+      "schematic_y": 174.79
+    },
+    {
+      "id": "X098",
+      "name": "Extension district 2 junction 98",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 939.88,
+      "y_m": 272.44,
+      "z_m": 0,
+      "schematic_x": 939.88,
+      "schematic_y": 272.44
+    },
+    {
+      "id": "X099",
+      "name": "Extension district 3 junction 99",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1264.57,
+      "y_m": 168.6,
+      "z_m": 0,
+      "schematic_x": 1264.57,
+      "schematic_y": 168.6
+    },
+    {
+      "id": "X100",
+      "name": "Extension district 4 junction 100",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1391.23,
+      "y_m": 471.63,
+      "z_m": 0,
+      "schematic_x": 1391.23,
+      "schematic_y": 471.63
+    },
+    {
+      "id": "X101",
+      "name": "Extension district 1 junction 101",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 774.26,
+      "y_m": 47.57,
+      "z_m": 0,
+      "schematic_x": 774.26,
+      "schematic_y": 47.57
+    },
+    {
+      "id": "X102",
+      "name": "Extension district 2 junction 102",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 889.64,
+      "y_m": 252.27,
+      "z_m": 0,
+      "schematic_x": 889.64,
+      "schematic_y": 252.27
+    },
+    {
+      "id": "X103",
+      "name": "Extension district 3 junction 103",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1284.16,
+      "y_m": 92.19,
+      "z_m": 0,
+      "schematic_x": 1284.16,
+      "schematic_y": 92.19
+    },
+    {
+      "id": "X104",
+      "name": "Extension district 4 junction 104",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1378.96,
+      "y_m": 391.43,
+      "z_m": 0,
+      "schematic_x": 1378.96,
+      "schematic_y": 391.43
+    },
+    {
+      "id": "X105",
+      "name": "Extension district 1 junction 105",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 599.62,
+      "y_m": 129.46,
+      "z_m": 0,
+      "schematic_x": 599.62,
+      "schematic_y": 129.46
+    },
+    {
+      "id": "X106",
+      "name": "Extension district 2 junction 106",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1021.44,
+      "y_m": 255.0,
+      "z_m": 0,
+      "schematic_x": 1021.44,
+      "schematic_y": 255.0
+    },
+    {
+      "id": "X107",
+      "name": "Extension district 3 junction 107",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1191.12,
+      "y_m": 38.66,
+      "z_m": 0,
+      "schematic_x": 1191.12,
+      "schematic_y": 38.66
+    },
+    {
+      "id": "X108",
+      "name": "Extension district 4 junction 108",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1433.28,
+      "y_m": 446.27,
+      "z_m": 0,
+      "schematic_x": 1433.28,
+      "schematic_y": 446.27
+    },
+    {
+      "id": "X109",
+      "name": "Extension district 1 junction 109",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 668.08,
+      "y_m": 59.42,
+      "z_m": 0,
+      "schematic_x": 668.08,
+      "schematic_y": 59.42
+    },
+    {
+      "id": "X110",
+      "name": "Extension district 2 junction 110",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 877.53,
+      "y_m": 335.39,
+      "z_m": 0,
+      "schematic_x": 877.53,
+      "schematic_y": 335.39
+    },
+    {
+      "id": "X111",
+      "name": "Extension district 3 junction 111",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1196.01,
+      "y_m": 142.65,
+      "z_m": 0,
+      "schematic_x": 1196.01,
+      "schematic_y": 142.65
+    },
+    {
+      "id": "X112",
+      "name": "Extension district 4 junction 112",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1342.3,
+      "y_m": 511.35,
+      "z_m": 0,
+      "schematic_x": 1342.3,
+      "schematic_y": 511.35
+    },
+    {
+      "id": "X113",
+      "name": "Extension district 1 junction 113",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 764.66,
+      "y_m": 38.77,
+      "z_m": 0,
+      "schematic_x": 764.66,
+      "schematic_y": 38.77
+    },
+    {
+      "id": "X114",
+      "name": "Extension district 2 junction 114",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 928.04,
+      "y_m": 185.19,
+      "z_m": 0,
+      "schematic_x": 928.04,
+      "schematic_y": 185.19
+    },
+    {
+      "id": "X115",
+      "name": "Extension district 3 junction 115",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1119.32,
+      "y_m": -48.5,
+      "z_m": 0,
+      "schematic_x": 1119.32,
+      "schematic_y": -48.5
+    },
+    {
+      "id": "X116",
+      "name": "Extension district 4 junction 116",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1407.26,
+      "y_m": 351.63,
+      "z_m": 0,
+      "schematic_x": 1407.26,
+      "schematic_y": 351.63
+    },
+    {
+      "id": "X117",
+      "name": "Extension district 1 junction 117",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 817.14,
+      "y_m": 45.87,
+      "z_m": 0,
+      "schematic_x": 817.14,
+      "schematic_y": 45.87
+    },
+    {
+      "id": "X118",
+      "name": "Extension district 2 junction 118",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 984.57,
+      "y_m": 311.82,
+      "z_m": 0,
+      "schematic_x": 984.57,
+      "schematic_y": 311.82
+    },
+    {
+      "id": "X119",
+      "name": "Extension district 3 junction 119",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1239.12,
+      "y_m": 99.15,
+      "z_m": 0,
+      "schematic_x": 1239.12,
+      "schematic_y": 99.15
+    },
+    {
+      "id": "X120",
+      "name": "Extension district 4 junction 120",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1432.07,
+      "y_m": 366.97,
+      "z_m": 0,
+      "schematic_x": 1432.07,
+      "schematic_y": 366.97
+    },
+    {
+      "id": "X121",
+      "name": "Extension district 1 junction 121",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 809.33,
+      "y_m": 91.37,
+      "z_m": 0,
+      "schematic_x": 809.33,
+      "schematic_y": 91.37
+    },
+    {
+      "id": "X122",
+      "name": "Extension district 2 junction 122",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 923.13,
+      "y_m": 353.67,
+      "z_m": 0,
+      "schematic_x": 923.13,
+      "schematic_y": 353.67
+    },
+    {
+      "id": "X123",
+      "name": "Extension district 3 junction 123",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1086.35,
+      "y_m": 252.27,
+      "z_m": 0,
+      "schematic_x": 1086.35,
+      "schematic_y": 252.27
+    },
+    {
+      "id": "X124",
+      "name": "Extension district 4 junction 124",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1363.44,
+      "y_m": 324.58,
+      "z_m": 0,
+      "schematic_x": 1363.44,
+      "schematic_y": 324.58
+    },
+    {
+      "id": "X125",
+      "name": "Extension district 1 junction 125",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 771.13,
+      "y_m": 32.53,
+      "z_m": 0,
+      "schematic_x": 771.13,
+      "schematic_y": 32.53
+    },
+    {
+      "id": "X126",
+      "name": "Extension district 2 junction 126",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 869.32,
+      "y_m": 348.18,
+      "z_m": 0,
+      "schematic_x": 869.32,
+      "schematic_y": 348.18
+    },
+    {
+      "id": "X127",
+      "name": "Extension district 3 junction 127",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1285.99,
+      "y_m": -47.4,
+      "z_m": 0,
+      "schematic_x": 1285.99,
+      "schematic_y": -47.4
+    },
+    {
+      "id": "X128",
+      "name": "Extension district 4 junction 128",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1264.86,
+      "y_m": 360.75,
+      "z_m": 0,
+      "schematic_x": 1264.86,
+      "schematic_y": 360.75
+    },
+    {
+      "id": "X129",
+      "name": "Extension district 1 junction 129",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 628.42,
+      "y_m": 54.6,
+      "z_m": 0,
+      "schematic_x": 628.42,
+      "schematic_y": 54.6
+    },
+    {
+      "id": "X130",
+      "name": "Extension district 2 junction 130",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 910.81,
+      "y_m": 342.16,
+      "z_m": 0,
+      "schematic_x": 910.81,
+      "schematic_y": 342.16
+    },
+    {
+      "id": "X131",
+      "name": "Extension district 3 junction 131",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1197.75,
+      "y_m": 226.53,
+      "z_m": 0,
+      "schematic_x": 1197.75,
+      "schematic_y": 226.53
+    },
+    {
+      "id": "X132",
+      "name": "Extension district 4 junction 132",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1423.21,
+      "y_m": 468.6,
+      "z_m": 0,
+      "schematic_x": 1423.21,
+      "schematic_y": 468.6
+    },
+    {
+      "id": "X133",
+      "name": "Extension district 1 junction 133",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 804.43,
+      "y_m": 171.97,
+      "z_m": 0,
+      "schematic_x": 804.43,
+      "schematic_y": 171.97
+    },
+    {
+      "id": "X134",
+      "name": "Extension district 2 junction 134",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 898.72,
+      "y_m": 386.47,
+      "z_m": 0,
+      "schematic_x": 898.72,
+      "schematic_y": 386.47
+    },
+    {
+      "id": "X135",
+      "name": "Extension district 3 junction 135",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1293.49,
+      "y_m": 100.05,
+      "z_m": 0,
+      "schematic_x": 1293.49,
+      "schematic_y": 100.05
+    },
+    {
+      "id": "X136",
+      "name": "Extension district 4 junction 136",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 1377.71,
+      "y_m": 420.15,
+      "z_m": 0,
+      "schematic_x": 1377.71,
+      "schematic_y": 420.15
+    },
+    {
+      "id": "X137",
+      "name": "Extension district 1 junction 137",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 700.05,
+      "y_m": -7.96,
+      "z_m": 0,
+      "schematic_x": 700.05,
+      "schematic_y": -7.96
+    },
+    {
+      "id": "X138",
+      "name": "Extension district 2 junction 138",
+      "building": null,
+      "floor": 0,
+      "kind": "district_junction",
+      "x_m": 815.24,
+      "y_m": 405.79,
+      "z_m": 0,
+      "schematic_x": 815.24,
+      "schematic_y": 405.79
+    }
+  ],
+  "edges": [
+    {
+      "id": "corridor:ART_EE:ART_J1",
+      "from": "ART_EE",
+      "to": "ART_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          96.0,
+          176.5,
+          0.0
+        ],
+        [
+          68.0,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ART_EW:ART_J1",
+      "from": "ART_EW",
+      "to": "ART_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          40.0,
+          176.5,
+          0.0
+        ],
+        [
+          68.0,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ART_J1:ART_L1",
+      "from": "ART_J1",
+      "to": "ART_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          68.0,
+          176.5,
+          0.0
+        ],
+        [
+          84.0,
+          194.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ART_J1:ART_S1",
+      "from": "ART_J1",
+      "to": "ART_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          68.0,
+          176.5,
+          0.0
+        ],
+        [
+          52.0,
+          194.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ART_J2:ART_D2",
+      "from": "ART_J2",
+      "to": "ART_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          68.0,
+          182.5,
+          3.5
+        ],
+        [
+          68.0,
+          158.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ART_L2:ART_J2",
+      "from": "ART_L2",
+      "to": "ART_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          84.0,
+          194.5,
+          3.5
+        ],
+        [
+          68.0,
+          182.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ART_S2:ART_J2",
+      "from": "ART_S2",
+      "to": "ART_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          52.0,
+          194.5,
+          3.5
+        ],
+        [
+          68.0,
+          182.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:BUS_EE:BUS_J1",
+      "from": "BUS_EE",
+      "to": "BUS_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          454.5,
+          297.5,
+          0.0
+        ],
+        [
+          426.5,
+          297.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:BUS_EW:BUS_J1",
+      "from": "BUS_EW",
+      "to": "BUS_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          398.5,
+          297.5,
+          0.0
+        ],
+        [
+          426.5,
+          297.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:BUS_J1:BUS_L1",
+      "from": "BUS_J1",
+      "to": "BUS_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          426.5,
+          297.5,
+          0.0
+        ],
+        [
+          442.5,
+          315.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:BUS_J1:BUS_S1",
+      "from": "BUS_J1",
+      "to": "BUS_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          426.5,
+          297.5,
+          0.0
+        ],
+        [
+          410.5,
+          315.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:BUS_J2:BUS_D2",
+      "from": "BUS_J2",
+      "to": "BUS_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          426.5,
+          303.5,
+          3.5
+        ],
+        [
+          426.5,
+          279.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:BUS_L2:BUS_J2",
+      "from": "BUS_L2",
+      "to": "BUS_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          442.5,
+          315.5,
+          3.5
+        ],
+        [
+          426.5,
+          303.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:BUS_S2:BUS_J2",
+      "from": "BUS_S2",
+      "to": "BUS_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          410.5,
+          315.5,
+          3.5
+        ],
+        [
+          426.5,
+          303.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:CMP_EE:CMP_J1",
+      "from": "CMP_EE",
+      "to": "CMP_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          456.5,
+          176.5,
+          0.0
+        ],
+        [
+          428.5,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:CMP_EW:CMP_J1",
+      "from": "CMP_EW",
+      "to": "CMP_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          400.5,
+          176.5,
+          0.0
+        ],
+        [
+          428.5,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:CMP_J1:CMP_L1",
+      "from": "CMP_J1",
+      "to": "CMP_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          428.5,
+          176.5,
+          0.0
+        ],
+        [
+          444.5,
+          194.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:CMP_J1:CMP_S1",
+      "from": "CMP_J1",
+      "to": "CMP_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          428.5,
+          176.5,
+          0.0
+        ],
+        [
+          412.5,
+          194.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:CMP_J2:CMP_D2",
+      "from": "CMP_J2",
+      "to": "CMP_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          428.5,
+          182.5,
+          3.5
+        ],
+        [
+          428.5,
+          158.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:CMP_L2:CMP_J2",
+      "from": "CMP_L2",
+      "to": "CMP_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          444.5,
+          194.5,
+          3.5
+        ],
+        [
+          428.5,
+          182.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:CMP_S2:CMP_J2",
+      "from": "CMP_S2",
+      "to": "CMP_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          412.5,
+          194.5,
+          3.5
+        ],
+        [
+          428.5,
+          182.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:DIN_EE:DIN_J1",
+      "from": "DIN_EE",
+      "to": "DIN_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          211.0,
+          53.0,
+          0.0
+        ],
+        [
+          183.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:DIN_EW:DIN_J1",
+      "from": "DIN_EW",
+      "to": "DIN_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          155.0,
+          53.0,
+          0.0
+        ],
+        [
+          183.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:DIN_J1:DIN_L1",
+      "from": "DIN_J1",
+      "to": "DIN_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          183.0,
+          53.0,
+          0.0
+        ],
+        [
+          199.0,
+          71.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:DIN_J1:DIN_S1",
+      "from": "DIN_J1",
+      "to": "DIN_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          183.0,
+          53.0,
+          0.0
+        ],
+        [
+          167.0,
+          71.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:DIN_J2:DIN_D2",
+      "from": "DIN_J2",
+      "to": "DIN_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          183.0,
+          59.0,
+          3.5
+        ],
+        [
+          183.0,
+          35.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:DIN_L2:DIN_J2",
+      "from": "DIN_L2",
+      "to": "DIN_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          199.0,
+          71.0,
+          3.5
+        ],
+        [
+          183.0,
+          59.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:DIN_S2:DIN_J2",
+      "from": "DIN_S2",
+      "to": "DIN_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          167.0,
+          71.0,
+          3.5
+        ],
+        [
+          183.0,
+          59.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ENG_EE:ENG_J1",
+      "from": "ENG_EE",
+      "to": "ENG_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          579.0,
+          181.5,
+          0.0
+        ],
+        [
+          551.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ENG_EW:ENG_J1",
+      "from": "ENG_EW",
+      "to": "ENG_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          523.0,
+          181.5,
+          0.0
+        ],
+        [
+          551.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ENG_J1:ENG_L1",
+      "from": "ENG_J1",
+      "to": "ENG_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          551.0,
+          181.5,
+          0.0
+        ],
+        [
+          567.0,
+          199.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ENG_J1:ENG_S1",
+      "from": "ENG_J1",
+      "to": "ENG_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          551.0,
+          181.5,
+          0.0
+        ],
+        [
+          535.0,
+          199.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ENG_J2:ENG_D2",
+      "from": "ENG_J2",
+      "to": "ENG_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          551.0,
+          187.5,
+          3.5
+        ],
+        [
+          551.0,
+          163.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ENG_L2:ENG_J2",
+      "from": "ENG_L2",
+      "to": "ENG_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          567.0,
+          199.5,
+          3.5
+        ],
+        [
+          551.0,
+          187.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:ENG_S2:ENG_J2",
+      "from": "ENG_S2",
+      "to": "ENG_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          535.0,
+          199.5,
+          3.5
+        ],
+        [
+          551.0,
+          187.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:HLT_EE:HLT_J1",
+      "from": "HLT_EE",
+      "to": "HLT_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          208.0,
+          307.5,
+          0.0
+        ],
+        [
+          180.0,
+          307.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:HLT_EW:HLT_J1",
+      "from": "HLT_EW",
+      "to": "HLT_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          152.0,
+          307.5,
+          0.0
+        ],
+        [
+          180.0,
+          307.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:HLT_J1:HLT_L1",
+      "from": "HLT_J1",
+      "to": "HLT_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          180.0,
+          307.5,
+          0.0
+        ],
+        [
+          196.0,
+          325.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:HLT_J1:HLT_S1",
+      "from": "HLT_J1",
+      "to": "HLT_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          180.0,
+          307.5,
+          0.0
+        ],
+        [
+          164.0,
+          325.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:HLT_J2:HLT_D2",
+      "from": "HLT_J2",
+      "to": "HLT_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          180.0,
+          313.5,
+          3.5
+        ],
+        [
+          180.0,
+          289.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:HLT_L2:HLT_J2",
+      "from": "HLT_L2",
+      "to": "HLT_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          196.0,
+          325.5,
+          3.5
+        ],
+        [
+          180.0,
+          313.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:HLT_S2:HLT_J2",
+      "from": "HLT_S2",
+      "to": "HLT_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          164.0,
+          325.5,
+          3.5
+        ],
+        [
+          180.0,
+          313.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:LIB_EE:LIB_J1",
+      "from": "LIB_EE",
+      "to": "LIB_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          208.0,
+          181.5,
+          0.0
+        ],
+        [
+          180.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:LIB_EW:LIB_J1",
+      "from": "LIB_EW",
+      "to": "LIB_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          152.0,
+          181.5,
+          0.0
+        ],
+        [
+          180.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:LIB_J1:LIB_L1",
+      "from": "LIB_J1",
+      "to": "LIB_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          180.0,
+          181.5,
+          0.0
+        ],
+        [
+          196.0,
+          199.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:LIB_J1:LIB_S1",
+      "from": "LIB_J1",
+      "to": "LIB_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          180.0,
+          181.5,
+          0.0
+        ],
+        [
+          164.0,
+          199.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:LIB_J2:LIB_D2",
+      "from": "LIB_J2",
+      "to": "LIB_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          180.0,
+          187.5,
+          3.5
+        ],
+        [
+          180.0,
+          163.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:LIB_L2:LIB_J2",
+      "from": "LIB_L2",
+      "to": "LIB_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          196.0,
+          199.5,
+          3.5
+        ],
+        [
+          180.0,
+          187.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:LIB_S2:LIB_J2",
+      "from": "LIB_S2",
+      "to": "LIB_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          164.0,
+          199.5,
+          3.5
+        ],
+        [
+          180.0,
+          187.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RN_EE:RN_J1",
+      "from": "RN_EE",
+      "to": "RN_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          89.0,
+          303.5,
+          0.0
+        ],
+        [
+          61.0,
+          303.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RN_EW:RN_J1",
+      "from": "RN_EW",
+      "to": "RN_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          33.0,
+          303.5,
+          0.0
+        ],
+        [
+          61.0,
+          303.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RN_J1:RN_L1",
+      "from": "RN_J1",
+      "to": "RN_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          61.0,
+          303.5,
+          0.0
+        ],
+        [
+          77.0,
+          321.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RN_J1:RN_S1",
+      "from": "RN_J1",
+      "to": "RN_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          61.0,
+          303.5,
+          0.0
+        ],
+        [
+          45.0,
+          321.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RN_J2:RN_D2",
+      "from": "RN_J2",
+      "to": "RN_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          61.0,
+          309.5,
+          3.5
+        ],
+        [
+          61.0,
+          285.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RN_L2:RN_J2",
+      "from": "RN_L2",
+      "to": "RN_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          77.0,
+          321.5,
+          3.5
+        ],
+        [
+          61.0,
+          309.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RN_S2:RN_J2",
+      "from": "RN_S2",
+      "to": "RN_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          45.0,
+          321.5,
+          3.5
+        ],
+        [
+          61.0,
+          309.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RS_EE:RS_J1",
+      "from": "RS_EE",
+      "to": "RS_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          90.0,
+          53.0,
+          0.0
+        ],
+        [
+          62.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RS_EW:RS_J1",
+      "from": "RS_EW",
+      "to": "RS_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          34.0,
+          53.0,
+          0.0
+        ],
+        [
+          62.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RS_J1:RS_L1",
+      "from": "RS_J1",
+      "to": "RS_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          62.0,
+          53.0,
+          0.0
+        ],
+        [
+          78.0,
+          71.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RS_J1:RS_S1",
+      "from": "RS_J1",
+      "to": "RS_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          62.0,
+          53.0,
+          0.0
+        ],
+        [
+          46.0,
+          71.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RS_J2:RS_D2",
+      "from": "RS_J2",
+      "to": "RS_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          62.0,
+          59.0,
+          3.5
+        ],
+        [
+          62.0,
+          35.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RS_L2:RS_J2",
+      "from": "RS_L2",
+      "to": "RS_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          78.0,
+          71.0,
+          3.5
+        ],
+        [
+          62.0,
+          59.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:RS_S2:RS_J2",
+      "from": "RS_S2",
+      "to": "RS_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          46.0,
+          71.0,
+          3.5
+        ],
+        [
+          62.0,
+          59.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SCI_EE:SCI_J1",
+      "from": "SCI_EE",
+      "to": "SCI_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          576.0,
+          305.5,
+          0.0
+        ],
+        [
+          548.0,
+          305.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SCI_EW:SCI_J1",
+      "from": "SCI_EW",
+      "to": "SCI_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          520.0,
+          305.5,
+          0.0
+        ],
+        [
+          548.0,
+          305.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SCI_J1:SCI_L1",
+      "from": "SCI_J1",
+      "to": "SCI_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          548.0,
+          305.5,
+          0.0
+        ],
+        [
+          564.0,
+          323.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SCI_J1:SCI_S1",
+      "from": "SCI_J1",
+      "to": "SCI_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          548.0,
+          305.5,
+          0.0
+        ],
+        [
+          532.0,
+          323.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SCI_J2:SCI_D2",
+      "from": "SCI_J2",
+      "to": "SCI_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          548.0,
+          311.5,
+          3.5
+        ],
+        [
+          548.0,
+          287.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SCI_L2:SCI_J2",
+      "from": "SCI_L2",
+      "to": "SCI_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          564.0,
+          323.5,
+          3.5
+        ],
+        [
+          548.0,
+          311.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SCI_S2:SCI_J2",
+      "from": "SCI_S2",
+      "to": "SCI_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          532.0,
+          323.5,
+          3.5
+        ],
+        [
+          548.0,
+          311.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SPT_EE:SPT_J1",
+      "from": "SPT_EE",
+      "to": "SPT_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          572.0,
+          55.0,
+          0.0
+        ],
+        [
+          544.0,
+          55.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SPT_EW:SPT_J1",
+      "from": "SPT_EW",
+      "to": "SPT_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          516.0,
+          55.0,
+          0.0
+        ],
+        [
+          544.0,
+          55.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SPT_J1:SPT_L1",
+      "from": "SPT_J1",
+      "to": "SPT_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          544.0,
+          55.0,
+          0.0
+        ],
+        [
+          560.0,
+          73.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SPT_J1:SPT_S1",
+      "from": "SPT_J1",
+      "to": "SPT_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          544.0,
+          55.0,
+          0.0
+        ],
+        [
+          528.0,
+          73.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SPT_J2:SPT_D2",
+      "from": "SPT_J2",
+      "to": "SPT_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          544.0,
+          61.0,
+          3.5
+        ],
+        [
+          544.0,
+          37.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SPT_L2:SPT_J2",
+      "from": "SPT_L2",
+      "to": "SPT_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          560.0,
+          73.0,
+          3.5
+        ],
+        [
+          544.0,
+          61.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:SPT_S2:SPT_J2",
+      "from": "SPT_S2",
+      "to": "SPT_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          528.0,
+          73.0,
+          3.5
+        ],
+        [
+          544.0,
+          61.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:STU_EE:STU_J1",
+      "from": "STU_EE",
+      "to": "STU_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          453.5,
+          59.0,
+          0.0
+        ],
+        [
+          425.5,
+          59.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:STU_EW:STU_J1",
+      "from": "STU_EW",
+      "to": "STU_J1",
+      "type": "corridor",
+      "cost_ms": 20000,
+      "base_seconds": 20.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 28.0,
+      "open": true,
+      "geometry_m": [
+        [
+          397.5,
+          59.0,
+          0.0
+        ],
+        [
+          425.5,
+          59.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:STU_J1:STU_L1",
+      "from": "STU_J1",
+      "to": "STU_L1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          425.5,
+          59.0,
+          0.0
+        ],
+        [
+          441.5,
+          77.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:STU_J1:STU_S1",
+      "from": "STU_J1",
+      "to": "STU_S1",
+      "type": "corridor",
+      "cost_ms": 17300,
+      "base_seconds": 17.202278,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.083189,
+      "open": true,
+      "geometry_m": [
+        [
+          425.5,
+          59.0,
+          0.0
+        ],
+        [
+          409.5,
+          77.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "corridor:STU_J2:STU_D2",
+      "from": "STU_J2",
+      "to": "STU_D2",
+      "type": "corridor",
+      "cost_ms": 17200,
+      "base_seconds": 17.142857,
+      "delay_seconds": 0,
+      "horizontal_length_m": 24.0,
+      "open": true,
+      "geometry_m": [
+        [
+          425.5,
+          65.0,
+          3.5
+        ],
+        [
+          425.5,
+          41.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:STU_L2:STU_J2",
+      "from": "STU_L2",
+      "to": "STU_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          441.5,
+          77.0,
+          3.5
+        ],
+        [
+          425.5,
+          65.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "corridor:STU_S2:STU_J2",
+      "from": "STU_S2",
+      "to": "STU_J2",
+      "type": "corridor",
+      "cost_ms": 14300,
+      "base_seconds": 14.285714,
+      "delay_seconds": 0,
+      "horizontal_length_m": 20.0,
+      "open": true,
+      "geometry_m": [
+        [
+          409.5,
+          77.0,
+          3.5
+        ],
+        [
+          425.5,
+          65.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:ART_L1:ART_L2",
+      "from": "ART_L1",
+      "to": "ART_L2",
+      "type": "elevator",
+      "cost_ms": 29000,
+      "base_seconds": 8,
+      "delay_seconds": 21,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          84.0,
+          194.5,
+          0.0
+        ],
+        [
+          84.0,
+          194.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:BUS_L1:BUS_L2",
+      "from": "BUS_L1",
+      "to": "BUS_L2",
+      "type": "elevator",
+      "cost_ms": 35000,
+      "base_seconds": 8,
+      "delay_seconds": 27,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          442.5,
+          315.5,
+          0.0
+        ],
+        [
+          442.5,
+          315.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:CMP_L1:CMP_L2",
+      "from": "CMP_L1",
+      "to": "CMP_L2",
+      "type": "elevator",
+      "cost_ms": 21000,
+      "base_seconds": 8,
+      "delay_seconds": 13,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          444.5,
+          194.5,
+          0.0
+        ],
+        [
+          444.5,
+          194.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:DIN_L1:DIN_L2",
+      "from": "DIN_L1",
+      "to": "DIN_L2",
+      "type": "elevator",
+      "cost_ms": 20000,
+      "base_seconds": 8,
+      "delay_seconds": 12,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          199.0,
+          71.0,
+          0.0
+        ],
+        [
+          199.0,
+          71.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:ENG_L1:ENG_L2",
+      "from": "ENG_L1",
+      "to": "ENG_L2",
+      "type": "elevator",
+      "cost_ms": 31000,
+      "base_seconds": 8,
+      "delay_seconds": 23,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          567.0,
+          199.5,
+          0.0
+        ],
+        [
+          567.0,
+          199.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:HLT_L1:HLT_L2",
+      "from": "HLT_L1",
+      "to": "HLT_L2",
+      "type": "elevator",
+      "cost_ms": 25000,
+      "base_seconds": 8,
+      "delay_seconds": 17,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          196.0,
+          325.5,
+          0.0
+        ],
+        [
+          196.0,
+          325.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:LIB_L1:LIB_L2",
+      "from": "LIB_L1",
+      "to": "LIB_L2",
+      "type": "elevator",
+      "cost_ms": 19000,
+      "base_seconds": 8,
+      "delay_seconds": 11,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          196.0,
+          199.5,
+          0.0
+        ],
+        [
+          196.0,
+          199.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:RN_L1:RN_L2",
+      "from": "RN_L1",
+      "to": "RN_L2",
+      "type": "elevator",
+      "cost_ms": 25000,
+      "base_seconds": 8,
+      "delay_seconds": 17,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          77.0,
+          321.5,
+          0.0
+        ],
+        [
+          77.0,
+          321.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:RS_L1:RS_L2",
+      "from": "RS_L1",
+      "to": "RS_L2",
+      "type": "elevator",
+      "cost_ms": 18000,
+      "base_seconds": 8,
+      "delay_seconds": 10,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          78.0,
+          71.0,
+          0.0
+        ],
+        [
+          78.0,
+          71.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:SCI_L1:SCI_L2",
+      "from": "SCI_L1",
+      "to": "SCI_L2",
+      "type": "elevator",
+      "cost_ms": 26000,
+      "base_seconds": 8,
+      "delay_seconds": 18,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          564.0,
+          323.5,
+          0.0
+        ],
+        [
+          564.0,
+          323.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:SPT_L1:SPT_L2",
+      "from": "SPT_L1",
+      "to": "SPT_L2",
+      "type": "elevator",
+      "cost_ms": 39000,
+      "base_seconds": 8,
+      "delay_seconds": 31,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          560.0,
+          73.0,
+          0.0
+        ],
+        [
+          560.0,
+          73.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "elevator:STU_L1:STU_L2",
+      "from": "STU_L1",
+      "to": "STU_L2",
+      "type": "elevator",
+      "cost_ms": 40000,
+      "base_seconds": 8,
+      "delay_seconds": 32,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          441.5,
+          77.0,
+          0.0
+        ],
+        [
+          441.5,
+          77.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O01:RS_EW",
+      "from": "O01",
+      "to": "RS_EW",
+      "type": "entrance",
+      "cost_ms": 47000,
+      "base_seconds": 44.977319,
+      "delay_seconds": 2,
+      "horizontal_length_m": 62.968246,
+      "open": false,
+      "geometry_m": [
+        [
+          0.0,
+          0.0,
+          0
+        ],
+        [
+          34.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O02:DIN_EW",
+      "from": "O02",
+      "to": "DIN_EW",
+      "type": "entrance",
+      "cost_ms": 44500,
+      "base_seconds": 42.486492,
+      "delay_seconds": 2,
+      "horizontal_length_m": 59.481089,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          0.0,
+          0
+        ],
+        [
+          155.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O04:STU_EW",
+      "from": "O04",
+      "to": "STU_EW",
+      "type": "entrance",
+      "cost_ms": 52400,
+      "base_seconds": 50.321669,
+      "delay_seconds": 2,
+      "horizontal_length_m": 70.450337,
+      "open": true,
+      "geometry_m": [
+        [
+          359.0,
+          0.0,
+          0
+        ],
+        [
+          397.5,
+          59.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O05:SPT_EW",
+      "from": "O05",
+      "to": "SPT_EW",
+      "type": "entrance",
+      "cost_ms": 45500,
+      "base_seconds": 43.454175,
+      "delay_seconds": 2,
+      "horizontal_length_m": 60.835845,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          0.0,
+          0
+        ],
+        [
+          516.0,
+          55.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O07:ART_EW",
+      "from": "O07",
+      "to": "ART_EW",
+      "type": "entrance",
+      "cost_ms": 56300,
+      "base_seconds": 54.211651,
+      "delay_seconds": 2,
+      "horizontal_length_m": 75.896311,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          112.0,
+          0
+        ],
+        [
+          40.0,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O08:LIB_EW",
+      "from": "O08",
+      "to": "LIB_EW",
+      "type": "entrance",
+      "cost_ms": 54600,
+      "base_seconds": 52.519433,
+      "delay_seconds": 2,
+      "horizontal_length_m": 73.527206,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          112.0,
+          0
+        ],
+        [
+          152.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O08:RS_EE",
+      "from": "O08",
+      "to": "RS_EE",
+      "type": "entrance",
+      "cost_ms": 52200,
+      "base_seconds": 50.127389,
+      "delay_seconds": 2,
+      "horizontal_length_m": 70.178344,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          112.0,
+          0
+        ],
+        [
+          90.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O09:DIN_EE",
+      "from": "O09",
+      "to": "DIN_EE",
+      "type": "entrance",
+      "cost_ms": 49000,
+      "base_seconds": 46.958514,
+      "delay_seconds": 2,
+      "horizontal_length_m": 65.74192,
+      "open": true,
+      "geometry_m": [
+        [
+          240.0,
+          112.0,
+          0
+        ],
+        [
+          211.0,
+          53.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O10:CMP_EW",
+      "from": "O10",
+      "to": "CMP_EW",
+      "type": "entrance",
+      "cost_ms": 56800,
+      "base_seconds": 54.783898,
+      "delay_seconds": 2,
+      "horizontal_length_m": 76.697458,
+      "open": false,
+      "geometry_m": [
+        [
+          359.0,
+          112.0,
+          0
+        ],
+        [
+          400.5,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O11:ENG_EW",
+      "from": "O11",
+      "to": "ENG_EW",
+      "type": "entrance",
+      "cost_ms": 57000,
+      "base_seconds": 54.954759,
+      "delay_seconds": 2,
+      "horizontal_length_m": 76.936662,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          112.0,
+          0
+        ],
+        [
+          523.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O11:STU_EE",
+      "from": "O11",
+      "to": "STU_EE",
+      "type": "entrance",
+      "cost_ms": 48000,
+      "base_seconds": 45.966103,
+      "delay_seconds": 2,
+      "horizontal_length_m": 64.352545,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          112.0,
+          0
+        ],
+        [
+          453.5,
+          59.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O12:SPT_EE",
+      "from": "O12",
+      "to": "SPT_EE",
+      "type": "entrance",
+      "cost_ms": 48100,
+      "base_seconds": 46.009094,
+      "delay_seconds": 2,
+      "horizontal_length_m": 64.412732,
+      "open": false,
+      "geometry_m": [
+        [
+          602.0,
+          112.0,
+          0
+        ],
+        [
+          572.0,
+          55.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O13:RN_EW",
+      "from": "O13",
+      "to": "RN_EW",
+      "type": "entrance",
+      "cost_ms": 51300,
+      "base_seconds": 49.224859,
+      "delay_seconds": 2,
+      "horizontal_length_m": 68.914802,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          243.0,
+          0
+        ],
+        [
+          33.0,
+          303.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O14:ART_EE",
+      "from": "O14",
+      "to": "ART_EE",
+      "type": "entrance",
+      "cost_ms": 54800,
+      "base_seconds": 52.713366,
+      "delay_seconds": 2,
+      "horizontal_length_m": 73.798713,
+      "open": false,
+      "geometry_m": [
+        [
+          128.0,
+          243.0,
+          0
+        ],
+        [
+          96.0,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O14:HLT_EW",
+      "from": "O14",
+      "to": "HLT_EW",
+      "type": "entrance",
+      "cost_ms": 51200,
+      "base_seconds": 49.157442,
+      "delay_seconds": 2,
+      "horizontal_length_m": 68.820418,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          243.0,
+          0
+        ],
+        [
+          152.0,
+          307.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O15:LIB_EE",
+      "from": "O15",
+      "to": "LIB_EE",
+      "type": "entrance",
+      "cost_ms": 51600,
+      "base_seconds": 49.519374,
+      "delay_seconds": 2,
+      "horizontal_length_m": 69.327123,
+      "open": false,
+      "geometry_m": [
+        [
+          240.0,
+          243.0,
+          0
+        ],
+        [
+          208.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O16:BUS_EW",
+      "from": "O16",
+      "to": "BUS_EW",
+      "type": "entrance",
+      "cost_ms": 50100,
+      "base_seconds": 48.077849,
+      "delay_seconds": 2,
+      "horizontal_length_m": 67.308989,
+      "open": true,
+      "geometry_m": [
+        [
+          359.0,
+          243.0,
+          0
+        ],
+        [
+          398.5,
+          297.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O17:CMP_EE",
+      "from": "O17",
+      "to": "CMP_EE",
+      "type": "entrance",
+      "cost_ms": 55200,
+      "base_seconds": 53.186714,
+      "delay_seconds": 2,
+      "horizontal_length_m": 74.461399,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          243.0,
+          0
+        ],
+        [
+          456.5,
+          176.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O17:SCI_EW",
+      "from": "O17",
+      "to": "SCI_EW",
+      "type": "entrance",
+      "cost_ms": 51600,
+      "base_seconds": 49.519374,
+      "delay_seconds": 2,
+      "horizontal_length_m": 69.327123,
+      "open": false,
+      "geometry_m": [
+        [
+          490.0,
+          243.0,
+          0
+        ],
+        [
+          520.0,
+          305.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O18:ENG_EE",
+      "from": "O18",
+      "to": "ENG_EE",
+      "type": "entrance",
+      "cost_ms": 49000,
+      "base_seconds": 46.900078,
+      "delay_seconds": 2,
+      "horizontal_length_m": 65.66011,
+      "open": false,
+      "geometry_m": [
+        [
+          602.0,
+          243.0,
+          0
+        ],
+        [
+          579.0,
+          181.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O20:RN_EE",
+      "from": "O20",
+      "to": "RN_EE",
+      "type": "entrance",
+      "cost_ms": 52300,
+      "base_seconds": 50.220178,
+      "delay_seconds": 2,
+      "horizontal_length_m": 70.30825,
+      "open": false,
+      "geometry_m": [
+        [
+          128.0,
+          362.0,
+          0
+        ],
+        [
+          89.0,
+          303.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O21:HLT_EE",
+      "from": "O21",
+      "to": "HLT_EE",
+      "type": "entrance",
+      "cost_ms": 47200,
+      "base_seconds": 45.142914,
+      "delay_seconds": 2,
+      "horizontal_length_m": 63.200079,
+      "open": false,
+      "geometry_m": [
+        [
+          240.0,
+          362.0,
+          0
+        ],
+        [
+          208.0,
+          307.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O23:BUS_EE",
+      "from": "O23",
+      "to": "BUS_EE",
+      "type": "entrance",
+      "cost_ms": 54600,
+      "base_seconds": 52.588604,
+      "delay_seconds": 2,
+      "horizontal_length_m": 73.624045,
+      "open": false,
+      "geometry_m": [
+        [
+          490.0,
+          362.0,
+          0
+        ],
+        [
+          454.5,
+          297.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "entrance:O24:SCI_EE",
+      "from": "O24",
+      "to": "SCI_EE",
+      "type": "entrance",
+      "cost_ms": 46500,
+      "base_seconds": 44.425184,
+      "delay_seconds": 2,
+      "horizontal_length_m": 62.195257,
+      "open": true,
+      "geometry_m": [
+        [
+          602.0,
+          362.0,
+          0
+        ],
+        [
+          576.0,
+          305.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "extension:O12:X001",
+      "from": "O12",
+      "to": "X001",
+      "type": "outdoor",
+      "cost_ms": 109300,
+      "base_seconds": 89.283475,
+      "delay_seconds": 20,
+      "horizontal_length_m": 124.996865,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X002",
+      "from": "X001",
+      "to": "X002",
+      "type": "outdoor",
+      "cost_ms": 205400,
+      "base_seconds": 170.389689,
+      "delay_seconds": 35,
+      "horizontal_length_m": 238.545564,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X005",
+      "from": "X001",
+      "to": "X005",
+      "type": "outdoor",
+      "cost_ms": 166000,
+      "base_seconds": 70.902452,
+      "delay_seconds": 95,
+      "horizontal_length_m": 99.263433,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X009",
+      "from": "X001",
+      "to": "X009",
+      "type": "outdoor",
+      "cost_ms": 164200,
+      "base_seconds": 94.198658,
+      "delay_seconds": 70,
+      "horizontal_length_m": 131.878121,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X013",
+      "from": "X001",
+      "to": "X013",
+      "type": "outdoor",
+      "cost_ms": 139700,
+      "base_seconds": 69.62735,
+      "delay_seconds": 70,
+      "horizontal_length_m": 97.478289,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X045",
+      "from": "X001",
+      "to": "X045",
+      "type": "outdoor",
+      "cost_ms": 117600,
+      "base_seconds": 37.588187,
+      "delay_seconds": 80,
+      "horizontal_length_m": 52.623462,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X049",
+      "from": "X001",
+      "to": "X049",
+      "type": "outdoor",
+      "cost_ms": 41300,
+      "base_seconds": 16.277774,
+      "delay_seconds": 25,
+      "horizontal_length_m": 22.788883,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X053",
+      "from": "X001",
+      "to": "X053",
+      "type": "outdoor",
+      "cost_ms": 56300,
+      "base_seconds": 46.272135,
+      "delay_seconds": 10,
+      "horizontal_length_m": 64.780989,
+      "open": true
+    },
+    {
+      "id": "extension:X001:X093",
+      "from": "X001",
+      "to": "X093",
+      "type": "outdoor",
+      "cost_ms": 32000,
+      "base_seconds": 26.958112,
+      "delay_seconds": 5,
+      "horizontal_length_m": 37.741357,
+      "open": true
+    },
+    {
+      "id": "extension:X002:X003",
+      "from": "X002",
+      "to": "X003",
+      "type": "outdoor",
+      "cost_ms": 203400,
+      "base_seconds": 198.324062,
+      "delay_seconds": 5,
+      "horizontal_length_m": 277.653687,
+      "open": true
+    },
+    {
+      "id": "extension:X002:X006",
+      "from": "X002",
+      "to": "X006",
+      "type": "outdoor",
+      "cost_ms": 121100,
+      "base_seconds": 81.030295,
+      "delay_seconds": 40,
+      "horizontal_length_m": 113.442413,
+      "open": true
+    },
+    {
+      "id": "extension:X002:X038",
+      "from": "X002",
+      "to": "X038",
+      "type": "outdoor",
+      "cost_ms": 92700,
+      "base_seconds": 42.617932,
+      "delay_seconds": 50,
+      "horizontal_length_m": 59.665105,
+      "open": true
+    },
+    {
+      "id": "extension:X002:X082",
+      "from": "X002",
+      "to": "X082",
+      "type": "outdoor",
+      "cost_ms": 47300,
+      "base_seconds": 32.23818,
+      "delay_seconds": 15,
+      "horizontal_length_m": 45.133452,
+      "open": true
+    },
+    {
+      "id": "extension:X002:X114",
+      "from": "X002",
+      "to": "X114",
+      "type": "outdoor",
+      "cost_ms": 82000,
+      "base_seconds": 21.960428,
+      "delay_seconds": 60,
+      "horizontal_length_m": 30.7446,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X004",
+      "from": "X003",
+      "to": "X004",
+      "type": "outdoor",
+      "cost_ms": 338800,
+      "base_seconds": 338.718833,
+      "delay_seconds": 0,
+      "horizontal_length_m": 474.206366,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X007",
+      "from": "X003",
+      "to": "X007",
+      "type": "outdoor",
+      "cost_ms": 102600,
+      "base_seconds": 82.593781,
+      "delay_seconds": 20,
+      "horizontal_length_m": 115.631294,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X011",
+      "from": "X003",
+      "to": "X011",
+      "type": "outdoor",
+      "cost_ms": 112800,
+      "base_seconds": 42.741738,
+      "delay_seconds": 70,
+      "horizontal_length_m": 59.838433,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X015",
+      "from": "X003",
+      "to": "X015",
+      "type": "outdoor",
+      "cost_ms": 31300,
+      "base_seconds": 31.27219,
+      "delay_seconds": 0,
+      "horizontal_length_m": 43.781066,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X019",
+      "from": "X003",
+      "to": "X019",
+      "type": "outdoor",
+      "cost_ms": 78700,
+      "base_seconds": 68.623737,
+      "delay_seconds": 10,
+      "horizontal_length_m": 96.073232,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X023",
+      "from": "X003",
+      "to": "X023",
+      "type": "outdoor",
+      "cost_ms": 33100,
+      "base_seconds": 13.014523,
+      "delay_seconds": 20,
+      "horizontal_length_m": 18.220332,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X027",
+      "from": "X003",
+      "to": "X027",
+      "type": "outdoor",
+      "cost_ms": 24300,
+      "base_seconds": 14.215718,
+      "delay_seconds": 10,
+      "horizontal_length_m": 19.902005,
+      "open": false
+    },
+    {
+      "id": "extension:X003:X031",
+      "from": "X003",
+      "to": "X031",
+      "type": "outdoor",
+      "cost_ms": 54800,
+      "base_seconds": 19.718129,
+      "delay_seconds": 35,
+      "horizontal_length_m": 27.60538,
+      "open": true
+    },
+    {
+      "id": "extension:X003:X083",
+      "from": "X003",
+      "to": "X083",
+      "type": "outdoor",
+      "cost_ms": 25200,
+      "base_seconds": 5.184986,
+      "delay_seconds": 20,
+      "horizontal_length_m": 7.258981,
+      "open": true
+    },
+    {
+      "id": "extension:X004:X008",
+      "from": "X004",
+      "to": "X008",
+      "type": "outdoor",
+      "cost_ms": 92900,
+      "base_seconds": 82.870416,
+      "delay_seconds": 10,
+      "horizontal_length_m": 116.018582,
+      "open": true
+    },
+    {
+      "id": "extension:X004:X012",
+      "from": "X004",
+      "to": "X012",
+      "type": "outdoor",
+      "cost_ms": 104600,
+      "base_seconds": 34.574866,
+      "delay_seconds": 70,
+      "horizontal_length_m": 48.404812,
+      "open": true
+    },
+    {
+      "id": "extension:X005:X025",
+      "from": "X005",
+      "to": "X025",
+      "type": "outdoor",
+      "cost_ms": 131200,
+      "base_seconds": 21.163837,
+      "delay_seconds": 110,
+      "horizontal_length_m": 29.629372,
+      "open": true
+    },
+    {
+      "id": "extension:X005:X069",
+      "from": "X005",
+      "to": "X069",
+      "type": "outdoor",
+      "cost_ms": 69400,
+      "base_seconds": 9.340566,
+      "delay_seconds": 60,
+      "horizontal_length_m": 13.076792,
+      "open": true
+    },
+    {
+      "id": "extension:X005:X081",
+      "from": "X005",
+      "to": "X081",
+      "type": "outdoor",
+      "cost_ms": 27000,
+      "base_seconds": 26.919484,
+      "delay_seconds": 0,
+      "horizontal_length_m": 37.687278,
+      "open": true
+    },
+    {
+      "id": "extension:X006:X010",
+      "from": "X006",
+      "to": "X010",
+      "type": "outdoor",
+      "cost_ms": 75200,
+      "base_seconds": 55.125275,
+      "delay_seconds": 20,
+      "horizontal_length_m": 77.175385,
+      "open": true
+    },
+    {
+      "id": "extension:X006:X030",
+      "from": "X006",
+      "to": "X030",
+      "type": "outdoor",
+      "cost_ms": 31100,
+      "base_seconds": 31.049993,
+      "delay_seconds": 0,
+      "horizontal_length_m": 43.46999,
+      "open": true
+    },
+    {
+      "id": "extension:X006:X078",
+      "from": "X006",
+      "to": "X078",
+      "type": "outdoor",
+      "cost_ms": 24600,
+      "base_seconds": 14.583864,
+      "delay_seconds": 10,
+      "horizontal_length_m": 20.417409,
+      "open": true
+    },
+    {
+      "id": "extension:X008:X016",
+      "from": "X008",
+      "to": "X016",
+      "type": "outdoor",
+      "cost_ms": 34200,
+      "base_seconds": 14.152704,
+      "delay_seconds": 20,
+      "horizontal_length_m": 19.813786,
+      "open": true
+    },
+    {
+      "id": "extension:X008:X024",
+      "from": "X008",
+      "to": "X024",
+      "type": "outdoor",
+      "cost_ms": 34500,
+      "base_seconds": 9.410741,
+      "delay_seconds": 25,
+      "horizontal_length_m": 13.175037,
+      "open": true
+    },
+    {
+      "id": "extension:X008:X028",
+      "from": "X008",
+      "to": "X028",
+      "type": "outdoor",
+      "cost_ms": 40200,
+      "base_seconds": 20.18934,
+      "delay_seconds": 20,
+      "horizontal_length_m": 28.265076,
+      "open": true
+    },
+    {
+      "id": "extension:X008:X080",
+      "from": "X008",
+      "to": "X080",
+      "type": "outdoor",
+      "cost_ms": 50200,
+      "base_seconds": 25.179604,
+      "delay_seconds": 25,
+      "horizontal_length_m": 35.251445,
+      "open": true
+    },
+    {
+      "id": "extension:X010:X014",
+      "from": "X010",
+      "to": "X014",
+      "type": "outdoor",
+      "cost_ms": 96500,
+      "base_seconds": 36.425381,
+      "delay_seconds": 60,
+      "horizontal_length_m": 50.995533,
+      "open": true
+    },
+    {
+      "id": "extension:X010:X018",
+      "from": "X010",
+      "to": "X018",
+      "type": "outdoor",
+      "cost_ms": 77700,
+      "base_seconds": 37.669221,
+      "delay_seconds": 40,
+      "horizontal_length_m": 52.736909,
+      "open": true
+    },
+    {
+      "id": "extension:X010:X046",
+      "from": "X010",
+      "to": "X046",
+      "type": "outdoor",
+      "cost_ms": 49700,
+      "base_seconds": 19.642561,
+      "delay_seconds": 30,
+      "horizontal_length_m": 27.499585,
+      "open": true
+    },
+    {
+      "id": "extension:X010:X050",
+      "from": "X010",
+      "to": "X050",
+      "type": "outdoor",
+      "cost_ms": 80400,
+      "base_seconds": 20.35811,
+      "delay_seconds": 60,
+      "horizontal_length_m": 28.501354,
+      "open": true
+    },
+    {
+      "id": "extension:X010:X054",
+      "from": "X010",
+      "to": "X054",
+      "type": "outdoor",
+      "cost_ms": 76500,
+      "base_seconds": 26.461779,
+      "delay_seconds": 50,
+      "horizontal_length_m": 37.046491,
+      "open": true
+    },
+    {
+      "id": "extension:X010:X086",
+      "from": "X010",
+      "to": "X086",
+      "type": "outdoor",
+      "cost_ms": 26800,
+      "base_seconds": 6.770743,
+      "delay_seconds": 20,
+      "horizontal_length_m": 9.47904,
+      "open": true
+    },
+    {
+      "id": "extension:X012:X032",
+      "from": "X012",
+      "to": "X032",
+      "type": "outdoor",
+      "cost_ms": 114800,
+      "base_seconds": 19.725624,
+      "delay_seconds": 95,
+      "horizontal_length_m": 27.615874,
+      "open": true
+    },
+    {
+      "id": "extension:X012:X056",
+      "from": "X012",
+      "to": "X056",
+      "type": "outdoor",
+      "cost_ms": 132100,
+      "base_seconds": 62.06914,
+      "delay_seconds": 70,
+      "horizontal_length_m": 86.896796,
+      "open": true
+    },
+    {
+      "id": "extension:X013:X017",
+      "from": "X013",
+      "to": "X017",
+      "type": "outdoor",
+      "cost_ms": 186700,
+      "base_seconds": 76.6298,
+      "delay_seconds": 110,
+      "horizontal_length_m": 107.281719,
+      "open": true
+    },
+    {
+      "id": "extension:X013:X021",
+      "from": "X013",
+      "to": "X021",
+      "type": "outdoor",
+      "cost_ms": 64100,
+      "base_seconds": 54.037024,
+      "delay_seconds": 10,
+      "horizontal_length_m": 75.651834,
+      "open": true
+    },
+    {
+      "id": "extension:X013:X037",
+      "from": "X013",
+      "to": "X037",
+      "type": "outdoor",
+      "cost_ms": 37200,
+      "base_seconds": 17.113166,
+      "delay_seconds": 20,
+      "horizontal_length_m": 23.958433,
+      "open": true
+    },
+    {
+      "id": "extension:X013:X137",
+      "from": "X013",
+      "to": "X137",
+      "type": "outdoor",
+      "cost_ms": 138000,
+      "base_seconds": 37.901679,
+      "delay_seconds": 100,
+      "horizontal_length_m": 53.06235,
+      "open": true
+    },
+    {
+      "id": "extension:X014:X026",
+      "from": "X014",
+      "to": "X026",
+      "type": "outdoor",
+      "cost_ms": 102300,
+      "base_seconds": 32.293003,
+      "delay_seconds": 70,
+      "horizontal_length_m": 45.210205,
+      "open": true
+    },
+    {
+      "id": "extension:X014:X058",
+      "from": "X014",
+      "to": "X058",
+      "type": "outdoor",
+      "cost_ms": 50100,
+      "base_seconds": 15.00464,
+      "delay_seconds": 35,
+      "horizontal_length_m": 21.006497,
+      "open": true
+    },
+    {
+      "id": "extension:X014:X122",
+      "from": "X014",
+      "to": "X122",
+      "type": "outdoor",
+      "cost_ms": 36100,
+      "base_seconds": 16.026071,
+      "delay_seconds": 20,
+      "horizontal_length_m": 22.436499,
+      "open": false
+    },
+    {
+      "id": "extension:X015:X043",
+      "from": "X015",
+      "to": "X043",
+      "type": "outdoor",
+      "cost_ms": 117500,
+      "base_seconds": 22.418087,
+      "delay_seconds": 95,
+      "horizontal_length_m": 31.385321,
+      "open": true
+    },
+    {
+      "id": "extension:X015:X051",
+      "from": "X015",
+      "to": "X051",
+      "type": "outdoor",
+      "cost_ms": 58000,
+      "base_seconds": 7.919316,
+      "delay_seconds": 50,
+      "horizontal_length_m": 11.087042,
+      "open": true
+    },
+    {
+      "id": "extension:X015:X067",
+      "from": "X015",
+      "to": "X067",
+      "type": "outdoor",
+      "cost_ms": 42200,
+      "base_seconds": 7.144286,
+      "delay_seconds": 35,
+      "horizontal_length_m": 10.002,
+      "open": true
+    },
+    {
+      "id": "extension:X015:X119",
+      "from": "X015",
+      "to": "X119",
+      "type": "outdoor",
+      "cost_ms": 27900,
+      "base_seconds": 7.826254,
+      "delay_seconds": 20,
+      "horizontal_length_m": 10.956756,
+      "open": true
+    },
+    {
+      "id": "extension:X016:X020",
+      "from": "X016",
+      "to": "X020",
+      "type": "outdoor",
+      "cost_ms": 123900,
+      "base_seconds": 63.804384,
+      "delay_seconds": 60,
+      "horizontal_length_m": 89.326138,
+      "open": true
+    },
+    {
+      "id": "extension:X016:X024",
+      "from": "X016",
+      "to": "X024",
+      "type": "outdoor",
+      "cost_ms": 64800,
+      "base_seconds": 14.729231,
+      "delay_seconds": 50,
+      "horizontal_length_m": 20.620924,
+      "open": true
+    },
+    {
+      "id": "extension:X016:X104",
+      "from": "X016",
+      "to": "X104",
+      "type": "outdoor",
+      "cost_ms": 46900,
+      "base_seconds": 11.800216,
+      "delay_seconds": 35,
+      "horizontal_length_m": 16.520303,
+      "open": true
+    },
+    {
+      "id": "extension:X016:X136",
+      "from": "X016",
+      "to": "X136",
+      "type": "outdoor",
+      "cost_ms": 110200,
+      "base_seconds": 20.13133,
+      "delay_seconds": 90,
+      "horizontal_length_m": 28.183862,
+      "open": true
+    },
+    {
+      "id": "extension:X017:X041",
+      "from": "X017",
+      "to": "X041",
+      "type": "outdoor",
+      "cost_ms": 54900,
+      "base_seconds": 14.876164,
+      "delay_seconds": 40,
+      "horizontal_length_m": 20.82663,
+      "open": true
+    },
+    {
+      "id": "extension:X017:X073",
+      "from": "X017",
+      "to": "X073",
+      "type": "outdoor",
+      "cost_ms": 81300,
+      "base_seconds": 51.258698,
+      "delay_seconds": 30,
+      "horizontal_length_m": 71.762177,
+      "open": true
+    },
+    {
+      "id": "extension:X017:X077",
+      "from": "X017",
+      "to": "X077",
+      "type": "outdoor",
+      "cost_ms": 109000,
+      "base_seconds": 18.959734,
+      "delay_seconds": 90,
+      "horizontal_length_m": 26.543628,
+      "open": true
+    },
+    {
+      "id": "extension:X018:X022",
+      "from": "X018",
+      "to": "X022",
+      "type": "outdoor",
+      "cost_ms": 159900,
+      "base_seconds": 49.844276,
+      "delay_seconds": 110,
+      "horizontal_length_m": 69.781987,
+      "open": true
+    },
+    {
+      "id": "extension:X018:X034",
+      "from": "X018",
+      "to": "X034",
+      "type": "outdoor",
+      "cost_ms": 132800,
+      "base_seconds": 62.782953,
+      "delay_seconds": 70,
+      "horizontal_length_m": 87.896135,
+      "open": true
+    },
+    {
+      "id": "extension:X018:X042",
+      "from": "X018",
+      "to": "X042",
+      "type": "outdoor",
+      "cost_ms": 47200,
+      "base_seconds": 7.124709,
+      "delay_seconds": 40,
+      "horizontal_length_m": 9.974593,
+      "open": true
+    },
+    {
+      "id": "extension:X018:X062",
+      "from": "X018",
+      "to": "X062",
+      "type": "outdoor",
+      "cost_ms": 103700,
+      "base_seconds": 13.688137,
+      "delay_seconds": 90,
+      "horizontal_length_m": 19.163392,
+      "open": true
+    },
+    {
+      "id": "extension:X018:X090",
+      "from": "X018",
+      "to": "X090",
+      "type": "outdoor",
+      "cost_ms": 54400,
+      "base_seconds": 14.381545,
+      "delay_seconds": 40,
+      "horizontal_length_m": 20.134163,
+      "open": true
+    },
+    {
+      "id": "extension:X018:X130",
+      "from": "X018",
+      "to": "X130",
+      "type": "outdoor",
+      "cost_ms": 72700,
+      "base_seconds": 12.637561,
+      "delay_seconds": 60,
+      "horizontal_length_m": 17.692586,
+      "open": false
+    },
+    {
+      "id": "extension:X019:X075",
+      "from": "X019",
+      "to": "X075",
+      "type": "outdoor",
+      "cost_ms": 60700,
+      "base_seconds": 40.656303,
+      "delay_seconds": 20,
+      "horizontal_length_m": 56.918824,
+      "open": true
+    },
+    {
+      "id": "extension:X019:X087",
+      "from": "X019",
+      "to": "X087",
+      "type": "outdoor",
+      "cost_ms": 31300,
+      "base_seconds": 11.278608,
+      "delay_seconds": 20,
+      "horizontal_length_m": 15.790051,
+      "open": true
+    },
+    {
+      "id": "extension:X019:X131",
+      "from": "X019",
+      "to": "X131",
+      "type": "outdoor",
+      "cost_ms": 47700,
+      "base_seconds": 32.64097,
+      "delay_seconds": 15,
+      "horizontal_length_m": 45.697358,
+      "open": true
+    },
+    {
+      "id": "extension:X020:X036",
+      "from": "X020",
+      "to": "X036",
+      "type": "outdoor",
+      "cost_ms": 27900,
+      "base_seconds": 17.886832,
+      "delay_seconds": 10,
+      "horizontal_length_m": 25.041565,
+      "open": true
+    },
+    {
+      "id": "extension:X020:X044",
+      "from": "X020",
+      "to": "X044",
+      "type": "outdoor",
+      "cost_ms": 40600,
+      "base_seconds": 35.567384,
+      "delay_seconds": 5,
+      "horizontal_length_m": 49.794338,
+      "open": true
+    },
+    {
+      "id": "extension:X020:X068",
+      "from": "X020",
+      "to": "X068",
+      "type": "outdoor",
+      "cost_ms": 120600,
+      "base_seconds": 30.512524,
+      "delay_seconds": 90,
+      "horizontal_length_m": 42.717534,
+      "open": true
+    },
+    {
+      "id": "extension:X020:X072",
+      "from": "X020",
+      "to": "X072",
+      "type": "outdoor",
+      "cost_ms": 150000,
+      "base_seconds": 54.978837,
+      "delay_seconds": 95,
+      "horizontal_length_m": 76.970372,
+      "open": true
+    },
+    {
+      "id": "extension:X021:X029",
+      "from": "X021",
+      "to": "X029",
+      "type": "outdoor",
+      "cost_ms": 127800,
+      "base_seconds": 27.742035,
+      "delay_seconds": 100,
+      "horizontal_length_m": 38.838849,
+      "open": true
+    },
+    {
+      "id": "extension:X021:X033",
+      "from": "X021",
+      "to": "X033",
+      "type": "outdoor",
+      "cost_ms": 115900,
+      "base_seconds": 20.887425,
+      "delay_seconds": 95,
+      "horizontal_length_m": 29.242396,
+      "open": true
+    },
+    {
+      "id": "extension:X021:X117",
+      "from": "X021",
+      "to": "X117",
+      "type": "outdoor",
+      "cost_ms": 82600,
+      "base_seconds": 12.551128,
+      "delay_seconds": 70,
+      "horizontal_length_m": 17.571579,
+      "open": true
+    },
+    {
+      "id": "extension:X023:X027",
+      "from": "X023",
+      "to": "X027",
+      "type": "outdoor",
+      "cost_ms": 24200,
+      "base_seconds": 9.120388,
+      "delay_seconds": 15,
+      "horizontal_length_m": 12.768543,
+      "open": true
+    },
+    {
+      "id": "extension:X024:X116",
+      "from": "X024",
+      "to": "X116",
+      "type": "outdoor",
+      "cost_ms": 84900,
+      "base_seconds": 19.805056,
+      "delay_seconds": 65,
+      "horizontal_length_m": 27.727079,
+      "open": true
+    },
+    {
+      "id": "extension:X025:X061",
+      "from": "X025",
+      "to": "X061",
+      "type": "outdoor",
+      "cost_ms": 88100,
+      "base_seconds": 23.00076,
+      "delay_seconds": 65,
+      "horizontal_length_m": 32.201064,
+      "open": true
+    },
+    {
+      "id": "extension:X025:X121",
+      "from": "X025",
+      "to": "X121",
+      "type": "outdoor",
+      "cost_ms": 107300,
+      "base_seconds": 7.248958,
+      "delay_seconds": 100,
+      "horizontal_length_m": 10.148542,
+      "open": true
+    },
+    {
+      "id": "extension:X026:X094",
+      "from": "X026",
+      "to": "X094",
+      "type": "outdoor",
+      "cost_ms": 81600,
+      "base_seconds": 16.521645,
+      "delay_seconds": 65,
+      "horizontal_length_m": 23.130303,
+      "open": true
+    },
+    {
+      "id": "extension:X027:X047",
+      "from": "X027",
+      "to": "X047",
+      "type": "outdoor",
+      "cost_ms": 39500,
+      "base_seconds": 19.406384,
+      "delay_seconds": 20,
+      "horizontal_length_m": 27.168938,
+      "open": true
+    },
+    {
+      "id": "extension:X027:X119",
+      "from": "X027",
+      "to": "X119",
+      "type": "outdoor",
+      "cost_ms": 50600,
+      "base_seconds": 15.590385,
+      "delay_seconds": 35,
+      "horizontal_length_m": 21.826539,
+      "open": true
+    },
+    {
+      "id": "extension:X028:X120",
+      "from": "X028",
+      "to": "X120",
+      "type": "outdoor",
+      "cost_ms": 50300,
+      "base_seconds": 15.20827,
+      "delay_seconds": 35,
+      "horizontal_length_m": 21.291578,
+      "open": true
+    },
+    {
+      "id": "extension:X030:X123",
+      "from": "X030",
+      "to": "X123",
+      "type": "outdoor",
+      "cost_ms": 67200,
+      "base_seconds": 27.171099,
+      "delay_seconds": 40,
+      "horizontal_length_m": 38.039539,
+      "open": true
+    },
+    {
+      "id": "extension:X031:X035",
+      "from": "X031",
+      "to": "X035",
+      "type": "outdoor",
+      "cost_ms": 63100,
+      "base_seconds": 33.067347,
+      "delay_seconds": 30,
+      "horizontal_length_m": 46.294286,
+      "open": true
+    },
+    {
+      "id": "extension:X031:X079",
+      "from": "X031",
+      "to": "X079",
+      "type": "outdoor",
+      "cost_ms": 55500,
+      "base_seconds": 20.414051,
+      "delay_seconds": 35,
+      "horizontal_length_m": 28.579671,
+      "open": true
+    },
+    {
+      "id": "extension:X031:X091",
+      "from": "X031",
+      "to": "X091",
+      "type": "outdoor",
+      "cost_ms": 35400,
+      "base_seconds": 15.360167,
+      "delay_seconds": 20,
+      "horizontal_length_m": 21.504234,
+      "open": true
+    },
+    {
+      "id": "extension:X032:X040",
+      "from": "X032",
+      "to": "X040",
+      "type": "outdoor",
+      "cost_ms": 175600,
+      "base_seconds": 65.535051,
+      "delay_seconds": 110,
+      "horizontal_length_m": 91.749072,
+      "open": true
+    },
+    {
+      "id": "extension:X032:X064",
+      "from": "X032",
+      "to": "X064",
+      "type": "outdoor",
+      "cost_ms": 46200,
+      "base_seconds": 16.193379,
+      "delay_seconds": 30,
+      "horizontal_length_m": 22.67073,
+      "open": true
+    },
+    {
+      "id": "extension:X035:X039",
+      "from": "X035",
+      "to": "X039",
+      "type": "outdoor",
+      "cost_ms": 62400,
+      "base_seconds": 27.351459,
+      "delay_seconds": 35,
+      "horizontal_length_m": 38.292042,
+      "open": true
+    },
+    {
+      "id": "extension:X035:X063",
+      "from": "X035",
+      "to": "X063",
+      "type": "outdoor",
+      "cost_ms": 126500,
+      "base_seconds": 66.466335,
+      "delay_seconds": 60,
+      "horizontal_length_m": 93.052869,
+      "open": true
+    },
+    {
+      "id": "extension:X036:X048",
+      "from": "X036",
+      "to": "X048",
+      "type": "outdoor",
+      "cost_ms": 43400,
+      "base_seconds": 13.312096,
+      "delay_seconds": 30,
+      "horizontal_length_m": 18.636934,
+      "open": true
+    },
+    {
+      "id": "extension:X036:X084",
+      "from": "X036",
+      "to": "X084",
+      "type": "outdoor",
+      "cost_ms": 116000,
+      "base_seconds": 25.958783,
+      "delay_seconds": 90,
+      "horizontal_length_m": 36.342296,
+      "open": true
+    },
+    {
+      "id": "extension:X037:X065",
+      "from": "X037",
+      "to": "X065",
+      "type": "outdoor",
+      "cost_ms": 36200,
+      "base_seconds": 26.190029,
+      "delay_seconds": 10,
+      "horizontal_length_m": 36.66604,
+      "open": true
+    },
+    {
+      "id": "extension:X037:X089",
+      "from": "X037",
+      "to": "X089",
+      "type": "outdoor",
+      "cost_ms": 15900,
+      "base_seconds": 15.811646,
+      "delay_seconds": 0,
+      "horizontal_length_m": 22.136305,
+      "open": true
+    },
+    {
+      "id": "extension:X038:X102",
+      "from": "X038",
+      "to": "X102",
+      "type": "outdoor",
+      "cost_ms": 21100,
+      "base_seconds": 16.028571,
+      "delay_seconds": 5,
+      "horizontal_length_m": 22.44,
+      "open": true
+    },
+    {
+      "id": "extension:X039:X111",
+      "from": "X039",
+      "to": "X111",
+      "type": "outdoor",
+      "cost_ms": 120700,
+      "base_seconds": 10.635426,
+      "delay_seconds": 110,
+      "horizontal_length_m": 14.889597,
+      "open": true
+    },
+    {
+      "id": "extension:X040:X052",
+      "from": "X040",
+      "to": "X052",
+      "type": "outdoor",
+      "cost_ms": 34400,
+      "base_seconds": 14.334093,
+      "delay_seconds": 20,
+      "horizontal_length_m": 20.06773,
+      "open": true
+    },
+    {
+      "id": "extension:X041:X057",
+      "from": "X041",
+      "to": "X057",
+      "type": "outdoor",
+      "cost_ms": 181900,
+      "base_seconds": 71.862696,
+      "delay_seconds": 110,
+      "horizontal_length_m": 100.607774,
+      "open": true
+    },
+    {
+      "id": "extension:X041:X129",
+      "from": "X041",
+      "to": "X129",
+      "type": "outdoor",
+      "cost_ms": 50100,
+      "base_seconds": 15.086873,
+      "delay_seconds": 35,
+      "horizontal_length_m": 21.121622,
+      "open": true
+    },
+    {
+      "id": "extension:X042:X066",
+      "from": "X042",
+      "to": "X066",
+      "type": "outdoor",
+      "cost_ms": 59100,
+      "base_seconds": 34.057965,
+      "delay_seconds": 25,
+      "horizontal_length_m": 47.681151,
+      "open": true
+    },
+    {
+      "id": "extension:X042:X070",
+      "from": "X042",
+      "to": "X070",
+      "type": "outdoor",
+      "cost_ms": 32400,
+      "base_seconds": 27.301918,
+      "delay_seconds": 5,
+      "horizontal_length_m": 38.222686,
+      "open": true
+    },
+    {
+      "id": "extension:X042:X090",
+      "from": "X042",
+      "to": "X090",
+      "type": "outdoor",
+      "cost_ms": 15600,
+      "base_seconds": 15.581664,
+      "delay_seconds": 0,
+      "horizontal_length_m": 21.81433,
+      "open": true
+    },
+    {
+      "id": "extension:X042:X110",
+      "from": "X042",
+      "to": "X110",
+      "type": "outdoor",
+      "cost_ms": 96900,
+      "base_seconds": 6.844072,
+      "delay_seconds": 90,
+      "horizontal_length_m": 9.581701,
+      "open": true
+    },
+    {
+      "id": "extension:X042:X126",
+      "from": "X042",
+      "to": "X126",
+      "type": "outdoor",
+      "cost_ms": 51800,
+      "base_seconds": 16.744819,
+      "delay_seconds": 35,
+      "horizontal_length_m": 23.442747,
+      "open": true
+    },
+    {
+      "id": "extension:X043:X055",
+      "from": "X043",
+      "to": "X055",
+      "type": "outdoor",
+      "cost_ms": 103400,
+      "base_seconds": 13.362522,
+      "delay_seconds": 90,
+      "horizontal_length_m": 18.707531,
+      "open": true
+    },
+    {
+      "id": "extension:X043:X067",
+      "from": "X043",
+      "to": "X067",
+      "type": "outdoor",
+      "cost_ms": 50700,
+      "base_seconds": 15.657247,
+      "delay_seconds": 35,
+      "horizontal_length_m": 21.920146,
+      "open": false
+    },
+    {
+      "id": "extension:X043:X071",
+      "from": "X043",
+      "to": "X071",
+      "type": "outdoor",
+      "cost_ms": 104600,
+      "base_seconds": 14.50419,
+      "delay_seconds": 90,
+      "horizontal_length_m": 20.305866,
+      "open": true
+    },
+    {
+      "id": "extension:X045:X133",
+      "from": "X045",
+      "to": "X133",
+      "type": "outdoor",
+      "cost_ms": 79400,
+      "base_seconds": 29.318685,
+      "delay_seconds": 50,
+      "horizontal_length_m": 41.046159,
+      "open": true
+    },
+    {
+      "id": "extension:X046:X122",
+      "from": "X046",
+      "to": "X122",
+      "type": "outdoor",
+      "cost_ms": 33600,
+      "base_seconds": 13.500229,
+      "delay_seconds": 20,
+      "horizontal_length_m": 18.90032,
+      "open": true
+    },
+    {
+      "id": "extension:X046:X130",
+      "from": "X046",
+      "to": "X130",
+      "type": "outdoor",
+      "cost_ms": 36400,
+      "base_seconds": 16.353325,
+      "delay_seconds": 20,
+      "horizontal_length_m": 22.894654,
+      "open": false
+    },
+    {
+      "id": "extension:X049:X085",
+      "from": "X049",
+      "to": "X085",
+      "type": "outdoor",
+      "cost_ms": 118300,
+      "base_seconds": 18.273796,
+      "delay_seconds": 100,
+      "horizontal_length_m": 25.583315,
+      "open": true
+    },
+    {
+      "id": "extension:X050:X118",
+      "from": "X050",
+      "to": "X118",
+      "type": "outdoor",
+      "cost_ms": 98900,
+      "base_seconds": 8.882452,
+      "delay_seconds": 90,
+      "horizontal_length_m": 12.435433,
+      "open": true
+    },
+    {
+      "id": "extension:X051:X059",
+      "from": "X051",
+      "to": "X059",
+      "type": "outdoor",
+      "cost_ms": 147300,
+      "base_seconds": 57.276854,
+      "delay_seconds": 90,
+      "horizontal_length_m": 80.187596,
+      "open": true
+    },
+    {
+      "id": "extension:X051:X067",
+      "from": "X051",
+      "to": "X067",
+      "type": "outdoor",
+      "cost_ms": 34900,
+      "base_seconds": 14.812751,
+      "delay_seconds": 20,
+      "horizontal_length_m": 20.737852,
+      "open": true
+    },
+    {
+      "id": "extension:X051:X119",
+      "from": "X051",
+      "to": "X119",
+      "type": "outdoor",
+      "cost_ms": 35900,
+      "base_seconds": 5.864325,
+      "delay_seconds": 30,
+      "horizontal_length_m": 8.210055,
+      "open": true
+    },
+    {
+      "id": "extension:X052:X060",
+      "from": "X052",
+      "to": "X060",
+      "type": "outdoor",
+      "cost_ms": 46700,
+      "base_seconds": 6.624202,
+      "delay_seconds": 40,
+      "horizontal_length_m": 9.273883,
+      "open": true
+    },
+    {
+      "id": "extension:X053:X097",
+      "from": "X053",
+      "to": "X097",
+      "type": "outdoor",
+      "cost_ms": 44400,
+      "base_seconds": 29.398134,
+      "delay_seconds": 15,
+      "horizontal_length_m": 41.157387,
+      "open": true
+    },
+    {
+      "id": "extension:X054:X098",
+      "from": "X054",
+      "to": "X098",
+      "type": "outdoor",
+      "cost_ms": 50900,
+      "base_seconds": 15.834595,
+      "delay_seconds": 35,
+      "horizontal_length_m": 22.168433,
+      "open": true
+    },
+    {
+      "id": "extension:X059:X095",
+      "from": "X059",
+      "to": "X095",
+      "type": "outdoor",
+      "cost_ms": 29300,
+      "base_seconds": 9.206179,
+      "delay_seconds": 20,
+      "horizontal_length_m": 12.88865,
+      "open": true
+    },
+    {
+      "id": "extension:X059:X127",
+      "from": "X059",
+      "to": "X127",
+      "type": "outdoor",
+      "cost_ms": 140100,
+      "base_seconds": 50.070665,
+      "delay_seconds": 90,
+      "horizontal_length_m": 70.098931,
+      "open": true
+    },
+    {
+      "id": "extension:X060:X092",
+      "from": "X060",
+      "to": "X092",
+      "type": "outdoor",
+      "cost_ms": 30100,
+      "base_seconds": 25.018692,
+      "delay_seconds": 5,
+      "horizontal_length_m": 35.026169,
+      "open": true
+    },
+    {
+      "id": "extension:X061:X101",
+      "from": "X061",
+      "to": "X101",
+      "type": "outdoor",
+      "cost_ms": 117700,
+      "base_seconds": 22.663246,
+      "delay_seconds": 95,
+      "horizontal_length_m": 31.728544,
+      "open": true
+    },
+    {
+      "id": "extension:X062:X090",
+      "from": "X062",
+      "to": "X090",
+      "type": "outdoor",
+      "cost_ms": 30300,
+      "base_seconds": 15.227816,
+      "delay_seconds": 15,
+      "horizontal_length_m": 21.318942,
+      "open": true
+    },
+    {
+      "id": "extension:X062:X130",
+      "from": "X062",
+      "to": "X130",
+      "type": "outdoor",
+      "cost_ms": 110000,
+      "base_seconds": 14.920305,
+      "delay_seconds": 95,
+      "horizontal_length_m": 20.888427,
+      "open": true
+    },
+    {
+      "id": "extension:X065:X109",
+      "from": "X065",
+      "to": "X109",
+      "type": "outdoor",
+      "cost_ms": 46900,
+      "base_seconds": 26.839311,
+      "delay_seconds": 20,
+      "horizontal_length_m": 37.575036,
+      "open": true
+    },
+    {
+      "id": "extension:X067:X119",
+      "from": "X067",
+      "to": "X119",
+      "type": "outdoor",
+      "cost_ms": 12700,
+      "base_seconds": 12.652468,
+      "delay_seconds": 0,
+      "horizontal_length_m": 17.713455,
+      "open": true
+    },
+    {
+      "id": "extension:X068:X096",
+      "from": "X068",
+      "to": "X096",
+      "type": "outdoor",
+      "cost_ms": 98000,
+      "base_seconds": 67.952955,
+      "delay_seconds": 30,
+      "horizontal_length_m": 95.134137,
+      "open": true
+    },
+    {
+      "id": "extension:X070:X074",
+      "from": "X070",
+      "to": "X074",
+      "type": "outdoor",
+      "cost_ms": 141600,
+      "base_seconds": 31.534821,
+      "delay_seconds": 110,
+      "horizontal_length_m": 44.14875,
+      "open": true
+    },
+    {
+      "id": "extension:X070:X134",
+      "from": "X070",
+      "to": "X134",
+      "type": "outdoor",
+      "cost_ms": 108600,
+      "base_seconds": 18.578208,
+      "delay_seconds": 90,
+      "horizontal_length_m": 26.009491,
+      "open": true
+    },
+    {
+      "id": "extension:X071:X103",
+      "from": "X071",
+      "to": "X103",
+      "type": "outdoor",
+      "cost_ms": 35400,
+      "base_seconds": 10.329927,
+      "delay_seconds": 25,
+      "horizontal_length_m": 14.461898,
+      "open": true
+    },
+    {
+      "id": "extension:X071:X135",
+      "from": "X071",
+      "to": "X135",
+      "type": "outdoor",
+      "cost_ms": 8800,
+      "base_seconds": 8.720402,
+      "delay_seconds": 0,
+      "horizontal_length_m": 12.208563,
+      "open": true
+    },
+    {
+      "id": "extension:X072:X076",
+      "from": "X072",
+      "to": "X076",
+      "type": "outdoor",
+      "cost_ms": 66100,
+      "base_seconds": 56.081112,
+      "delay_seconds": 10,
+      "horizontal_length_m": 78.513557,
+      "open": true
+    },
+    {
+      "id": "extension:X072:X112",
+      "from": "X072",
+      "to": "X112",
+      "type": "outdoor",
+      "cost_ms": 109700,
+      "base_seconds": 9.643714,
+      "delay_seconds": 100,
+      "horizontal_length_m": 13.5012,
+      "open": true
+    },
+    {
+      "id": "extension:X074:X138",
+      "from": "X074",
+      "to": "X138",
+      "type": "outdoor",
+      "cost_ms": 138000,
+      "base_seconds": 27.969835,
+      "delay_seconds": 110,
+      "horizontal_length_m": 39.157769,
+      "open": true
+    },
+    {
+      "id": "extension:X078:X106",
+      "from": "X078",
+      "to": "X106",
+      "type": "outdoor",
+      "cost_ms": 112300,
+      "base_seconds": 17.224243,
+      "delay_seconds": 95,
+      "horizontal_length_m": 24.11394,
+      "open": true
+    },
+    {
+      "id": "extension:X079:X091",
+      "from": "X079",
+      "to": "X091",
+      "type": "outdoor",
+      "cost_ms": 42800,
+      "base_seconds": 7.720755,
+      "delay_seconds": 35,
+      "horizontal_length_m": 10.809056,
+      "open": true
+    },
+    {
+      "id": "extension:X080:X088",
+      "from": "X080",
+      "to": "X088",
+      "type": "outdoor",
+      "cost_ms": 88700,
+      "base_seconds": 23.666486,
+      "delay_seconds": 65,
+      "horizontal_length_m": 33.13308,
+      "open": true
+    },
+    {
+      "id": "extension:X080:X108",
+      "from": "X080",
+      "to": "X108",
+      "type": "outdoor",
+      "cost_ms": 18300,
+      "base_seconds": 18.243809,
+      "delay_seconds": 0,
+      "horizontal_length_m": 25.541333,
+      "open": true
+    },
+    {
+      "id": "extension:X083:X107",
+      "from": "X083",
+      "to": "X107",
+      "type": "outdoor",
+      "cost_ms": 38500,
+      "base_seconds": 33.436084,
+      "delay_seconds": 5,
+      "horizontal_length_m": 46.810517,
+      "open": true
+    },
+    {
+      "id": "extension:X084:X100",
+      "from": "X084",
+      "to": "X100",
+      "type": "outdoor",
+      "cost_ms": 41000,
+      "base_seconds": 20.949532,
+      "delay_seconds": 20,
+      "horizontal_length_m": 29.329345,
+      "open": true
+    },
+    {
+      "id": "extension:X087:X099",
+      "from": "X087",
+      "to": "X099",
+      "type": "outdoor",
+      "cost_ms": 104700,
+      "base_seconds": 34.664863,
+      "delay_seconds": 70,
+      "horizontal_length_m": 48.530808,
+      "open": true
+    },
+    {
+      "id": "extension:X096:X128",
+      "from": "X096",
+      "to": "X128",
+      "type": "outdoor",
+      "cost_ms": 102800,
+      "base_seconds": 32.752461,
+      "delay_seconds": 70,
+      "horizontal_length_m": 45.853445,
+      "open": true
+    },
+    {
+      "id": "extension:X097:X105",
+      "from": "X097",
+      "to": "X105",
+      "type": "outdoor",
+      "cost_ms": 81200,
+      "base_seconds": 41.121702,
+      "delay_seconds": 40,
+      "horizontal_length_m": 57.570383,
+      "open": true
+    },
+    {
+      "id": "extension:X101:X113",
+      "from": "X101",
+      "to": "X113",
+      "type": "outdoor",
+      "cost_ms": 99400,
+      "base_seconds": 9.302183,
+      "delay_seconds": 90,
+      "horizontal_length_m": 13.023056,
+      "open": true
+    },
+    {
+      "id": "extension:X101:X125",
+      "from": "X101",
+      "to": "X125",
+      "type": "outdoor",
+      "cost_ms": 21000,
+      "base_seconds": 10.97303,
+      "delay_seconds": 10,
+      "horizontal_length_m": 15.362243,
+      "open": true
+    },
+    {
+      "id": "extension:X103:X135",
+      "from": "X103",
+      "to": "X135",
+      "type": "outdoor",
+      "cost_ms": 68800,
+      "base_seconds": 8.713949,
+      "delay_seconds": 60,
+      "horizontal_length_m": 12.199529,
+      "open": true
+    },
+    {
+      "id": "extension:X107:X115",
+      "from": "X107",
+      "to": "X115",
+      "type": "outdoor",
+      "cost_ms": 115700,
+      "base_seconds": 80.660872,
+      "delay_seconds": 35,
+      "horizontal_length_m": 112.925221,
+      "open": true
+    },
+    {
+      "id": "extension:X108:X132",
+      "from": "X108",
+      "to": "X132",
+      "type": "outdoor",
+      "cost_ms": 37500,
+      "base_seconds": 17.496848,
+      "delay_seconds": 20,
+      "horizontal_length_m": 24.495587,
+      "open": true
+    },
+    {
+      "id": "extension:X113:X125",
+      "from": "X113",
+      "to": "X125",
+      "type": "outdoor",
+      "cost_ms": 86500,
+      "base_seconds": 6.42057,
+      "delay_seconds": 80,
+      "horizontal_length_m": 8.988799,
+      "open": true
+    },
+    {
+      "id": "extension:X116:X124",
+      "from": "X116",
+      "to": "X124",
+      "type": "outdoor",
+      "cost_ms": 66800,
+      "base_seconds": 36.783252,
+      "delay_seconds": 30,
+      "horizontal_length_m": 51.496552,
+      "open": true
+    },
+    {
+      "id": "extension:X122:X130",
+      "from": "X122",
+      "to": "X130",
+      "type": "outdoor",
+      "cost_ms": 102100,
+      "base_seconds": 12.042919,
+      "delay_seconds": 90,
+      "horizontal_length_m": 16.860086,
+      "open": true
+    },
+    {
+      "id": "outdoor:O01:O02",
+      "from": "O01",
+      "to": "O02",
+      "type": "outdoor",
+      "cost_ms": 106500,
+      "base_seconds": 91.428571,
+      "delay_seconds": 15,
+      "horizontal_length_m": 128.0,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          0.0,
+          0
+        ],
+        [
+          128.0,
+          0.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O01:O07",
+      "from": "O01",
+      "to": "O07",
+      "type": "outdoor",
+      "cost_ms": 120000,
+      "base_seconds": 80.0,
+      "delay_seconds": 40,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          0.0,
+          0
+        ],
+        [
+          0.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O02:O03",
+      "from": "O02",
+      "to": "O03",
+      "type": "outdoor",
+      "cost_ms": 80000,
+      "base_seconds": 80.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          0.0,
+          0
+        ],
+        [
+          240.0,
+          0.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O02:O08",
+      "from": "O02",
+      "to": "O08",
+      "type": "outdoor",
+      "cost_ms": 140000,
+      "base_seconds": 80.0,
+      "delay_seconds": 60,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          0.0,
+          0
+        ],
+        [
+          128.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O03:O04",
+      "from": "O03",
+      "to": "O04",
+      "type": "outdoor",
+      "cost_ms": 175000,
+      "base_seconds": 85.0,
+      "delay_seconds": 90,
+      "horizontal_length_m": 119.0,
+      "open": true,
+      "geometry_m": [
+        [
+          240.0,
+          0.0,
+          0
+        ],
+        [
+          359.0,
+          0.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O03:O09",
+      "from": "O03",
+      "to": "O09",
+      "type": "outdoor",
+      "cost_ms": 170000,
+      "base_seconds": 80.0,
+      "delay_seconds": 90,
+      "horizontal_length_m": 112.0,
+      "open": false,
+      "geometry_m": [
+        [
+          240.0,
+          0.0,
+          0
+        ],
+        [
+          240.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O04:O05",
+      "from": "O04",
+      "to": "O05",
+      "type": "outdoor",
+      "cost_ms": 123600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 30,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          359.0,
+          0.0,
+          0
+        ],
+        [
+          490.0,
+          0.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O04:O10",
+      "from": "O04",
+      "to": "O10",
+      "type": "outdoor",
+      "cost_ms": 125000,
+      "base_seconds": 80.0,
+      "delay_seconds": 45,
+      "horizontal_length_m": 112.0,
+      "open": false,
+      "geometry_m": [
+        [
+          359.0,
+          0.0,
+          0
+        ],
+        [
+          359.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O05:O06",
+      "from": "O05",
+      "to": "O06",
+      "type": "outdoor",
+      "cost_ms": 160000,
+      "base_seconds": 80.0,
+      "delay_seconds": 80,
+      "horizontal_length_m": 112.0,
+      "open": false,
+      "geometry_m": [
+        [
+          490.0,
+          0.0,
+          0
+        ],
+        [
+          602.0,
+          0.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O05:O11",
+      "from": "O05",
+      "to": "O11",
+      "type": "outdoor",
+      "cost_ms": 160000,
+      "base_seconds": 80.0,
+      "delay_seconds": 80,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          0.0,
+          0
+        ],
+        [
+          490.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O06:O12",
+      "from": "O06",
+      "to": "O12",
+      "type": "outdoor",
+      "cost_ms": 170000,
+      "base_seconds": 80.0,
+      "delay_seconds": 90,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          602.0,
+          0.0,
+          0
+        ],
+        [
+          602.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O07:O08",
+      "from": "O07",
+      "to": "O08",
+      "type": "outdoor",
+      "cost_ms": 191500,
+      "base_seconds": 91.428571,
+      "delay_seconds": 100,
+      "horizontal_length_m": 128.0,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          112.0,
+          0
+        ],
+        [
+          128.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O07:O13",
+      "from": "O07",
+      "to": "O13",
+      "type": "outdoor",
+      "cost_ms": 93600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 0,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          112.0,
+          0
+        ],
+        [
+          0.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O08:O09",
+      "from": "O08",
+      "to": "O09",
+      "type": "outdoor",
+      "cost_ms": 170000,
+      "base_seconds": 80.0,
+      "delay_seconds": 90,
+      "horizontal_length_m": 112.0,
+      "open": false,
+      "geometry_m": [
+        [
+          128.0,
+          112.0,
+          0
+        ],
+        [
+          240.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O08:O14",
+      "from": "O08",
+      "to": "O14",
+      "type": "outdoor",
+      "cost_ms": 183600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 90,
+      "horizontal_length_m": 131.0,
+      "open": false,
+      "geometry_m": [
+        [
+          128.0,
+          112.0,
+          0
+        ],
+        [
+          128.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O09:O10",
+      "from": "O09",
+      "to": "O10",
+      "type": "outdoor",
+      "cost_ms": 175000,
+      "base_seconds": 85.0,
+      "delay_seconds": 90,
+      "horizontal_length_m": 119.0,
+      "open": false,
+      "geometry_m": [
+        [
+          240.0,
+          112.0,
+          0
+        ],
+        [
+          359.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O09:O15",
+      "from": "O09",
+      "to": "O15",
+      "type": "outdoor",
+      "cost_ms": 138600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 45,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          240.0,
+          112.0,
+          0
+        ],
+        [
+          240.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O10:O11",
+      "from": "O10",
+      "to": "O11",
+      "type": "outdoor",
+      "cost_ms": 153600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 60,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          359.0,
+          112.0,
+          0
+        ],
+        [
+          490.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O10:O16",
+      "from": "O10",
+      "to": "O16",
+      "type": "outdoor",
+      "cost_ms": 213600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 120,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          359.0,
+          112.0,
+          0
+        ],
+        [
+          359.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O11:O12",
+      "from": "O11",
+      "to": "O12",
+      "type": "outdoor",
+      "cost_ms": 150000,
+      "base_seconds": 80.0,
+      "delay_seconds": 70,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          112.0,
+          0
+        ],
+        [
+          602.0,
+          112.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O11:O17",
+      "from": "O11",
+      "to": "O17",
+      "type": "outdoor",
+      "cost_ms": 183600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 90,
+      "horizontal_length_m": 131.0,
+      "open": false,
+      "geometry_m": [
+        [
+          490.0,
+          112.0,
+          0
+        ],
+        [
+          490.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O12:O18",
+      "from": "O12",
+      "to": "O18",
+      "type": "outdoor",
+      "cost_ms": 108600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 15,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          602.0,
+          112.0,
+          0
+        ],
+        [
+          602.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O13:O14",
+      "from": "O13",
+      "to": "O14",
+      "type": "outdoor",
+      "cost_ms": 151500,
+      "base_seconds": 91.428571,
+      "delay_seconds": 60,
+      "horizontal_length_m": 128.0,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          243.0,
+          0
+        ],
+        [
+          128.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O13:O19",
+      "from": "O13",
+      "to": "O19",
+      "type": "outdoor",
+      "cost_ms": 195000,
+      "base_seconds": 85.0,
+      "delay_seconds": 110,
+      "horizontal_length_m": 119.0,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          243.0,
+          0
+        ],
+        [
+          0.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O14:O15",
+      "from": "O14",
+      "to": "O15",
+      "type": "outdoor",
+      "cost_ms": 170000,
+      "base_seconds": 80.0,
+      "delay_seconds": 90,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          243.0,
+          0
+        ],
+        [
+          240.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O14:O20",
+      "from": "O14",
+      "to": "O20",
+      "type": "outdoor",
+      "cost_ms": 165000,
+      "base_seconds": 85.0,
+      "delay_seconds": 80,
+      "horizontal_length_m": 119.0,
+      "open": false,
+      "geometry_m": [
+        [
+          128.0,
+          243.0,
+          0
+        ],
+        [
+          128.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O15:O16",
+      "from": "O15",
+      "to": "O16",
+      "type": "outdoor",
+      "cost_ms": 185000,
+      "base_seconds": 85.0,
+      "delay_seconds": 100,
+      "horizontal_length_m": 119.0,
+      "open": false,
+      "geometry_m": [
+        [
+          240.0,
+          243.0,
+          0
+        ],
+        [
+          359.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O15:O21",
+      "from": "O15",
+      "to": "O21",
+      "type": "outdoor",
+      "cost_ms": 110000,
+      "base_seconds": 85.0,
+      "delay_seconds": 25,
+      "horizontal_length_m": 119.0,
+      "open": false,
+      "geometry_m": [
+        [
+          240.0,
+          243.0,
+          0
+        ],
+        [
+          240.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O16:O17",
+      "from": "O16",
+      "to": "O17",
+      "type": "outdoor",
+      "cost_ms": 183600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 90,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          359.0,
+          243.0,
+          0
+        ],
+        [
+          490.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O16:O22",
+      "from": "O16",
+      "to": "O22",
+      "type": "outdoor",
+      "cost_ms": 85000,
+      "base_seconds": 85.0,
+      "delay_seconds": 0,
+      "horizontal_length_m": 119.0,
+      "open": false,
+      "geometry_m": [
+        [
+          359.0,
+          243.0,
+          0
+        ],
+        [
+          359.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O17:O18",
+      "from": "O17",
+      "to": "O18",
+      "type": "outdoor",
+      "cost_ms": 170000,
+      "base_seconds": 80.0,
+      "delay_seconds": 90,
+      "horizontal_length_m": 112.0,
+      "open": false,
+      "geometry_m": [
+        [
+          490.0,
+          243.0,
+          0
+        ],
+        [
+          602.0,
+          243.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O17:O23",
+      "from": "O17",
+      "to": "O23",
+      "type": "outdoor",
+      "cost_ms": 195000,
+      "base_seconds": 85.0,
+      "delay_seconds": 110,
+      "horizontal_length_m": 119.0,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          243.0,
+          0
+        ],
+        [
+          490.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O18:O24",
+      "from": "O18",
+      "to": "O24",
+      "type": "outdoor",
+      "cost_ms": 110000,
+      "base_seconds": 85.0,
+      "delay_seconds": 25,
+      "horizontal_length_m": 119.0,
+      "open": true,
+      "geometry_m": [
+        [
+          602.0,
+          243.0,
+          0
+        ],
+        [
+          602.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O19:O20",
+      "from": "O19",
+      "to": "O20",
+      "type": "outdoor",
+      "cost_ms": 141500,
+      "base_seconds": 91.428571,
+      "delay_seconds": 50,
+      "horizontal_length_m": 128.0,
+      "open": true,
+      "geometry_m": [
+        [
+          0.0,
+          362.0,
+          0
+        ],
+        [
+          128.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O20:O21",
+      "from": "O20",
+      "to": "O21",
+      "type": "outdoor",
+      "cost_ms": 110000,
+      "base_seconds": 80.0,
+      "delay_seconds": 30,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          128.0,
+          362.0,
+          0
+        ],
+        [
+          240.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O21:O22",
+      "from": "O21",
+      "to": "O22",
+      "type": "outdoor",
+      "cost_ms": 205000,
+      "base_seconds": 85.0,
+      "delay_seconds": 120,
+      "horizontal_length_m": 119.0,
+      "open": true,
+      "geometry_m": [
+        [
+          240.0,
+          362.0,
+          0
+        ],
+        [
+          359.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O22:O23",
+      "from": "O22",
+      "to": "O23",
+      "type": "outdoor",
+      "cost_ms": 143600,
+      "base_seconds": 93.571429,
+      "delay_seconds": 50,
+      "horizontal_length_m": 131.0,
+      "open": true,
+      "geometry_m": [
+        [
+          359.0,
+          362.0,
+          0
+        ],
+        [
+          490.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "outdoor:O23:O24",
+      "from": "O23",
+      "to": "O24",
+      "type": "outdoor",
+      "cost_ms": 190000,
+      "base_seconds": 80.0,
+      "delay_seconds": 110,
+      "horizontal_length_m": 112.0,
+      "open": true,
+      "geometry_m": [
+        [
+          490.0,
+          362.0,
+          0
+        ],
+        [
+          602.0,
+          362.0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "stairs:ART_S1:ART_S2",
+      "from": "ART_S1",
+      "to": "ART_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          52.0,
+          194.5,
+          0.0
+        ],
+        [
+          52.0,
+          194.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:BUS_S1:BUS_S2",
+      "from": "BUS_S1",
+      "to": "BUS_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          410.5,
+          315.5,
+          0.0
+        ],
+        [
+          410.5,
+          315.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:CMP_S1:CMP_S2",
+      "from": "CMP_S1",
+      "to": "CMP_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          412.5,
+          194.5,
+          0.0
+        ],
+        [
+          412.5,
+          194.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:DIN_S1:DIN_S2",
+      "from": "DIN_S1",
+      "to": "DIN_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          167.0,
+          71.0,
+          0.0
+        ],
+        [
+          167.0,
+          71.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:ENG_S1:ENG_S2",
+      "from": "ENG_S1",
+      "to": "ENG_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          535.0,
+          199.5,
+          0.0
+        ],
+        [
+          535.0,
+          199.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:HLT_S1:HLT_S2",
+      "from": "HLT_S1",
+      "to": "HLT_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          164.0,
+          325.5,
+          0.0
+        ],
+        [
+          164.0,
+          325.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:LIB_S1:LIB_S2",
+      "from": "LIB_S1",
+      "to": "LIB_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          164.0,
+          199.5,
+          0.0
+        ],
+        [
+          164.0,
+          199.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:RN_S1:RN_S2",
+      "from": "RN_S1",
+      "to": "RN_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          45.0,
+          321.5,
+          0.0
+        ],
+        [
+          45.0,
+          321.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:RS_S1:RS_S2",
+      "from": "RS_S1",
+      "to": "RS_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          46.0,
+          71.0,
+          0.0
+        ],
+        [
+          46.0,
+          71.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:SCI_S1:SCI_S2",
+      "from": "SCI_S1",
+      "to": "SCI_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          532.0,
+          323.5,
+          0.0
+        ],
+        [
+          532.0,
+          323.5,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:SPT_S1:SPT_S2",
+      "from": "SPT_S1",
+      "to": "SPT_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          528.0,
+          73.0,
+          0.0
+        ],
+        [
+          528.0,
+          73.0,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "stairs:STU_S1:STU_S2",
+      "from": "STU_S1",
+      "to": "STU_S2",
+      "type": "stairs",
+      "cost_ms": 20000,
+      "base_seconds": 20,
+      "delay_seconds": 0,
+      "horizontal_length_m": 0.0,
+      "open": true,
+      "geometry_m": [
+        [
+          409.5,
+          77.0,
+          0.0
+        ],
+        [
+          409.5,
+          77.0,
+          3.5
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "RS",
+      "name": "South Residence",
+      "col": 0,
+      "row": 0,
+      "footprint_m": [
+        34.0,
+        21.0,
+        90.0,
+        85.0
+      ],
+      "center_m": [
+        62.0,
+        53.0
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "DIN",
+      "name": "Dining Hall",
+      "col": 1,
+      "row": 0,
+      "footprint_m": [
+        155.0,
+        21.0,
+        211.0,
+        85.0
+      ],
+      "center_m": [
+        183.0,
+        53.0
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "STU",
+      "name": "Student Centre",
+      "col": 3,
+      "row": 0,
+      "footprint_m": [
+        397.5,
+        27.0,
+        453.5,
+        91.0
+      ],
+      "center_m": [
+        425.5,
+        59.0
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "SPT",
+      "name": "Sports Centre",
+      "col": 4,
+      "row": 0,
+      "footprint_m": [
+        516.0,
+        23.0,
+        572.0,
+        87.0
+      ],
+      "center_m": [
+        544.0,
+        55.0
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ART",
+      "name": "Arts",
+      "col": 0,
+      "row": 1,
+      "footprint_m": [
+        40.0,
+        144.5,
+        96.0,
+        208.5
+      ],
+      "center_m": [
+        68.0,
+        176.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "LIB",
+      "name": "Library",
+      "col": 1,
+      "row": 1,
+      "footprint_m": [
+        152.0,
+        149.5,
+        208.0,
+        213.5
+      ],
+      "center_m": [
+        180.0,
+        181.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "CMP",
+      "name": "Computing",
+      "col": 3,
+      "row": 1,
+      "footprint_m": [
+        400.5,
+        144.5,
+        456.5,
+        208.5
+      ],
+      "center_m": [
+        428.5,
+        176.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ENG",
+      "name": "Engineering",
+      "col": 4,
+      "row": 1,
+      "footprint_m": [
+        523.0,
+        149.5,
+        579.0,
+        213.5
+      ],
+      "center_m": [
+        551.0,
+        181.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "RN",
+      "name": "North Residence",
+      "col": 0,
+      "row": 2,
+      "footprint_m": [
+        33.0,
+        271.5,
+        89.0,
+        335.5
+      ],
+      "center_m": [
+        61.0,
+        303.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "HLT",
+      "name": "Health Centre",
+      "col": 1,
+      "row": 2,
+      "footprint_m": [
+        152.0,
+        275.5,
+        208.0,
+        339.5
+      ],
+      "center_m": [
+        180.0,
+        307.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "BUS",
+      "name": "Business",
+      "col": 3,
+      "row": 2,
+      "footprint_m": [
+        398.5,
+        265.5,
+        454.5,
+        329.5
+      ],
+      "center_m": [
+        426.5,
+        297.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "SCI",
+      "name": "Science",
+      "col": 4,
+      "row": 2,
+      "footprint_m": [
+        520.0,
+        273.5,
+        576.0,
+        337.5
+      ],
+      "center_m": [
+        548.0,
+        305.5
+      ],
+      "modelled_floors": [
+        1,
+        2
+      ]
+    }
+  ],
+  "barriers": [],
+  "demo_request": {
+    "start": "RS_D2",
+    "goal": "ENG_D2"
+  },
+  "environment_profile": {
+    "cost": "varied",
+    "topology": "maze",
+    "description": "Seeded connected outdoor spanning tree plus selected loops, with limited building shortcuts",
+    "open_outdoor_edge_count": 26,
+    "outdoor_spanning_tree_edges": 23,
+    "extra_outdoor_loops": 3,
+    "two_entrance_buildings": [
+      "DIN",
+      "STU"
+    ],
+    "closed_edge_ids": [
+      "entrance:O01:RS_EW",
+      "entrance:O10:CMP_EW",
+      "entrance:O12:SPT_EE",
+      "entrance:O14:ART_EE",
+      "entrance:O15:LIB_EE",
+      "entrance:O17:SCI_EW",
+      "entrance:O18:ENG_EE",
+      "entrance:O20:RN_EE",
+      "entrance:O21:HLT_EE",
+      "entrance:O23:BUS_EE",
+      "outdoor:O03:O09",
+      "outdoor:O04:O10",
+      "outdoor:O05:O06",
+      "outdoor:O08:O09",
+      "outdoor:O08:O14",
+      "outdoor:O09:O10",
+      "outdoor:O11:O17",
+      "outdoor:O14:O20",
+      "outdoor:O15:O16",
+      "outdoor:O15:O21",
+      "outdoor:O16:O22",
+      "outdoor:O17:O18"
+    ]
+  },
+  "final_configuration": {
+    "nodes": 270,
+    "seed": 101,
+    "topology": "bottleneck",
+    "cost_profile": "varied",
+    "original_core_nodes": 132,
+    "extension_nodes": 138,
+    "extra_loops": 11,
+    "extra_gateways": [],
+    "geometry": "Seeded Gaussian district clusters; nearest-prior branching tree; reserved cul-de-sacs",
+    "crossing_rule": "Abstract links: only shared node IDs are junctions. Schematic crossings do not connect."
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "passed": true,
+  "nodes": 200,
+  "stored_edges": 273,
+  "active_edges": 271,
+  "closed_edges": 2,
+  "reachable_standard": 200,
+  "reachable_avoid_stairs": 200,
+  "degree_one_nodes": 29,
+  "extension_dead_ends": 17,
+  "cycle_rank": 72,
+  "bridges": 40,
+  "articulation_points": 44,
+  "min_cost_ms": 14000,
+  "max_cost_ms": 424200,
+  "min_heuristic_edge_slack_ms": 4300.0,
+  "all_pairs_admissibility_checks": 40000,
+  "heuristic_consistency": "Proved for all goals by edge geometric lower bound and triangle inequality",
+  "bridges_list": [
+    [
+      "X010",
+      "X050"
+    ],
+    [
+      "X010",
+      "X066"
+    ],
+    [
+      "X002",
+      "X010"
+    ],
+    [
+      "X001",
+      "X002"
+    ],
+    [
+      "X020",
+      "X060"
+    ],
+    [
+      "X020",
+      "X064"
+    ],
+    [
+      "X016",
+      "X020"
+    ],
+    [
+      "X016",
+      "X044"
+    ],
+    [
+      "X012",
+      "X024"
+    ],
+    [
+      "X004",
+      "X012"
+    ],
+    [
+      "X003",
+      "X004"
+    ],
+    [
+      "X003",
+      "X007"
+    ],
+    [
+      "X003",
+      "X011"
+    ],
+    [
+      "X051",
+      "X059"
+    ],
+    [
+      "X047",
+      "X051"
+    ],
+    [
+      "X023",
+      "X047"
+    ],
+    [
+      "X027",
+      "X067"
+    ],
+    [
+      "X039",
+      "X055"
+    ],
+    [
+      "X019",
+      "X039"
+    ],
+    [
+      "X001",
+      "X003"
+    ],
+    [
+      "X041",
+      "X065"
+    ],
+    [
+      "X025",
+      "X041"
+    ],
+    [
+      "X037",
+      "X049"
+    ],
+    [
+      "X006",
+      "X022"
+    ],
+    [
+      "X006",
+      "X038"
+    ],
+    [
+      "X001",
+      "X006"
+    ],
+    [
+      "RS_J2",
+      "RS_D2"
+    ],
+    [
+      "HLT_J2",
+      "HLT_D2"
+    ],
+    [
+      "CMP_J2",
+      "CMP_D2"
+    ],
+    [
+      "SCI_J2",
+      "SCI_D2"
+    ],
+    [
+      "BUS_J2",
+      "BUS_D2"
+    ],
+    [
+      "RN_J2",
+      "RN_D2"
+    ],
+    [
+      "ART_J2",
+      "ART_D2"
+    ],
+    [
+      "LIB_J2",
+      "LIB_D2"
+    ],
+    [
+      "DIN_J2",
+      "DIN_D2"
+    ],
+    [
+      "STU_J2",
+      "STU_D2"
+    ],
+    [
+      "ENG_J2",
+      "ENG_D2"
+    ],
+    [
+      "X001",
+      "X033"
+    ],
+    [
+      "X001",
+      "X062"
+    ],
+    [
+      "SPT_J2",
+      "SPT_D2"
+    ]
+  ],
+  "articulation_ids": [
+    "ART_J1",
+    "ART_J2",
+    "BUS_J1",
+    "BUS_J2",
+    "CMP_J1",
+    "CMP_J2",
+    "DIN_J1",
+    "DIN_J2",
+    "ENG_J1",
+    "ENG_J2",
+    "HLT_J1",
+    "HLT_J2",
+    "LIB_J1",
+    "LIB_J2",
+    "RN_J1",
+    "RN_J2",
+    "RS_J1",
+    "RS_J2",
+    "SCI_J1",
+    "SCI_J2",
+    "SPT_J1",
+    "SPT_J2",
+    "STU_J1",
+    "STU_J2",
+    "X001",
+    "X002",
+    "X003",
+    "X004",
+    "X005",
+    "X006",
+    "X010",
+    "X012",
+    "X014",
+    "X016",
+    "X019",
+    "X020",
+    "X023",
+    "X025",
+    "X027",
+    "X037",
+    "X039",
+    "X041",
+    "X047",
+    "X051"
+  ]
+}

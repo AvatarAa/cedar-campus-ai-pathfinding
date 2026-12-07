@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "tested_configurations": [
+    "seed 7: open",
+    "seed 7: districts",
+    "seed 7: barrier",
+    "seed 7: indoor",
+    "seed 42: open",
+    "seed 42: districts",
+    "seed 42: barrier",
+    "seed 42: indoor",
+    "seed 3720: open",
+    "seed 3720: districts",
+    "seed 3720: barrier",
+    "seed 3720: indoor"
+  ],
+  "negative_cases": [
+    "zero edge weight",
+    "invalid elevator transition",
+    "path crossing a fence"
+  ],
+  "fixtures_checked": [
+    "route edge sums",
+    "restriction compliance",
+    "start equals goal",
+    "lift closure and bridge alternative",
+    "all lifts closed",
+    "only gateway closed"
+  ],
+  "scope": "Generator correctness only. Java algorithm implementations and performance remain future work."
+}

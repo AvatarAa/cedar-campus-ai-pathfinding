@@ -1,0 +1,23 @@
+
+CEDAR CAMPUS - AI SEARCH DEMONSTRATION
+Graph: diagnostics/unreachable | Start: U_S | Goal: U_G
+Loaded nodes: 4 | Active edges: 2
+Mode: STANDARD | Additional closures: none | Heuristic scale: 1.0
+Runtime: median of 7 measured searches after 2 warm-ups (milliseconds).
+Path cost: modeled travel time in seconds. Expansions include the goal.
+
+Algorithm    | Success |  Path Cost (s) | Nodes Expanded |   Runtime (ms)
+-------------+---------+----------------+----------------+---------------
+UCS          | false   |    unreachable |              2 |       0.030807
+Greedy       | false   |    unreachable |              2 |       0.043891
+A*           | false   |    unreachable |              2 |       0.020344
+
+UCS path: <no feasible route>
+Greedy path: <no feasible route>
+A* path: <no feasible route>
+
+UCS orders by cost so far (g), exploring cheap prefixes in many directions.
+Greedy orders by estimated remaining cost (h), so a promising direction can lead to a costly detour.
+A* orders by g + h; a consistent heuristic preserves optimal cost while guiding the search.
+At least one search could not find a feasible route; inspect success before comparing costs.
+This is a selected example. Runtime is noisy; no algorithm always has the lowest search effort.

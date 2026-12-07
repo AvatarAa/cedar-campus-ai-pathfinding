@@ -1,0 +1,6 @@
+id,from,to,type,cost_ms,open
+greedy_cost_trap:S:X,S,X,walkway,90000,True
+greedy_cost_trap:X:G,X,G,walkway,10000,True
+greedy_cost_trap:S:A,S,A,walkway,21000,True
+greedy_cost_trap:A:B,A,B,walkway,26000,True
+greedy_cost_trap:B:G,B,G,walkway,33000,True

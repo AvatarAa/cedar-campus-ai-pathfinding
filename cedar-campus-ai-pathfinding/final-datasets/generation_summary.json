@@ -1,0 +1,24 @@
+{
+  "graph_instances": 80,
+  "reproducibility_checks": 80,
+  "all_pairs_admissibility_checks": 5806480,
+  "failures": 0,
+  "sizes": [
+    132,
+    200,
+    270,
+    400
+  ],
+  "seeds": [
+    7,
+    42,
+    101,
+    2026,
+    3720
+  ],
+  "requests_per_graph": 100,
+  "modes": [
+    "STANDARD",
+    "AVOID_STAIRS"
+  ]
+}

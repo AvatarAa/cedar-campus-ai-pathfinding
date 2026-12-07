@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "errors": [],
+  "node_count": 132,
+  "edge_count": 167,
+  "checks": [
+    "IDs and endpoint integrity",
+    "positive integer costs and formula agreement",
+    "coordinate and geometry agreement",
+    "valid building and floor transitions",
+    "paths avoid unrelated building interiors",
+    "paths respect fences",
+    "no unmodelled same-elevation crossings",
+    "baseline connected in both modes",
+    "stair filter",
+    "heuristic consistency for all 132 goals"
+  ]
+}

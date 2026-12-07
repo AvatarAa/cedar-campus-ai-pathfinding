@@ -1,0 +1,20 @@
+{
+  "rows_audited": 48000,
+  "graphs_audited": 80,
+  "matched_requests": 16000,
+  "independent_optimality_checks": 32000,
+  "problems": 0,
+  "successes": 48000,
+  "preserved_java_files": [
+    "CampusCsvLoader.java",
+    "CampusGraph.java",
+    "Edge.java",
+    "ExperimentRunner.java",
+    "Node.java",
+    "SearchAlgorithms.java",
+    "SearchResult.java",
+    "SelfTest.java"
+  ],
+  "original_generator_unchanged": true,
+  "original_132_baseline_matches": true
+}

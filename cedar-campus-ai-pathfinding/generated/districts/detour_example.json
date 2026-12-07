@@ -1,0 +1,52 @@
+{
+  "blocked_edge_id": "outdoor:O01:O02",
+  "baseline_cost_ms": 743600,
+  "alternative": {
+    "success": true,
+    "cost_ms": 774200,
+    "nodes": [
+      "RS_D2",
+      "RS_J2",
+      "RS_S2",
+      "RS_S1",
+      "RS_J1",
+      "RS_EE",
+      "O08",
+      "O02",
+      "O03",
+      "O04",
+      "STU_EW",
+      "STU_J1",
+      "STU_EE",
+      "O11",
+      "ENG_EW",
+      "ENG_J1",
+      "ENG_L1",
+      "ENG_L2",
+      "ENG_J2",
+      "ENG_D2"
+    ],
+    "edges": [
+      "corridor:RS_J2:RS_D2",
+      "corridor:RS_S2:RS_J2",
+      "stairs:RS_S1:RS_S2",
+      "corridor:RS_J1:RS_S1",
+      "corridor:RS_EE:RS_J1",
+      "entrance:O08:RS_EE",
+      "outdoor:O02:O08",
+      "outdoor:O02:O03",
+      "outdoor:O03:O04",
+      "entrance:O04:STU_EW",
+      "corridor:STU_EW:STU_J1",
+      "corridor:STU_EE:STU_J1",
+      "entrance:O11:STU_EE",
+      "entrance:O11:ENG_EW",
+      "corridor:ENG_EW:ENG_J1",
+      "corridor:ENG_J1:ENG_L1",
+      "elevator:ENG_L1:ENG_L2",
+      "corridor:ENG_L2:ENG_J2",
+      "corridor:ENG_J2:ENG_D2"
+    ]
+  },
+  "interpretation": "A valid alternative survives this walkway closure, at a higher optimal cost."
+}

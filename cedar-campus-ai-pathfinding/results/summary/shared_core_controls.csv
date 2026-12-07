@@ -1,0 +1,5 @@
+size,requests,optimal_cost_changed,mean_ucs_expanded,mean_astar_expanded
+132,2000,0,63.9735,45.2835
+200,2000,0,68.4805,46.378
+270,2000,0,71.9885,47.176
+400,2000,0,77.623,48.1905

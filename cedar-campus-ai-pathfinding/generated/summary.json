@@ -1,0 +1,41 @@
+{
+  "seed": 3720,
+  "graphs": [
+    {
+      "layout": "open",
+      "name": "Open campus",
+      "nodes": 132,
+      "edges": 170,
+      "reference_standard_seconds": 591.9,
+      "reference_avoid_stairs_seconds": 606.9,
+      "validation_passed": true
+    },
+    {
+      "layout": "districts",
+      "name": "Two district gateways",
+      "nodes": 132,
+      "edges": 168,
+      "reference_standard_seconds": 743.6,
+      "reference_avoid_stairs_seconds": 758.6,
+      "validation_passed": true
+    },
+    {
+      "layout": "barrier",
+      "name": "Barrier campus",
+      "nodes": 132,
+      "edges": 167,
+      "reference_standard_seconds": 919.4,
+      "reference_avoid_stairs_seconds": 934.4,
+      "validation_passed": true
+    },
+    {
+      "layout": "indoor",
+      "name": "Upper-floor connections",
+      "nodes": 132,
+      "edges": 176,
+      "reference_standard_seconds": 523.3,
+      "reference_avoid_stairs_seconds": 576.9,
+      "validation_passed": true
+    }
+  ]
+}

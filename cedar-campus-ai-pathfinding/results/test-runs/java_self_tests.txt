@@ -1,0 +1,11 @@
+
+Testing generated...
+Java self-test passed: 116 checks over the generated Cedar graphs.
+
+Testing challenge-branching...
+Java self-test passed: 116 checks over the generated Cedar graphs.
+
+Testing challenge-maze...
+Java self-test passed: 116 checks over the generated Cedar graphs.
+All three environment suites completed successfully.
+Final size-independent self-test passed: 8569 checks over 80 graphs; failures: 0.

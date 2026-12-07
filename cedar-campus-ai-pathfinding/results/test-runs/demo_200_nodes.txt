@@ -1,0 +1,24 @@
+
+CEDAR CAMPUS - AI SEARCH DEMONSTRATION
+Graph: final-datasets/n200/seed-3720/looped-varied | Start: O06 | Goal: X050
+Loaded nodes: 200 | Active edges: 271
+Mode: STANDARD | Additional closures: none | Heuristic scale: 1.0
+Runtime: median of 7 measured searches after 2 warm-ups (milliseconds).
+Path cost: modeled travel time in seconds. Expansions include the goal.
+
+Algorithm    | Success |  Path Cost (s) | Nodes Expanded |   Runtime (ms)
+-------------+---------+----------------+----------------+---------------
+UCS          | true    |          650.1 |             99 |       0.669079
+Greedy       | true    |          650.1 |              6 |       0.076421
+A*           | true    |          650.1 |             55 |       0.272405
+
+UCS path: O06 -> X001 -> X002 -> X006 -> X010 -> X050
+Greedy path: O06 -> X001 -> X002 -> X006 -> X010 -> X050
+A* path: O06 -> X001 -> X002 -> X006 -> X010 -> X050
+
+UCS orders by cost so far (g), exploring cheap prefixes in many directions.
+Greedy orders by estimated remaining cost (h), so a promising direction can lead to a costly detour.
+A* orders by g + h; a consistent heuristic preserves optimal cost while guiding the search.
+This request: Greedy costs +0.0 s vs UCS; A* expands 44 fewer nodes than UCS.
+UCS/A* cost agreement: true
+This is a selected example. Runtime is noisy; no algorithm always has the lowest search effort.

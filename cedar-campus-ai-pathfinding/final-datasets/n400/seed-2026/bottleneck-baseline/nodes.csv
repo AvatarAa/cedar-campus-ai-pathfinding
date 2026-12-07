@@ -1,0 +1,401 @@
+id,name,building,floor,kind,x_m,y_m,z_m,schematic_x,schematic_y
+ART_D2,Arts: Upper-floor destination,ART,2,D2,66.0,181.0,3.5,180,656
+ART_EE,Arts: East entrance,ART,1,EE,94.0,199.0,0.0,284,422
+ART_EW,Arts: West entrance,ART,1,EW,38.0,199.0,0.0,76,422
+ART_J1,Arts: Ground-floor junction,ART,1,J1,66.0,199.0,0.0,180,422
+ART_J2,Arts: Upper-floor junction,ART,2,J2,66.0,205.0,3.5,180,607
+ART_L1,Arts: Elevator stop,ART,1,L1,82.0,217.0,0.0,237,482
+ART_L2,Arts: Elevator stop,ART,2,L2,82.0,217.0,3.5,237,554
+ART_S1,Arts: Stair landing,ART,1,S1,50.0,217.0,0.0,123,482
+ART_S2,Arts: Stair landing,ART,2,S2,50.0,217.0,3.5,123,554
+BUS_D2,Business: Upper-floor destination,BUS,2,D2,433.0,309.0,3.5,1260,1016
+BUS_EE,Business: East entrance,BUS,1,EE,461.0,327.0,0.0,1364,782
+BUS_EW,Business: West entrance,BUS,1,EW,405.0,327.0,0.0,1156,782
+BUS_J1,Business: Ground-floor junction,BUS,1,J1,433.0,327.0,0.0,1260,782
+BUS_J2,Business: Upper-floor junction,BUS,2,J2,433.0,333.0,3.5,1260,967
+BUS_L1,Business: Elevator stop,BUS,1,L1,449.0,345.0,0.0,1317,842
+BUS_L2,Business: Elevator stop,BUS,2,L2,449.0,345.0,3.5,1317,914
+BUS_S1,Business: Stair landing,BUS,1,S1,417.0,345.0,0.0,1203,842
+BUS_S2,Business: Stair landing,BUS,2,S2,417.0,345.0,3.5,1203,914
+CMP_D2,Computing: Upper-floor destination,CMP,2,D2,426.0,173.0,3.5,1260,656
+CMP_EE,Computing: East entrance,CMP,1,EE,454.0,191.0,0.0,1364,422
+CMP_EW,Computing: West entrance,CMP,1,EW,398.0,191.0,0.0,1156,422
+CMP_J1,Computing: Ground-floor junction,CMP,1,J1,426.0,191.0,0.0,1260,422
+CMP_J2,Computing: Upper-floor junction,CMP,2,J2,426.0,197.0,3.5,1260,607
+CMP_L1,Computing: Elevator stop,CMP,1,L1,442.0,209.0,0.0,1317,482
+CMP_L2,Computing: Elevator stop,CMP,2,L2,442.0,209.0,3.5,1317,554
+CMP_S1,Computing: Stair landing,CMP,1,S1,410.0,209.0,0.0,1203,482
+CMP_S2,Computing: Stair landing,CMP,2,S2,410.0,209.0,3.5,1203,554
+DIN_D2,Dining Hall: Upper-floor destination,DIN,2,D2,186.5,47.0,3.5,540,296
+DIN_EE,Dining Hall: East entrance,DIN,1,EE,214.5,65.0,0.0,644,62
+DIN_EW,Dining Hall: West entrance,DIN,1,EW,158.5,65.0,0.0,436,62
+DIN_J1,Dining Hall: Ground-floor junction,DIN,1,J1,186.5,65.0,0.0,540,62
+DIN_J2,Dining Hall: Upper-floor junction,DIN,2,J2,186.5,71.0,3.5,540,247
+DIN_L1,Dining Hall: Elevator stop,DIN,1,L1,202.5,83.0,0.0,597,122
+DIN_L2,Dining Hall: Elevator stop,DIN,2,L2,202.5,83.0,3.5,597,194
+DIN_S1,Dining Hall: Stair landing,DIN,1,S1,170.5,83.0,0.0,483,122
+DIN_S2,Dining Hall: Stair landing,DIN,2,S2,170.5,83.0,3.5,483,194
+ENG_D2,Engineering: Upper-floor destination,ENG,2,D2,556.5,180.0,3.5,1620,656
+ENG_EE,Engineering: East entrance,ENG,1,EE,584.5,198.0,0.0,1724,422
+ENG_EW,Engineering: West entrance,ENG,1,EW,528.5,198.0,0.0,1516,422
+ENG_J1,Engineering: Ground-floor junction,ENG,1,J1,556.5,198.0,0.0,1620,422
+ENG_J2,Engineering: Upper-floor junction,ENG,2,J2,556.5,204.0,3.5,1620,607
+ENG_L1,Engineering: Elevator stop,ENG,1,L1,572.5,216.0,0.0,1677,482
+ENG_L2,Engineering: Elevator stop,ENG,2,L2,572.5,216.0,3.5,1677,554
+ENG_S1,Engineering: Stair landing,ENG,1,S1,540.5,216.0,0.0,1563,482
+ENG_S2,Engineering: Stair landing,ENG,2,S2,540.5,216.0,3.5,1563,554
+HLT_D2,Health Centre: Upper-floor destination,HLT,2,D2,184.5,308.0,3.5,540,1016
+HLT_EE,Health Centre: East entrance,HLT,1,EE,212.5,326.0,0.0,644,782
+HLT_EW,Health Centre: West entrance,HLT,1,EW,156.5,326.0,0.0,436,782
+HLT_J1,Health Centre: Ground-floor junction,HLT,1,J1,184.5,326.0,0.0,540,782
+HLT_J2,Health Centre: Upper-floor junction,HLT,2,J2,184.5,332.0,3.5,540,967
+HLT_L1,Health Centre: Elevator stop,HLT,1,L1,200.5,344.0,0.0,597,842
+HLT_L2,Health Centre: Elevator stop,HLT,2,L2,200.5,344.0,3.5,597,914
+HLT_S1,Health Centre: Stair landing,HLT,1,S1,168.5,344.0,0.0,483,842
+HLT_S2,Health Centre: Stair landing,HLT,2,S2,168.5,344.0,3.5,483,914
+LIB_D2,Library: Upper-floor destination,LIB,2,D2,183.5,176.0,3.5,540,656
+LIB_EE,Library: East entrance,LIB,1,EE,211.5,194.0,0.0,644,422
+LIB_EW,Library: West entrance,LIB,1,EW,155.5,194.0,0.0,436,422
+LIB_J1,Library: Ground-floor junction,LIB,1,J1,183.5,194.0,0.0,540,422
+LIB_J2,Library: Upper-floor junction,LIB,2,J2,183.5,200.0,3.5,540,607
+LIB_L1,Library: Elevator stop,LIB,1,L1,199.5,212.0,0.0,597,482
+LIB_L2,Library: Elevator stop,LIB,2,L2,199.5,212.0,3.5,597,554
+LIB_S1,Library: Stair landing,LIB,1,S1,167.5,212.0,0.0,483,482
+LIB_S2,Library: Stair landing,LIB,2,S2,167.5,212.0,3.5,483,554
+O01,Outdoor junction 1,,0,outdoor_junction,0.0,0.0,0,0,0
+O02,Outdoor junction 2,,0,outdoor_junction,124.0,0.0,0,360,0
+O03,Outdoor junction 3,,0,outdoor_junction,241.0,0.0,0,720,0
+O04,Outdoor junction 4,,0,outdoor_junction,367.0,0.0,0,1080,0
+O05,Outdoor junction 5,,0,outdoor_junction,495.0,0.0,0,1440,0
+O06,Outdoor junction 6,,0,outdoor_junction,612.0,0.0,0,1800,0
+O07,Outdoor junction 7,,0,outdoor_junction,0.0,130.0,0,0,360
+O08,Outdoor junction 8,,0,outdoor_junction,124.0,130.0,0,360,360
+O09,Outdoor junction 9,,0,outdoor_junction,241.0,130.0,0,720,360
+O10,Outdoor junction 10,,0,outdoor_junction,367.0,130.0,0,1080,360
+O11,Outdoor junction 11,,0,outdoor_junction,495.0,130.0,0,1440,360
+O12,Outdoor junction 12,,0,outdoor_junction,612.0,130.0,0,1800,360
+O13,Outdoor junction 13,,0,outdoor_junction,0.0,262.0,0,0,720
+O14,Outdoor junction 14,,0,outdoor_junction,124.0,262.0,0,360,720
+O15,Outdoor junction 15,,0,outdoor_junction,241.0,262.0,0,720,720
+O16,Outdoor junction 16,,0,outdoor_junction,367.0,262.0,0,1080,720
+O17,Outdoor junction 17,,0,outdoor_junction,495.0,262.0,0,1440,720
+O18,Outdoor junction 18,,0,outdoor_junction,612.0,262.0,0,1800,720
+O19,Outdoor junction 19,,0,outdoor_junction,0.0,388.0,0,0,1080
+O20,Outdoor junction 20,,0,outdoor_junction,124.0,388.0,0,360,1080
+O21,Outdoor junction 21,,0,outdoor_junction,241.0,388.0,0,720,1080
+O22,Outdoor junction 22,,0,outdoor_junction,367.0,388.0,0,1080,1080
+O23,Outdoor junction 23,,0,outdoor_junction,495.0,388.0,0,1440,1080
+O24,Outdoor junction 24,,0,outdoor_junction,612.0,388.0,0,1800,1080
+RN_D2,North Residence: Upper-floor destination,RN,2,D2,60.0,304.0,3.5,180,1016
+RN_EE,North Residence: East entrance,RN,1,EE,88.0,322.0,0.0,284,782
+RN_EW,North Residence: West entrance,RN,1,EW,32.0,322.0,0.0,76,782
+RN_J1,North Residence: Ground-floor junction,RN,1,J1,60.0,322.0,0.0,180,782
+RN_J2,North Residence: Upper-floor junction,RN,2,J2,60.0,328.0,3.5,180,967
+RN_L1,North Residence: Elevator stop,RN,1,L1,76.0,340.0,0.0,237,842
+RN_L2,North Residence: Elevator stop,RN,2,L2,76.0,340.0,3.5,237,914
+RN_S1,North Residence: Stair landing,RN,1,S1,44.0,340.0,0.0,123,842
+RN_S2,North Residence: Stair landing,RN,2,S2,44.0,340.0,3.5,123,914
+RS_D2,South Residence: Upper-floor destination,RS,2,D2,58.0,50.0,3.5,180,296
+RS_EE,South Residence: East entrance,RS,1,EE,86.0,68.0,0.0,284,62
+RS_EW,South Residence: West entrance,RS,1,EW,30.0,68.0,0.0,76,62
+RS_J1,South Residence: Ground-floor junction,RS,1,J1,58.0,68.0,0.0,180,62
+RS_J2,South Residence: Upper-floor junction,RS,2,J2,58.0,74.0,3.5,180,247
+RS_L1,South Residence: Elevator stop,RS,1,L1,74.0,86.0,0.0,237,122
+RS_L2,South Residence: Elevator stop,RS,2,L2,74.0,86.0,3.5,237,194
+RS_S1,South Residence: Stair landing,RS,1,S1,42.0,86.0,0.0,123,122
+RS_S2,South Residence: Stair landing,RS,2,S2,42.0,86.0,3.5,123,194
+SCI_D2,Science: Upper-floor destination,SCI,2,D2,557.5,309.0,3.5,1620,1016
+SCI_EE,Science: East entrance,SCI,1,EE,585.5,327.0,0.0,1724,782
+SCI_EW,Science: West entrance,SCI,1,EW,529.5,327.0,0.0,1516,782
+SCI_J1,Science: Ground-floor junction,SCI,1,J1,557.5,327.0,0.0,1620,782
+SCI_J2,Science: Upper-floor junction,SCI,2,J2,557.5,333.0,3.5,1620,967
+SCI_L1,Science: Elevator stop,SCI,1,L1,573.5,345.0,0.0,1677,842
+SCI_L2,Science: Elevator stop,SCI,2,L2,573.5,345.0,3.5,1677,914
+SCI_S1,Science: Stair landing,SCI,1,S1,541.5,345.0,0.0,1563,842
+SCI_S2,Science: Stair landing,SCI,2,S2,541.5,345.0,3.5,1563,914
+SPT_D2,Sports Centre: Upper-floor destination,SPT,2,D2,551.5,47.0,3.5,1620,296
+SPT_EE,Sports Centre: East entrance,SPT,1,EE,579.5,65.0,0.0,1724,62
+SPT_EW,Sports Centre: West entrance,SPT,1,EW,523.5,65.0,0.0,1516,62
+SPT_J1,Sports Centre: Ground-floor junction,SPT,1,J1,551.5,65.0,0.0,1620,62
+SPT_J2,Sports Centre: Upper-floor junction,SPT,2,J2,551.5,71.0,3.5,1620,247
+SPT_L1,Sports Centre: Elevator stop,SPT,1,L1,567.5,83.0,0.0,1677,122
+SPT_L2,Sports Centre: Elevator stop,SPT,2,L2,567.5,83.0,3.5,1677,194
+SPT_S1,Sports Centre: Stair landing,SPT,1,S1,535.5,83.0,0.0,1563,122
+SPT_S2,Sports Centre: Stair landing,SPT,2,S2,535.5,83.0,3.5,1563,194
+STU_D2,Student Centre: Upper-floor destination,STU,2,D2,435.0,42.0,3.5,1260,296
+STU_EE,Student Centre: East entrance,STU,1,EE,463.0,60.0,0.0,1364,62
+STU_EW,Student Centre: West entrance,STU,1,EW,407.0,60.0,0.0,1156,62
+STU_J1,Student Centre: Ground-floor junction,STU,1,J1,435.0,60.0,0.0,1260,62
+STU_J2,Student Centre: Upper-floor junction,STU,2,J2,435.0,66.0,3.5,1260,247
+STU_L1,Student Centre: Elevator stop,STU,1,L1,451.0,78.0,0.0,1317,122
+STU_L2,Student Centre: Elevator stop,STU,2,L2,451.0,78.0,3.5,1317,194
+STU_S1,Student Centre: Stair landing,STU,1,S1,419.0,78.0,0.0,1203,122
+STU_S2,Student Centre: Stair landing,STU,2,S2,419.0,78.0,3.5,1203,194
+X001,Extension district 1 junction 1,,0,district_junction,742.86,155.71,0,742.86,155.71
+X002,Extension district 2 junction 2,,0,district_junction,917.68,464.59,0,917.68,464.59
+X003,Extension district 3 junction 3,,0,district_junction,1290.24,43.57,0,1290.24,43.57
+X004,Extension district 4 junction 4,,0,district_junction,1468.81,374.91,0,1468.81,374.91
+X005,Extension district 1 junction 5,,0,district_junction,738.78,79.06,0,738.78,79.06
+X006,Extension district 2 junction 6,,0,district_junction,808.29,266.47,0,808.29,266.47
+X007,Extension district 3 junction 7,,0,district_junction,1205.43,278.74,0,1205.43,278.74
+X008,Extension district 4 junction 8,,0,district_junction,1523.1,369.58,0,1523.1,369.58
+X009,Extension district 1 junction 9,,0,district_junction,642.34,196.73,0,642.34,196.73
+X010,Extension district 2 junction 10,,0,district_junction,925.38,361.69,0,925.38,361.69
+X011,Extension district 3 junction 11,,0,district_junction,1218.89,91.92,0,1218.89,91.92
+X012,Extension district 4 junction 12,,0,district_junction,1468.81,453.11,0,1468.81,453.11
+X013,Extension district 1 junction 13,,0,district_junction,619.98,146.24,0,619.98,146.24
+X014,Extension district 2 junction 14,,0,district_junction,1008.52,339.62,0,1008.52,339.62
+X015,Extension district 3 junction 15,,0,district_junction,1243.74,86.33,0,1243.74,86.33
+X016,Extension district 4 junction 16,,0,district_junction,1420.67,422.23,0,1420.67,422.23
+X017,Extension district 1 junction 17,,0,district_junction,779.42,109.93,0,779.42,109.93
+X018,Extension district 2 junction 18,,0,district_junction,961.21,337.35,0,961.21,337.35
+X019,Extension district 3 junction 19,,0,district_junction,1190.32,127.64,0,1190.32,127.64
+X020,Extension district 4 junction 20,,0,district_junction,1299.51,515.17,0,1299.51,515.17
+X021,Extension district 1 junction 21,,0,district_junction,693.83,111.7,0,693.83,111.7
+X022,Extension district 2 junction 22,,0,district_junction,819.86,217.56,0,819.86,217.56
+X023,Extension district 3 junction 23,,0,district_junction,1200.08,78.03,0,1200.08,78.03
+X024,Extension district 4 junction 24,,0,district_junction,1447.07,527.46,0,1447.07,527.46
+X025,Extension district 1 junction 25,,0,district_junction,814.6,-21.01,0,814.6,-21.01
+X026,Extension district 2 junction 26,,0,district_junction,937.02,430.98,0,937.02,430.98
+X027,Extension district 3 junction 27,,0,district_junction,1271.28,129.38,0,1271.28,129.38
+X028,Extension district 4 junction 28,,0,district_junction,1370.56,410.6,0,1370.56,410.6
+X029,Extension district 1 junction 29,,0,district_junction,752.5,101.32,0,752.5,101.32
+X030,Extension district 2 junction 30,,0,district_junction,1020.99,321.99,0,1020.99,321.99
+X031,Extension district 3 junction 31,,0,district_junction,1226.95,153.25,0,1226.95,153.25
+X032,Extension district 4 junction 32,,0,district_junction,1467.88,385.22,0,1467.88,385.22
+X033,Extension district 1 junction 33,,0,district_junction,745.7,131.6,0,745.7,131.6
+X034,Extension district 2 junction 34,,0,district_junction,1026.33,346.16,0,1026.33,346.16
+X035,Extension district 3 junction 35,,0,district_junction,1268.4,142.59,0,1268.4,142.59
+X036,Extension district 4 junction 36,,0,district_junction,1407.37,407.53,0,1407.37,407.53
+X037,Extension district 1 junction 37,,0,district_junction,819.27,46.99,0,819.27,46.99
+X038,Extension district 2 junction 38,,0,district_junction,894.97,211.66,0,894.97,211.66
+X039,Extension district 3 junction 39,,0,district_junction,1131.56,118.0,0,1131.56,118.0
+X040,Extension district 4 junction 40,,0,district_junction,1385.27,372.85,0,1385.27,372.85
+X041,Extension district 1 junction 41,,0,district_junction,786.1,-4.9,0,786.1,-4.9
+X042,Extension district 2 junction 42,,0,district_junction,776.14,299.66,0,776.14,299.66
+X043,Extension district 3 junction 43,,0,district_junction,1266.98,79.78,0,1266.98,79.78
+X044,Extension district 4 junction 44,,0,district_junction,1439.97,442.62,0,1439.97,442.62
+X045,Extension district 1 junction 45,,0,district_junction,791.42,61.09,0,791.42,61.09
+X046,Extension district 2 junction 46,,0,district_junction,954.06,461.83,0,954.06,461.83
+X047,Extension district 3 junction 47,,0,district_junction,1215.17,32.51,0,1215.17,32.51
+X048,Extension district 4 junction 48,,0,district_junction,1487.05,469.05,0,1487.05,469.05
+X049,Extension district 1 junction 49,,0,district_junction,904.63,61.41,0,904.63,61.41
+X050,Extension district 2 junction 50,,0,district_junction,884.06,376.49,0,884.06,376.49
+X051,Extension district 3 junction 51,,0,district_junction,1170.35,3.08,0,1170.35,3.08
+X052,Extension district 4 junction 52,,0,district_junction,1416.11,449.16,0,1416.11,449.16
+X053,Extension district 1 junction 53,,0,district_junction,737.99,50.4,0,737.99,50.4
+X054,Extension district 2 junction 54,,0,district_junction,805.11,257.01,0,805.11,257.01
+X055,Extension district 3 junction 55,,0,district_junction,1151.29,122.54,0,1151.29,122.54
+X056,Extension district 4 junction 56,,0,district_junction,1480.98,441.77,0,1480.98,441.77
+X057,Extension district 1 junction 57,,0,district_junction,704.29,156.53,0,704.29,156.53
+X058,Extension district 2 junction 58,,0,district_junction,943.94,331.13,0,943.94,331.13
+X059,Extension district 3 junction 59,,0,district_junction,1108.28,-23.51,0,1108.28,-23.51
+X060,Extension district 4 junction 60,,0,district_junction,1353.92,519.46,0,1353.92,519.46
+X061,Extension district 1 junction 61,,0,district_junction,752.63,51.68,0,752.63,51.68
+X062,Extension district 2 junction 62,,0,district_junction,780.65,183.02,0,780.65,183.02
+X063,Extension district 3 junction 63,,0,district_junction,1237.15,130.85,0,1237.15,130.85
+X064,Extension district 4 junction 64,,0,district_junction,1302.14,459.31,0,1302.14,459.31
+X065,Extension district 1 junction 65,,0,district_junction,723.59,-66.27,0,723.59,-66.27
+X066,Extension district 2 junction 66,,0,district_junction,911.85,348.73,0,911.85,348.73
+X067,Extension district 3 junction 67,,0,district_junction,1339.03,103.43,0,1339.03,103.43
+X068,Extension district 4 junction 68,,0,district_junction,1476.37,357.41,0,1476.37,357.41
+X069,Extension district 1 junction 69,,0,district_junction,673.05,38.4,0,673.05,38.4
+X070,Extension district 2 junction 70,,0,district_junction,920.85,413.63,0,920.85,413.63
+X071,Extension district 3 junction 71,,0,district_junction,1303.46,32.33,0,1303.46,32.33
+X072,Extension district 4 junction 72,,0,district_junction,1396.39,518.49,0,1396.39,518.49
+X073,Extension district 1 junction 73,,0,district_junction,826.58,111.37,0,826.58,111.37
+X074,Extension district 2 junction 74,,0,district_junction,952.55,344.46,0,952.55,344.46
+X075,Extension district 3 junction 75,,0,district_junction,1233.49,64.31,0,1233.49,64.31
+X076,Extension district 4 junction 76,,0,district_junction,1367.32,493.11,0,1367.32,493.11
+X077,Extension district 1 junction 77,,0,district_junction,639.48,34.47,0,639.48,34.47
+X078,Extension district 2 junction 78,,0,district_junction,936.04,367.53,0,936.04,367.53
+X079,Extension district 3 junction 79,,0,district_junction,1211.93,88.41,0,1211.93,88.41
+X080,Extension district 4 junction 80,,0,district_junction,1540.53,489.53,0,1540.53,489.53
+X081,Extension district 1 junction 81,,0,district_junction,716.34,66.55,0,716.34,66.55
+X082,Extension district 2 junction 82,,0,district_junction,824.11,293.66,0,824.11,293.66
+X083,Extension district 3 junction 83,,0,district_junction,1376.04,-16.04,0,1376.04,-16.04
+X084,Extension district 4 junction 84,,0,district_junction,1389.24,492.82,0,1389.24,492.82
+X085,Extension district 1 junction 85,,0,district_junction,675.27,145.8,0,675.27,145.8
+X086,Extension district 2 junction 86,,0,district_junction,1095.83,285.3,0,1095.83,285.3
+X087,Extension district 3 junction 87,,0,district_junction,1192.82,95.39,0,1192.82,95.39
+X088,Extension district 4 junction 88,,0,district_junction,1377.06,392.11,0,1377.06,392.11
+X089,Extension district 1 junction 89,,0,district_junction,661.88,199.51,0,661.88,199.51
+X090,Extension district 2 junction 90,,0,district_junction,942.14,403.33,0,942.14,403.33
+X091,Extension district 3 junction 91,,0,district_junction,1119.43,112.31,0,1119.43,112.31
+X092,Extension district 4 junction 92,,0,district_junction,1478.21,611.48,0,1478.21,611.48
+X093,Extension district 1 junction 93,,0,district_junction,791.52,70.9,0,791.52,70.9
+X094,Extension district 2 junction 94,,0,district_junction,895.95,273.29,0,895.95,273.29
+X095,Extension district 3 junction 95,,0,district_junction,1182.23,71.8,0,1182.23,71.8
+X096,Extension district 4 junction 96,,0,district_junction,1293.97,491.69,0,1293.97,491.69
+X097,Extension district 1 junction 97,,0,district_junction,808.94,33.54,0,808.94,33.54
+X098,Extension district 2 junction 98,,0,district_junction,880.26,359.09,0,880.26,359.09
+X099,Extension district 3 junction 99,,0,district_junction,1361.92,118.89,0,1361.92,118.89
+X100,Extension district 4 junction 100,,0,district_junction,1488.31,352.72,0,1488.31,352.72
+X101,Extension district 1 junction 101,,0,district_junction,703.67,5.5,0,703.67,5.5
+X102,Extension district 2 junction 102,,0,district_junction,946.04,315.74,0,946.04,315.74
+X103,Extension district 3 junction 103,,0,district_junction,1146.85,178.77,0,1146.85,178.77
+X104,Extension district 4 junction 104,,0,district_junction,1310.8,354.73,0,1310.8,354.73
+X105,Extension district 1 junction 105,,0,district_junction,659.64,104.4,0,659.64,104.4
+X106,Extension district 2 junction 106,,0,district_junction,918.27,294.74,0,918.27,294.74
+X107,Extension district 3 junction 107,,0,district_junction,1188.3,-80.6,0,1188.3,-80.6
+X108,Extension district 4 junction 108,,0,district_junction,1445.02,465.64,0,1445.02,465.64
+X109,Extension district 1 junction 109,,0,district_junction,715.66,80.28,0,715.66,80.28
+X110,Extension district 2 junction 110,,0,district_junction,945.39,203.68,0,945.39,203.68
+X111,Extension district 3 junction 111,,0,district_junction,1199.63,35.42,0,1199.63,35.42
+X112,Extension district 4 junction 112,,0,district_junction,1457.88,481.63,0,1457.88,481.63
+X113,Extension district 1 junction 113,,0,district_junction,683.03,32.18,0,683.03,32.18
+X114,Extension district 2 junction 114,,0,district_junction,959.31,225.15,0,959.31,225.15
+X115,Extension district 3 junction 115,,0,district_junction,1310.1,129.92,0,1310.1,129.92
+X116,Extension district 4 junction 116,,0,district_junction,1413.8,471.57,0,1413.8,471.57
+X117,Extension district 1 junction 117,,0,district_junction,647.65,60.85,0,647.65,60.85
+X118,Extension district 2 junction 118,,0,district_junction,834.9,300.22,0,834.9,300.22
+X119,Extension district 3 junction 119,,0,district_junction,1224.08,103.84,0,1224.08,103.84
+X120,Extension district 4 junction 120,,0,district_junction,1438.57,410.02,0,1438.57,410.02
+X121,Extension district 1 junction 121,,0,district_junction,688.51,69.9,0,688.51,69.9
+X122,Extension district 2 junction 122,,0,district_junction,915.55,305.63,0,915.55,305.63
+X123,Extension district 3 junction 123,,0,district_junction,1346.83,13.32,0,1346.83,13.32
+X124,Extension district 4 junction 124,,0,district_junction,1337.09,364.94,0,1337.09,364.94
+X125,Extension district 1 junction 125,,0,district_junction,728.45,34.16,0,728.45,34.16
+X126,Extension district 2 junction 126,,0,district_junction,1021.09,431.42,0,1021.09,431.42
+X127,Extension district 3 junction 127,,0,district_junction,1239.75,122.56,0,1239.75,122.56
+X128,Extension district 4 junction 128,,0,district_junction,1345.77,405.76,0,1345.77,405.76
+X129,Extension district 1 junction 129,,0,district_junction,657.27,68.32,0,657.27,68.32
+X130,Extension district 2 junction 130,,0,district_junction,842.02,318.81,0,842.02,318.81
+X131,Extension district 3 junction 131,,0,district_junction,1274.73,-17.34,0,1274.73,-17.34
+X132,Extension district 4 junction 132,,0,district_junction,1455.26,368.89,0,1455.26,368.89
+X133,Extension district 1 junction 133,,0,district_junction,728.57,89.44,0,728.57,89.44
+X134,Extension district 2 junction 134,,0,district_junction,834.01,317.48,0,834.01,317.48
+X135,Extension district 3 junction 135,,0,district_junction,1268.03,-12.9,0,1268.03,-12.9
+X136,Extension district 4 junction 136,,0,district_junction,1512.8,451.3,0,1512.8,451.3
+X137,Extension district 1 junction 137,,0,district_junction,738.36,97.95,0,738.36,97.95
+X138,Extension district 2 junction 138,,0,district_junction,880.35,335.64,0,880.35,335.64
+X139,Extension district 3 junction 139,,0,district_junction,1253.86,109.64,0,1253.86,109.64
+X140,Extension district 4 junction 140,,0,district_junction,1394.42,447.17,0,1394.42,447.17
+X141,Extension district 1 junction 141,,0,district_junction,742.35,115.74,0,742.35,115.74
+X142,Extension district 2 junction 142,,0,district_junction,974.34,162.12,0,974.34,162.12
+X143,Extension district 3 junction 143,,0,district_junction,1282.26,75.37,0,1282.26,75.37
+X144,Extension district 4 junction 144,,0,district_junction,1340.48,381.52,0,1340.48,381.52
+X145,Extension district 1 junction 145,,0,district_junction,725.08,-104.01,0,725.08,-104.01
+X146,Extension district 2 junction 146,,0,district_junction,946.48,270.37,0,946.48,270.37
+X147,Extension district 3 junction 147,,0,district_junction,1258.25,99.94,0,1258.25,99.94
+X148,Extension district 4 junction 148,,0,district_junction,1327.67,397.76,0,1327.67,397.76
+X149,Extension district 1 junction 149,,0,district_junction,909.74,-5.99,0,909.74,-5.99
+X150,Extension district 2 junction 150,,0,district_junction,1047.61,264.13,0,1047.61,264.13
+X151,Extension district 3 junction 151,,0,district_junction,1079.94,-61.08,0,1079.94,-61.08
+X152,Extension district 4 junction 152,,0,district_junction,1401.48,387.21,0,1401.48,387.21
+X153,Extension district 1 junction 153,,0,district_junction,749.18,30.51,0,749.18,30.51
+X154,Extension district 2 junction 154,,0,district_junction,889.24,387.21,0,889.24,387.21
+X155,Extension district 3 junction 155,,0,district_junction,1244.5,259.52,0,1244.5,259.52
+X156,Extension district 4 junction 156,,0,district_junction,1424.56,512.29,0,1424.56,512.29
+X157,Extension district 1 junction 157,,0,district_junction,759.08,-20.27,0,759.08,-20.27
+X158,Extension district 2 junction 158,,0,district_junction,900.98,407.98,0,900.98,407.98
+X159,Extension district 3 junction 159,,0,district_junction,1252.14,31.43,0,1252.14,31.43
+X160,Extension district 4 junction 160,,0,district_junction,1395.78,476.89,0,1395.78,476.89
+X161,Extension district 1 junction 161,,0,district_junction,693.69,103.56,0,693.69,103.56
+X162,Extension district 2 junction 162,,0,district_junction,835.76,147.42,0,835.76,147.42
+X163,Extension district 3 junction 163,,0,district_junction,1232.96,0.64,0,1232.96,0.64
+X164,Extension district 4 junction 164,,0,district_junction,1316.54,533.89,0,1316.54,533.89
+X165,Extension district 1 junction 165,,0,district_junction,699.31,60.26,0,699.31,60.26
+X166,Extension district 2 junction 166,,0,district_junction,961.84,294.79,0,961.84,294.79
+X167,Extension district 3 junction 167,,0,district_junction,1228.78,92.55,0,1228.78,92.55
+X168,Extension district 4 junction 168,,0,district_junction,1378.61,429.65,0,1378.61,429.65
+X169,Extension district 1 junction 169,,0,district_junction,735.5,157.69,0,735.5,157.69
+X170,Extension district 2 junction 170,,0,district_junction,1069.66,177.71,0,1069.66,177.71
+X171,Extension district 3 junction 171,,0,district_junction,1151.23,29.92,0,1151.23,29.92
+X172,Extension district 4 junction 172,,0,district_junction,1341.81,497.69,0,1341.81,497.69
+X173,Extension district 1 junction 173,,0,district_junction,855.82,108.2,0,855.82,108.2
+X174,Extension district 2 junction 174,,0,district_junction,954.41,316.38,0,954.41,316.38
+X175,Extension district 3 junction 175,,0,district_junction,1197.05,103.76,0,1197.05,103.76
+X176,Extension district 4 junction 176,,0,district_junction,1518.18,384.57,0,1518.18,384.57
+X177,Extension district 1 junction 177,,0,district_junction,763.77,73.79,0,763.77,73.79
+X178,Extension district 2 junction 178,,0,district_junction,928.12,331.46,0,928.12,331.46
+X179,Extension district 3 junction 179,,0,district_junction,1203.14,161.27,0,1203.14,161.27
+X180,Extension district 4 junction 180,,0,district_junction,1498.25,444.73,0,1498.25,444.73
+X181,Extension district 1 junction 181,,0,district_junction,675.52,99.33,0,675.52,99.33
+X182,Extension district 2 junction 182,,0,district_junction,1001.04,360.21,0,1001.04,360.21
+X183,Extension district 3 junction 183,,0,district_junction,1273.73,181.33,0,1273.73,181.33
+X184,Extension district 4 junction 184,,0,district_junction,1419.29,386.8,0,1419.29,386.8
+X185,Extension district 1 junction 185,,0,district_junction,779.97,26.97,0,779.97,26.97
+X186,Extension district 2 junction 186,,0,district_junction,975.08,331.4,0,975.08,331.4
+X187,Extension district 3 junction 187,,0,district_junction,1078.56,96.31,0,1078.56,96.31
+X188,Extension district 4 junction 188,,0,district_junction,1323.45,542.86,0,1323.45,542.86
+X189,Extension district 1 junction 189,,0,district_junction,762.79,0.52,0,762.79,0.52
+X190,Extension district 2 junction 190,,0,district_junction,1066.99,228.16,0,1066.99,228.16
+X191,Extension district 3 junction 191,,0,district_junction,1164.31,74.9,0,1164.31,74.9
+X192,Extension district 4 junction 192,,0,district_junction,1358.24,422.81,0,1358.24,422.81
+X193,Extension district 1 junction 193,,0,district_junction,727.51,8.4,0,727.51,8.4
+X194,Extension district 2 junction 194,,0,district_junction,907.31,379.99,0,907.31,379.99
+X195,Extension district 3 junction 195,,0,district_junction,1148.44,156.46,0,1148.44,156.46
+X196,Extension district 4 junction 196,,0,district_junction,1353.12,373.07,0,1353.12,373.07
+X197,Extension district 1 junction 197,,0,district_junction,792.8,33.3,0,792.8,33.3
+X198,Extension district 2 junction 198,,0,district_junction,984.72,261.79,0,984.72,261.79
+X199,Extension district 3 junction 199,,0,district_junction,1307.51,112.05,0,1307.51,112.05
+X200,Extension district 4 junction 200,,0,district_junction,1474.9,408.92,0,1474.9,408.92
+X201,Extension district 1 junction 201,,0,district_junction,776.68,121.07,0,776.68,121.07
+X202,Extension district 2 junction 202,,0,district_junction,919.58,350.14,0,919.58,350.14
+X203,Extension district 3 junction 203,,0,district_junction,1190.76,44.98,0,1190.76,44.98
+X204,Extension district 4 junction 204,,0,district_junction,1402.69,355.0,0,1402.69,355.0
+X205,Extension district 1 junction 205,,0,district_junction,656.83,-64.27,0,656.83,-64.27
+X206,Extension district 2 junction 206,,0,district_junction,893.3,355.51,0,893.3,355.51
+X207,Extension district 3 junction 207,,0,district_junction,1217.58,171.49,0,1217.58,171.49
+X208,Extension district 4 junction 208,,0,district_junction,1362.43,411.5,0,1362.43,411.5
+X209,Extension district 1 junction 209,,0,district_junction,900.46,-56.2,0,900.46,-56.2
+X210,Extension district 2 junction 210,,0,district_junction,909.89,299.75,0,909.89,299.75
+X211,Extension district 3 junction 211,,0,district_junction,1216.46,-29.5,0,1216.46,-29.5
+X212,Extension district 4 junction 212,,0,district_junction,1378.03,463.11,0,1378.03,463.11
+X213,Extension district 1 junction 213,,0,district_junction,808.48,192.44,0,808.48,192.44
+X214,Extension district 2 junction 214,,0,district_junction,983.94,412.18,0,983.94,412.18
+X215,Extension district 3 junction 215,,0,district_junction,1213.22,63.69,0,1213.22,63.69
+X216,Extension district 4 junction 216,,0,district_junction,1431.14,367.21,0,1431.14,367.21
+X217,Extension district 1 junction 217,,0,district_junction,817.52,103.49,0,817.52,103.49
+X218,Extension district 2 junction 218,,0,district_junction,860.35,216.8,0,860.35,216.8
+X219,Extension district 3 junction 219,,0,district_junction,1222.66,130.38,0,1222.66,130.38
+X220,Extension district 4 junction 220,,0,district_junction,1352.29,336.02,0,1352.29,336.02
+X221,Extension district 1 junction 221,,0,district_junction,792.85,103.24,0,792.85,103.24
+X222,Extension district 2 junction 222,,0,district_junction,901.68,336.06,0,901.68,336.06
+X223,Extension district 3 junction 223,,0,district_junction,1267.35,-55.22,0,1267.35,-55.22
+X224,Extension district 4 junction 224,,0,district_junction,1348.22,394.3,0,1348.22,394.3
+X225,Extension district 1 junction 225,,0,district_junction,841.94,42.24,0,841.94,42.24
+X226,Extension district 2 junction 226,,0,district_junction,994.88,328.22,0,994.88,328.22
+X227,Extension district 3 junction 227,,0,district_junction,1164.97,163.55,0,1164.97,163.55
+X228,Extension district 4 junction 228,,0,district_junction,1357.24,534.25,0,1357.24,534.25
+X229,Extension district 1 junction 229,,0,district_junction,806.9,147.01,0,806.9,147.01
+X230,Extension district 2 junction 230,,0,district_junction,817.78,230.37,0,817.78,230.37
+X231,Extension district 3 junction 231,,0,district_junction,1159.39,253.64,0,1159.39,253.64
+X232,Extension district 4 junction 232,,0,district_junction,1324.82,344.67,0,1324.82,344.67
+X233,Extension district 1 junction 233,,0,district_junction,738.5,3.16,0,738.5,3.16
+X234,Extension district 2 junction 234,,0,district_junction,756.88,391.03,0,756.88,391.03
+X235,Extension district 3 junction 235,,0,district_junction,1143.87,126.91,0,1143.87,126.91
+X236,Extension district 4 junction 236,,0,district_junction,1502.42,422.03,0,1502.42,422.03
+X237,Extension district 1 junction 237,,0,district_junction,896.0,183.09,0,896.0,183.09
+X238,Extension district 2 junction 238,,0,district_junction,965.96,393.6,0,965.96,393.6
+X239,Extension district 3 junction 239,,0,district_junction,1244.21,287.92,0,1244.21,287.92
+X240,Extension district 4 junction 240,,0,district_junction,1376.4,483.14,0,1376.4,483.14
+X241,Extension district 1 junction 241,,0,district_junction,849.68,64.72,0,849.68,64.72
+X242,Extension district 2 junction 242,,0,district_junction,739.85,379.3,0,739.85,379.3
+X243,Extension district 3 junction 243,,0,district_junction,1243.88,31.62,0,1243.88,31.62
+X244,Extension district 4 junction 244,,0,district_junction,1344.57,432.06,0,1344.57,432.06
+X245,Extension district 1 junction 245,,0,district_junction,655.1,6.97,0,655.1,6.97
+X246,Extension district 2 junction 246,,0,district_junction,951.83,383.1,0,951.83,383.1
+X247,Extension district 3 junction 247,,0,district_junction,1240.02,191.72,0,1240.02,191.72
+X248,Extension district 4 junction 248,,0,district_junction,1263.7,533.29,0,1263.7,533.29
+X249,Extension district 1 junction 249,,0,district_junction,802.24,-46.65,0,802.24,-46.65
+X250,Extension district 2 junction 250,,0,district_junction,917.13,329.47,0,917.13,329.47
+X251,Extension district 3 junction 251,,0,district_junction,1174.83,127.39,0,1174.83,127.39
+X252,Extension district 4 junction 252,,0,district_junction,1570.48,489.6,0,1570.48,489.6
+X253,Extension district 1 junction 253,,0,district_junction,801.0,138.67,0,801.0,138.67
+X254,Extension district 2 junction 254,,0,district_junction,943.94,349.61,0,943.94,349.61
+X255,Extension district 3 junction 255,,0,district_junction,1350.88,74.04,0,1350.88,74.04
+X256,Extension district 4 junction 256,,0,district_junction,1435.69,402.5,0,1435.69,402.5
+X257,Extension district 1 junction 257,,0,district_junction,871.69,52.56,0,871.69,52.56
+X258,Extension district 2 junction 258,,0,district_junction,1001.28,394.19,0,1001.28,394.19
+X259,Extension district 3 junction 259,,0,district_junction,1074.9,-21.09,0,1074.9,-21.09
+X260,Extension district 4 junction 260,,0,district_junction,1413.93,549.33,0,1413.93,549.33
+X261,Extension district 1 junction 261,,0,district_junction,853.61,138.16,0,853.61,138.16
+X262,Extension district 2 junction 262,,0,district_junction,965.96,384.11,0,965.96,384.11
+X263,Extension district 3 junction 263,,0,district_junction,1231.53,76.67,0,1231.53,76.67
+X264,Extension district 4 junction 264,,0,district_junction,1383.09,456.25,0,1383.09,456.25
+X265,Extension district 1 junction 265,,0,district_junction,803.33,-61.05,0,803.33,-61.05
+X266,Extension district 2 junction 266,,0,district_junction,912.33,232.88,0,912.33,232.88
+X267,Extension district 3 junction 267,,0,district_junction,1241.03,208.16,0,1241.03,208.16
+X268,Extension district 4 junction 268,,0,district_junction,1253.74,503.05,0,1253.74,503.05

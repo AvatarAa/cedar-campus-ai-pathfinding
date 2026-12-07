@@ -1,0 +1,6 @@
+id,name,building,floor,kind,x_m,y_m,z_m
+S,S,greedy_cost_trap,1,diagnostic,0,0,0
+G,G,greedy_cost_trap,1,diagnostic,100,0,0
+X,X,greedy_cost_trap,1,diagnostic,90,0,0
+A,A,greedy_cost_trap,1,diagnostic,0,40,0
+B,B,greedy_cost_trap,1,diagnostic,50,40,0

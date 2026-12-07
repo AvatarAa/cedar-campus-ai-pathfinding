@@ -1,0 +1,3 @@
+id,from,to,type,cost_ms,open
+unreachable:U_S:U_A,U_S,U_A,walkway,6000,True
+unreachable:U_G:U_B,U_G,U_B,walkway,6000,True

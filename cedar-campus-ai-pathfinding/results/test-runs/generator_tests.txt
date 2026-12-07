@@ -1,0 +1,13 @@
+test_bad_weights_rejected (__main__.GenerationTests.test_bad_weights_rejected) ... ok
+test_disconnected_rejected (__main__.GenerationTests.test_disconnected_rejected) ... ok
+test_duplicate_rejected (__main__.GenerationTests.test_duplicate_rejected) ... ok
+test_reproducible (__main__.GenerationTests.test_reproducible) ... ok
+test_request_pairing (__main__.GenerationTests.test_request_pairing) ... ok
+test_seed_changes_geometry (__main__.GenerationTests.test_seed_changes_geometry) ... ok
+test_sizes (__main__.GenerationTests.test_sizes) ... ok
+test_topology_has_effect (__main__.GenerationTests.test_topology_has_effect) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.509s
+
+OK

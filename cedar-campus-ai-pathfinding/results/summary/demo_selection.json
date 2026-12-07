@@ -1,0 +1,22 @@
+{
+  "graph_size": "270",
+  "graph_seed": "3720",
+  "topology": "looped",
+  "cost_profile": "varied",
+  "graph_dir": "final-datasets\\n270\\seed-3720\\looped-varied",
+  "mode": "STANDARD",
+  "request_id": "70",
+  "cohort": "whole_campus",
+  "start": "O23",
+  "goal": "X100",
+  "ucs_cost_ms": 1482500,
+  "greedy_cost_ms": 1555600,
+  "astar_cost_ms": 1482500,
+  "ucs_expanded": 230,
+  "greedy_expanded": 24,
+  "astar_expanded": 202,
+  "greedy_penalty_pct": 4.930860033726803,
+  "astar_savings_pct": 12.173913043478258,
+  "selection_rule": "Median positive Greedy penalty among default-graph whole-campus requests with A* savings and fewer Greedy expansions than UCS",
+  "eligible_candidates": 34
+}

@@ -1,0 +1,202 @@
+{
+  "purpose": "Reference correctness fixtures, not algorithm comparison results",
+  "oracle": "Independent Python Dijkstra implementation using integer millisecond weights",
+  "cases": [
+    {
+      "name": "Cross-campus journey / standard",
+      "start": "RS_D2",
+      "goal": "ENG_D2",
+      "mode": "standard",
+      "closed_edge_ids": [],
+      "expected": {
+        "success": true,
+        "cost_ms": 972100,
+        "nodes": [
+          "RS_D2",
+          "RS_J2",
+          "RS_S2",
+          "RS_S1",
+          "RS_J1",
+          "RS_EW",
+          "O01",
+          "O02",
+          "O03",
+          "O04",
+          "O10",
+          "O11",
+          "ENG_EW",
+          "ENG_J1",
+          "ENG_L1",
+          "ENG_L2",
+          "ENG_J2",
+          "ENG_D2"
+        ],
+        "edges": [
+          "corridor:RS_J2:RS_D2",
+          "corridor:RS_S2:RS_J2",
+          "stairs:RS_S1:RS_S2",
+          "corridor:RS_J1:RS_S1",
+          "corridor:RS_EW:RS_J1",
+          "entrance:O01:RS_EW",
+          "outdoor:O01:O02",
+          "outdoor:O02:O03",
+          "outdoor:O03:O04",
+          "outdoor:O04:O10",
+          "outdoor:O10:O11",
+          "entrance:O11:ENG_EW",
+          "corridor:ENG_EW:ENG_J1",
+          "corridor:ENG_J1:ENG_L1",
+          "elevator:ENG_L1:ENG_L2",
+          "corridor:ENG_L2:ENG_J2",
+          "corridor:ENG_J2:ENG_D2"
+        ]
+      }
+    },
+    {
+      "name": "Cross-campus journey / avoid_stairs",
+      "start": "RS_D2",
+      "goal": "ENG_D2",
+      "mode": "avoid_stairs",
+      "closed_edge_ids": [],
+      "expected": {
+        "success": true,
+        "cost_ms": 987100,
+        "nodes": [
+          "RS_D2",
+          "RS_J2",
+          "RS_L2",
+          "RS_L1",
+          "RS_J1",
+          "RS_EW",
+          "O01",
+          "O02",
+          "O03",
+          "O04",
+          "O10",
+          "O11",
+          "ENG_EW",
+          "ENG_J1",
+          "ENG_L1",
+          "ENG_L2",
+          "ENG_J2",
+          "ENG_D2"
+        ],
+        "edges": [
+          "corridor:RS_J2:RS_D2",
+          "corridor:RS_L2:RS_J2",
+          "elevator:RS_L1:RS_L2",
+          "corridor:RS_J1:RS_L1",
+          "corridor:RS_EW:RS_J1",
+          "entrance:O01:RS_EW",
+          "outdoor:O01:O02",
+          "outdoor:O02:O03",
+          "outdoor:O03:O04",
+          "outdoor:O04:O10",
+          "outdoor:O10:O11",
+          "entrance:O11:ENG_EW",
+          "corridor:ENG_EW:ENG_J1",
+          "corridor:ENG_J1:ENG_L1",
+          "elevator:ENG_L1:ENG_L2",
+          "corridor:ENG_L2:ENG_J2",
+          "corridor:ENG_J2:ENG_D2"
+        ]
+      }
+    },
+    {
+      "name": "Start equals goal",
+      "start": "LIB_D2",
+      "goal": "LIB_D2",
+      "mode": "standard",
+      "closed_edge_ids": [],
+      "expected": {
+        "success": true,
+        "cost_ms": 0,
+        "nodes": [
+          "LIB_D2"
+        ],
+        "edges": []
+      }
+    },
+    {
+      "name": "Engineering lift closed / stairs allowed",
+      "start": "O01",
+      "goal": "ENG_D2",
+      "mode": "standard",
+      "closed_edge_ids": [
+        "elevator:ENG_L1:ENG_L2"
+      ],
+      "expected": {
+        "success": true,
+        "cost_ms": 833700,
+        "nodes": [
+          "O01",
+          "O02",
+          "O03",
+          "O04",
+          "O10",
+          "O11",
+          "ENG_EW",
+          "ENG_J1",
+          "ENG_S1",
+          "ENG_S2",
+          "ENG_J2",
+          "ENG_D2"
+        ],
+        "edges": [
+          "outdoor:O01:O02",
+          "outdoor:O02:O03",
+          "outdoor:O03:O04",
+          "outdoor:O04:O10",
+          "outdoor:O10:O11",
+          "entrance:O11:ENG_EW",
+          "corridor:ENG_EW:ENG_J1",
+          "corridor:ENG_J1:ENG_S1",
+          "stairs:ENG_S1:ENG_S2",
+          "corridor:ENG_S2:ENG_J2",
+          "corridor:ENG_J2:ENG_D2"
+        ]
+      }
+    },
+    {
+      "name": "Engineering lift closed / avoid stairs",
+      "start": "O01",
+      "goal": "ENG_D2",
+      "mode": "avoid_stairs",
+      "closed_edge_ids": [
+        "elevator:ENG_L1:ENG_L2"
+      ],
+      "expected": {
+        "success": false,
+        "cost_ms": null,
+        "nodes": [],
+        "edges": []
+      }
+    },
+    {
+      "name": "All lifts closed / avoid stairs",
+      "start": "O01",
+      "goal": "ENG_D2",
+      "mode": "avoid_stairs",
+      "closed_edge_ids": [
+        "elevator:ART_L1:ART_L2",
+        "elevator:BUS_L1:BUS_L2",
+        "elevator:CMP_L1:CMP_L2",
+        "elevator:DIN_L1:DIN_L2",
+        "elevator:ENG_L1:ENG_L2",
+        "elevator:HLT_L1:HLT_L2",
+        "elevator:LIB_L1:LIB_L2",
+        "elevator:RN_L1:RN_L2",
+        "elevator:RS_L1:RS_L2",
+        "elevator:SCI_L1:SCI_L2",
+        "elevator:SPT_L1:SPT_L2",
+        "elevator:STU_L1:STU_L2"
+      ],
+      "expected": {
+        "success": false,
+        "cost_ms": null,
+        "nodes": [],
+        "edges": []
+      }
+    }
+  ]
+}

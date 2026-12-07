@@ -1,0 +1,13 @@
+id,from,to,type,cost_ms,open
+astar_expansion:P0:P1,P0,P1,walkway,25000,True
+astar_expansion:P1:P2,P1,P2,walkway,25000,True
+astar_expansion:P2:P3,P2,P3,walkway,25000,True
+astar_expansion:P3:P4,P3,P4,walkway,25000,True
+astar_expansion:P4:P5,P4,P5,walkway,25000,True
+astar_expansion:P5:P6,P5,P6,walkway,25000,True
+astar_expansion:P0:Q0,P0,Q0,walkway,10000,True
+astar_expansion:P1:Q1,P1,Q1,walkway,10000,True
+astar_expansion:P2:Q2,P2,Q2,walkway,10000,True
+astar_expansion:P3:Q3,P3,Q3,walkway,10000,True
+astar_expansion:P4:Q4,P4,Q4,walkway,10000,True
+astar_expansion:P5:Q5,P5,Q5,walkway,10000,True

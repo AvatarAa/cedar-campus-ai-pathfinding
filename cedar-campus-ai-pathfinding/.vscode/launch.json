@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Cedar Campus — Full AI Demonstration",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd /d /c scripts\\run.cmd demo",
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": false
+    },
+    {
+      "name": "Cedar Campus — Interactive Menu",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd /d /c scripts\\run.cmd menu",
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": false
+    },
+    {
+      "name": "Cedar Campus — UCS",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd /d /c scripts\\run.cmd demo-one UCS",
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": false
+    },
+    {
+      "name": "Cedar Campus — Greedy",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd /d /c scripts\\run.cmd demo-one GREEDY",
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": false
+    },
+    {
+      "name": "Cedar Campus — A*",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd /d /c scripts\\run.cmd demo-one ASTAR",
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": false
+    },
+    {
+      "name": "Cedar Campus — Run Tests",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd /d /c scripts\\run.cmd self-test-all",
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": false
+    }
+  ]
+}

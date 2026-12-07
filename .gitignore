@@ -16,7 +16,13 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Generated full-scale experiment data (reproduce with the runner)
+# Desktop UI dependencies and packaged builds
+desktop/node_modules/
+desktop/dist/
+desktop/release/
+desktop/resources/
+
+# Generated full-scale experiment data
 final-results/
 results/search_results.csv
 results/generated/

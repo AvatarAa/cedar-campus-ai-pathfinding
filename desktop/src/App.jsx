@@ -208,7 +208,7 @@ export default function App() {
 
       <aside className="insights panel">
         <div className="panel-overline"><span className="section-index">03 /</span> SIGNAL READOUT</div>
-        <h2>{activeResult ? algorithmNames[activeResult.algorithm] : 'AWAITING<br />DISCOVERY'.split('<br />').map((part, i) => <React.Fragment key={part}>{i > 0 && <br />}{part}</React.Fragment>)}</h2>
+        <h2>{activeResult ? algorithmNames[activeResult.algorithm] : <><span>AWAITING</span><br />DISCOVERY</>}</h2>
         {activeResult ? <>
           <div className="readout-status"><span className="readout-pulse" /> {activeResult.success ? 'PATH FOUND' : 'NO PATH FOUND'}</div>
           <div className="metrics">

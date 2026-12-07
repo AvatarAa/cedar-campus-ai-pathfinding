@@ -15,8 +15,10 @@ const fmt = (value, digits = 1) => value == null ? 'Unreachable' : Number(value)
 });
 
 function Metric({ label, value, unit }) {
-  return <div className="metric"><div className="metric-label">{label}</div>
-    <div className="metric-value">{value}<span>{unit || ''}</span></div></div>;
+  return <div className="metric">
+    <div className="metric-label">{label}</div>
+    <div className="metric-value">{value}<span>{unit || ''}</span></div>
+  </div>;
 }
 
 export default function App() {
@@ -73,8 +75,8 @@ export default function App() {
   }
 
   function chooseNode(id) {
-    if (pickTarget === 'start') { setStart(id); }
-    else { setGoal(id); }
+    if (pickTarget === 'start') setStart(id);
+    else setGoal(id);
     setRoute(null); setComparison(null);
   }
 
@@ -83,108 +85,138 @@ export default function App() {
     setError('');
   }
 
-  return <div className="app">
+  return <div className="app cosmic">
+    <div className="cosmos-backdrop" aria-hidden="true" />
     <header className="topbar">
-      <div className="brand"><span className="brand-symbol">C</span>
-        <div><strong>CEDAR</strong><small>Campus Pathfinding</small></div>
+      <div className="brand">
+        <span className="brand-symbol" aria-hidden="true">✳</span>
+        <div className="brand-wordmark"><strong>CEDAR<span className="brand-period">.</span></strong><small>AI PATHFINDING SYSTEM</small></div>
       </div>
-      <div className="topbar-right"><span className="status-dot" /> Java engine · Local
-        <span className="header-divider" /> Simulated campus network</div>
+      <nav className="tabs" aria-label="Application sections">
+        <button className={tab === 'navigator' ? 'tab active' : 'tab'} onClick={() => switchTab('navigator')}>
+          <span className="tab-number">01</span> NAVIGATOR
+        </button>
+        <button className={tab === 'lab' ? 'tab active' : 'tab'} onClick={() => switchTab('lab')}>
+          <span className="tab-number">02</span> SEARCH LAB
+        </button>
+      </nav>
+      <div className="topbar-right"><span className="status-dot" /> JAVA ENGINE <span className="topbar-online">/ LOCAL</span></div>
     </header>
-    <nav className="tabs" aria-label="Application sections">
-      <button className={tab === 'navigator' ? 'tab active' : 'tab'} onClick={() => switchTab('navigator')}>
-        Navigator</button>
-      <button className={tab === 'lab' ? 'tab active' : 'tab'} onClick={() => switchTab('lab')}>
-        Search Lab</button>
-      <span className="version">Desktop foundation · v0.1</span>
-    </nav>
+
+    <section className="hero" aria-label="Cedar Campus">
+      <div className="hero-copy">
+        <div className="hero-kicker"><span className="hero-kicker-line" /> AN EXPLORATION OF INTELLIGENT PATHFINDING <span className="hero-edition">EDITION 001</span></div>
+        <h1>FIND YOUR <span>OWN WAY.</span></h1>
+        <p>Every node is a possibility. Every connection is a decision. Explore the algorithms that turn a network into a path.</p>
+        <div className="hero-notation">CAMPUS NAVIGATION <span>×</span> ALGORITHM VISUALIZATION <span>×</span> JAVA SEARCH ENGINE</div>
+      </div>
+      <div className="hero-art" aria-hidden="true">
+        <div className="orbit orbit-one" /><div className="orbit orbit-two" />
+        <div className="hero-sun"><div className="hero-sun-inner" /></div>
+        <div className="hero-trail" /><span className="hero-star hero-star-one">✦</span>
+        <span className="hero-star hero-star-two">✧</span><span className="hero-star hero-star-three">✦</span>
+        <div className="hero-art-caption">EXPLORE THE UNKNOWN / 001</div>
+      </div>
+    </section>
+
     <main className="workspace">
       <aside className="controls panel">
-        <div className="eyebrow">CONFIGURATION</div>
-        <h1>{tab === 'navigator' ? 'Plan a route' : 'Compare search strategies'}</h1>
-        <p className="muted">Explore weighted routes across a synthetic campus environment.</p>
-        <label htmlFor="dataset">Campus environment</label>
+        <div className="panel-overline"><span className="section-index">01 /</span> ROUTE CONTROL</div>
+        <h2>SET YOUR<br /><em>COURSE.</em></h2>
+        <p className="muted">Choose a network, set your coordinates, and begin the search.</p>
+
+        <label htmlFor="dataset">01 — NETWORK</label>
         <select id="dataset" value={dataset} onChange={(e) => setDataset(e.target.value)}>
           {datasets.length ? datasets.map((d) => <option key={d.id} value={d.id}>{d.label}</option>) :
             <option value={dataset}>Loading environments…</option>}
         </select>
+
         <div className="two-inputs">
-          <div><label htmlFor="start">Start</label>
+          <div><label htmlFor="start">02 — ORIGIN</label>
             <select id="start" value={start} onChange={(e) => { setStart(e.target.value); setRoute(null); setComparison(null); }}>
               {nodes.map((n) => <option key={n.id} value={n.id}>{n.id}</option>)}
             </select></div>
-          <div><label htmlFor="goal">Destination</label>
+          <div><label htmlFor="goal">03 — DESTINATION</label>
             <select id="goal" value={goal} onChange={(e) => { setGoal(e.target.value); setRoute(null); setComparison(null); }}>
               {nodes.map((n) => <option key={n.id} value={n.id}>{n.id}</option>)}
             </select></div>
         </div>
+
         <div className="pick-row" role="group" aria-label="Map click behavior">
           <button className={pickTarget === 'start' ? 'chip selected' : 'chip'} onClick={() => setPickTarget('start')}>
-            Click map: set start</button>
+            PICK ORIGIN</button>
           <button className={pickTarget === 'goal' ? 'chip selected' : 'chip'} onClick={() => setPickTarget('goal')}>
-            Set goal</button>
+            PICK DESTINATION</button>
         </div>
-        <label htmlFor="mode">Travel mode</label>
+
+        <label htmlFor="mode">04 — TRAVEL MODE</label>
         <select id="mode" value={mode} onChange={(e) => { setMode(e.target.value); setRoute(null); setComparison(null); }}>
-          <option value="STANDARD">Standard</option>
+          <option value="STANDARD">Standard navigation</option>
           <option value="AVOID_STAIRS">Avoid stairs</option>
         </select>
+
         {tab === 'navigator' && <>
-          <label htmlFor="algorithm">Search algorithm</label>
+          <label htmlFor="algorithm">05 — SEARCH METHOD</label>
           <select id="algorithm" value={algorithm} onChange={(e) => { setAlgorithm(e.target.value); setRoute(null); }}>
             {Object.entries(algorithmNames).map(([key, label]) =>
               <option key={key} value={key}>{label}</option>)}
           </select>
         </>}
+
         <button className="primary" disabled={!graph || busy || !start || !goal}
                 onClick={tab === 'navigator' ? runOne : runAll}>
-          {busy ? 'Running Java search…' : tab === 'navigator' ? 'Find route' : 'Compare all three'}
-          <span aria-hidden="true">→</span>
+          <span>{busy ? 'SEARCHING…' : tab === 'navigator' ? 'DISCOVER ROUTE' : 'RUN COMPARISON'}</span>
+          <span className="primary-arrow" aria-hidden="true">↗</span>
         </button>
         {error && <div className="error" role="alert">{error}</div>}
-        <div className="sidebar-note"><strong>About the environment</strong>
-          <p>Coordinates and travel times are simulated. Avoid-stairs removes stair edges; it does not certify accessibility.</p>
+        <div className="sidebar-note"><span className="note-symbol" aria-hidden="true">✳</span>
+          <strong>THE EXPERIMENT</strong>
+          <p>This is a simulated campus graph, not a real-world navigation map. Avoid-stairs excludes stair edges but does not certify accessibility.</p>
         </div>
       </aside>
 
       <section className="main-column">
         <div className="map-panel panel">
-          <div className="panel-heading"><div>
-            <div className="eyebrow">{tab === 'navigator' ? 'CAMPUS NAVIGATOR' : 'AI SEARCH LABORATORY'}</div>
-            <h2>{tab === 'navigator' ? 'Interactive network' : 'Algorithm exploration'}</h2>
+          <div className="panel-heading">
+            <div><div className="panel-overline"><span className="section-index">02 /</span> {tab === 'navigator' ? 'LIVE NETWORK' : 'SEARCH OBSERVATORY'}</div>
+              <h2>{tab === 'navigator' ? 'THE CONSTELLATION' : 'THE SEARCH FIELD'}<span className="heading-period">.</span></h2>
+            </div>
+            <span className="count">{graph ? graph.nodeCount + ' NODES / ' + graph.edgeCount + ' EDGES' : 'LOADING NETWORK'}</span>
           </div>
-          <span className="count">{graph ? graph.nodeCount + ' nodes · ' + graph.edgeCount + ' edges' : 'Loading'}</span></div>
           <GraphView graph={graph} start={start} goal={goal} result={activeResult} onNodeClick={chooseNode} />
-          <div className="map-caption">Select nodes directly on the map. Blue edges show the returned route; cyan halos indicate expanded nodes.</div>
+          <div className="map-caption"><span>FIG. 01 — CAMPUS GRAPH VISUALIZATION</span><span>SELECT A NODE TO CHANGE YOUR {pickTarget === 'start' ? 'ORIGIN' : 'DESTINATION'}</span></div>
         </div>
+
         {tab === 'lab' && <div className="lab-results">
-          <div className="section-heading"><h2>Algorithm comparison</h2><span>Same graph · same request · same mode</span></div>
+          <div className="section-heading"><h2>THREE WAYS <em>FORWARD.</em></h2><span>SAME GRAPH / SAME ROUTE / SAME MODE</span></div>
           <div className="comparison-grid">
-            {['UCS', 'GREEDY', 'ASTAR'].map((name) => {
+            {['UCS', 'GREEDY', 'ASTAR'].map((name, index) => {
               const result = comparison?.results?.find((r) => r.algorithm === name);
               return <button key={name} className={focus === name ? 'comparison-card focused' : 'comparison-card'}
                              onClick={() => setFocus(name)}>
+                <span className="comparison-index">0{index + 1} / {name}</span>
                 <strong>{algorithmNames[name]}</strong>
-                <span>{result ? fmt(result.pathCostSeconds) + ' s travel' : 'Not run yet'}</span>
-                <small>{result ? result.nodesExpanded + ' expanded · ' + fmt(result.runtimeMs, 3) + ' ms' :
-                  'Run comparison to view metrics'}</small>
+                <span className="comparison-value">{result ? fmt(result.pathCostSeconds) + ' s' : '—'}</span>
+                <small>{result ? result.nodesExpanded + ' EXPANDED · ' + fmt(result.runtimeMs, 3) + ' MS' :
+                  'AWAITING SEARCH'}</small>
               </button>;
             })}
           </div>
-          <p className="muted small">Runtime is one measured Java search, excluding graph loading. It is not a stable benchmark ranking.</p>
+          <p className="muted small">Measured Java search times exclude graph loading. A single execution is not a reliable runtime benchmark.</p>
         </div>}
       </section>
 
       <aside className="insights panel">
-        <div className="eyebrow">SEARCH RESULTS</div>
-        <h2>{activeResult ? algorithmNames[activeResult.algorithm] : 'Ready to explore'}</h2>
+        <div className="panel-overline"><span className="section-index">03 /</span> SIGNAL READOUT</div>
+        <h2>{activeResult ? algorithmNames[activeResult.algorithm] : 'AWAITING<br />DISCOVERY'.split('<br />').map((part, i) => <React.Fragment key={part}>{i > 0 && <br />}{part}</React.Fragment>)}</h2>
         {activeResult ? <>
+          <div className="readout-status"><span className="readout-pulse" /> {activeResult.success ? 'PATH FOUND' : 'NO PATH FOUND'}</div>
           <div className="metrics">
-            <Metric label="Modeled travel time" value={fmt(activeResult.pathCostSeconds)} unit=" s" />
-            <Metric label="Nodes expanded" value={activeResult.nodesExpanded} />
-            <Metric label="Execution time" value={fmt(activeResult.runtimeMs, 3)} unit=" ms" />
+            <Metric label="MODELED TRAVEL TIME" value={fmt(activeResult.pathCostSeconds)} unit=" s" />
+            <Metric label="NODES EXPANDED" value={activeResult.nodesExpanded} />
+            <Metric label="JAVA EXECUTION" value={fmt(activeResult.runtimeMs, 3)} unit=" ms" />
           </div>
-          <div className="eyebrow">ROUTE</div>
+          <div className="eyebrow">ROUTE TRACE / NODE SEQUENCE</div>
           <div className="route-list">{activeResult.success ? activeResult.path.join('  →  ') : 'No feasible route found.'}</div>
           <div className="insight-note">{activeResult.algorithm === 'GREEDY' ?
             'Greedy prioritizes estimated remaining cost. Fewer expansions do not guarantee a cheaper route.' :
@@ -192,11 +224,12 @@ export default function App() {
             'A* combines accumulated travel cost with the heuristic estimate.' :
             'UCS prioritizes accumulated travel cost and provides the optimal-cost baseline.'}</div>
         </> : <div className="empty-insights">
-          <div className="empty-icon">↗</div>
-          <p>Run a search to see the chosen path, expanded nodes and execution metrics from Java.</p>
+          <div className="empty-icon" aria-hidden="true">✦</div>
+          <p>The universe is waiting.<br />Run a search to reveal the path, explored nodes, and algorithm metrics.</p>
         </div>}
-        <div className="insights-footer">Engine: UCS · Greedy · A*<br/>Data: generated campus networks</div>
+        <div className="insights-footer"><span>ENGINE / JAVA</span><span>UCS · GREEDY · A*</span><span>DATA / SYNTHETIC CAMPUS</span></div>
       </aside>
     </main>
+    <footer className="app-footer"><span>CEDAR CAMPUS © 2026</span><span>BUILT TO EXPLORE THE LOGIC OF MOVEMENT.</span><span>VOL. 001 — PATHFINDING</span></footer>
   </div>;
 }

@@ -1,0 +1,38 @@
+{
+  "name": "cedar-campus-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop interface for the Cedar Campus Java pathfinding engine",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "desktop:dev": "electron .",
+    "dist:win": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8",
+    "vite": "^5.4.12"
+  },
+  "build": {
+    "appId": "dev.cedarcampus.pathfinding",
+    "productName": "Cedar Campus",
+    "asar": true,
+    "directories": {"output": "release"},
+    "files": ["electron/**/*", "package.json"],
+    "extraResources": [
+      {"from": "resources/runtime", "to": "cedar/runtime"},
+      {"from": "resources/cedar-server.jar", "to": "cedar/cedar-server.jar"},
+      {"from": "dist", "to": "cedar/web"},
+      {"from": "../final-datasets", "to": "cedar/final-datasets"}
+    ],
+    "win": {"target": ["nsis"]},
+    "nsis": {"oneClick": true, "perMachine": false}
+  }
+}
